@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}火箭图鉴{% endblock %}</title>
+<meta name="description" content="全球运载火箭图鉴：{{ meta.cards }} 个型号，现役与退役，参数、发射记录与图片，数据每日自动同步。">
+<link rel="stylesheet" href="{{ root }}assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="{{ root }}index.html"><b>火箭图鉴</b><span>Rocket Album</span></a>
+    <nav class="links">
+      <a href="{{ root }}index.html">全部型号</a>
+      <a href="{{ root }}stats.html">数据统计</a>
+      <a href="{{ root }}about.html">数据与授权</a>
+    </nav>
+  </div>
+</header>
+{% block content %}{% endblock %}
+<footer>
+  <div class="wrap">
+    <p>数据来自 <a href="https://thespacedevs.com/llapi">Launch Library 2</a>（The Space Devs），每日同步；图片来自 Launch Library 2 与 Wikimedia Commons，版权归原作者，逐图标注在详情页。</p>
+    <p>快照 {{ meta.generated }} · {{ meta.cards }} 个型号 / {{ meta.configs }} 个配置 · 代码 MIT，整理数据 CC BY 4.0</p>
+  </div>
+</footer>
+</body>
+</html>

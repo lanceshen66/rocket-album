@@ -1,0 +1,11 @@
+# rendered output — rebuilt by tools/build_site.py and deployed from CI
+site/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# os
+Thumbs.db
+.DS_Store

@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block title %}数据与授权 · 火箭图鉴{% endblock %}
+{% block content %}
+<main class="wrap" style="max-width:900px">
+  <section class="hero">
+    <h1>数据从哪来，<em>怎么保证它不过时</em>。</h1>
+    <p class="lede">这套图鉴不靠人工抄维基。自动的那部分每天同步，人工的那部分永远不会被同步覆盖。</p>
+  </section>
+
+  <section class="block">
+    <h2>数据来源</h2>
+    <p class="desc">
+      <b>规格与发射记录</b>：<a href="https://thespacedevs.com/llapi">Launch Library 2</a>（The Space Devs），
+      快照里共 {{ meta.total_configs }} 个火箭配置，本项目筛出 {{ meta.configs }} 个有资格进图鉴的，归并成 {{ meta.cards }} 张卡片。
+      字段包括高度、直径、起飞质量、LEO／GTO 运力、推力、级数、首飞日期、单发成本、累计发射与成功率。
+    </p>
+    <p class="desc">
+      <b>图片</b>：优先用 LL2 记录的图，缺图时按型号名在 Wikimedia Commons 检索可用照片，
+      并把作者、许可、原图页面一并存进 <code>data/images.json</code>，详情页底部逐张标出。
+      没找到合适图片的型号显示占位框，不拿错图凑数。
+    </p>
+    <p class="desc">
+      <b>没有第二数据源</b>：Wikidata 只有 254 个运载火箭条目、122 个带图，覆盖不足以做主干，这里只当交叉校验用。
+    </p>
+  </section>
+
+  <section class="block">
+    <h2>怎么做到持续更新</h2>
+    <p class="desc">
+      分层，是这个项目唯一的设计要点：
+    </p>
+    <p class="desc">
+      <code>data/raw/</code> 是每日抓取的原始快照，只追加不改写。<br>
+      <code>data/rockets.json</code> 由脚本从快照生成，可以随时删掉重建。<br>
+      <code>data/manual/overrides.yaml</code> 是唯一的人工层：中文名、换图、排除某个型号、给没有家族的火箭补家族名。<b>同步脚本只读不写</b>。
+    </p>
+    <p class="desc">
+      每天 UTC 20:00 一次 GitHub Action：拉 LL2 → 重建数据集 → 补新图的缺口 → 重新生成站点 → 提交。
+      新增型号自动上线并标记为未校对，攻略是：等有人发现名字难听，再去改 overrides。
+    </p>
+  </section>
+
+  <section class="block">
+    <h2>收录规则</h2>
+    <p class="desc">
+      一个配置要进图鉴，至少满足一条：有图、飞过 3 次以上、或者在航天史上有名字（土星五号、N1、能源号……）。
+      LL2 里那一堆“同族同名、0 次发射”的伞形记录会被自动剔除，避免出现两个“星舰”。
+      同族型号只保留最有代表性的几个当卡片，其余全部沉到详情页的「同族其他型号」表里，信息不丢。
+    </p>
+  </section>
+
+  <section class="block">
+    <h2>授权</h2>
+    <p class="desc">
+      代码 MIT。整理后的数据集 CC BY 4.0，署名指向本仓库。
+      原始数据版权归 The Space Devs；图片版权归各摄影师与机构，按原许可使用，逐图标注，若你是权利人且不希望被使用，开 issue 即刻替换。
+    </p>
+    <p class="desc">
+      本图鉴是资料汇编，不构成任何发射服务或工程选型建议；参数以厂商与官方文件为准。
+    </p>
+  </section>
+</main>
+{% endblock %}

@@ -1,0 +1,248 @@
+﻿slug,name,name_zh,family,family_zh,status,country_zh,manufacturer,maiden,length_m,diameter_m,mass_t,leo_kg,gto_kg,thrust_kn,stages,cost_usd,launches,success,failure,success_rate,reusable,variants
+soyuz-u,Soyuz U,联盟U,Soyuz,联盟,retired,俄罗斯,RFSA,1973-05-18,51.1,2.95,313,6900,,,3,,714,694,20,0.972,False,15
+falcon-9,Falcon 9,猎鹰9,Falcon,猎鹰,active,美国,SpX,2018-05-11,70,3.65,549,22800,8300,7607,2,52000000,651,650,1,0.9985,True,2
+kosmos-3m,Kosmos-3M,宇宙号-3M,Kosmos,宇宙号,retired,俄罗斯,VKS,1967-05-15,,,,,,,,,445,423,22,0.9506,False,4
+voskhod,Voskhod,上升号,R-7,R-7,retired,俄罗斯,CCCP,1963-11-16,,,,,,,,,299,286,13,0.9565,False,4
+molniya-m,Molniya-M,闪电-M,R-7,R-7,retired,俄罗斯,VKS,1965-10-04,,,,,,,,,272,259,13,0.9522,False,4
+space-shuttle,Space Shuttle,航天飞机,Space Shuttle,航天飞机,retired,美国,NASA,1981-04-12,56.1,8,2030,27500,,28200,2,450000000,135,133,2,0.9852,True,0
+kosmos-11k63,Kosmos 11K63,宇宙号11K63,Kosmos,宇宙号,retired,俄罗斯,RVSN RF,1966-05-24,31,1.6,48,300,,,2,,126,118,8,0.9365,False,4
+tsiklon-3,Tsiklon-3,旋风-3,Tsiklon,旋风,retired,乌克兰,OKB-586,1977-06-24,39.27,3,189,4100,,2713,3,15000000,122,115,7,0.9426,False,2
+proton,Proton,质子号Proton,Proton / UR-500,质子号,retired,俄罗斯,KhSC,1982-10-12,,,,,,,,,110,103,7,0.9364,False,9
+tsiklon-2,Tsiklon-2,旋风-2,Tsiklon,旋风,retired,乌克兰,OKB-586,1969-08-06,39.7,3,182,2820,,2366,3,12000000,105,103,2,0.981,False,2
+long-march-2d,Long March 2D,长征二号D,Long March,长征,active,中国,CASC,1992-08-09,38.3,3.35,232,3500,0,2962,2,30000000,104,103,1,0.9904,False,38
+electron,Electron,电子号,Electron,Electron,active,美国,RL,2017-05-25,18,1.2,13,300,,162,3,6000000,101,97,4,0.9604,False,0
+vostok-8a92m,Vostok 8A92M,东方号8A92M,Vostok,东方号,retired,俄罗斯,RSC,1964-08-28,30.84,2.99,282,3800,,3996,2,,93,92,1,0.9892,False,3
+long-march-3b-e,Long March 3B/E,长征三号B/E,Long March,长征,active,中国,CASC,2007-05-13,56.3,3.35,456,12000,5500,5924,3,70000000,78,76,2,0.9744,False,38
+ariane-5-eca,Ariane 5 ECA,阿丽亚娜5 ECA,Ariane,阿丽亚娜,retired,法国,AG,2002-12-11,57.7,5.4,780,,10500,11400,2,,73,71,2,0.9726,False,15
+proton-m-briz-m,Proton-M Briz-M,质子-M／微风-M,Proton / UR-500,质子号,active,俄罗斯,KhSC,2001-04-07,53,7.4,712,21000,4500,10000,4,,68,62,6,0.9118,False,9
+long-march-2c,Long March 2C,长征二号C,Long March,长征,active,中国,CASC,1982-09-09,42,3.35,233,3850,,,2,,67,66,1,0.9851,False,38
+spaceshiptwo,SpaceShipTwo,SpaceShipTwo,SpaceShipTwo,SpaceShipTwo,active,美国,VG,2010-10-10,18,8.2,9,0,0,310,1,,67,62,5,0.9254,True,0
+soyuz-2-1a,Soyuz 2.1a,联盟2.1a,Soyuz,联盟,active,俄罗斯,PRSC,2004-11-04,46.3,2.95,312,7020,2810,4149,3,80000000,58,57,1,0.9828,False,15
+vostok-8a92,Vostok 8A92,东方号8A92,Vostok,东方号,retired,俄罗斯,RSC,1962-06-01,30.84,2.99,281,4730,,3996,2,,44,40,4,0.9091,False,3
+molniya-8k78,Molniya 8K78,R-7Molniya 8K78,R-7,R-7,retired,俄罗斯,RVSN RF,1960-10-10,43.44,3,305,1900,,813,4,,40,20,20,0.5,False,4
+kosmos-2i-63s1,Kosmos-2I 63S1,宇宙号-2I 63S1,Kosmos,宇宙号,retired,俄罗斯,RVSN RF,1961-10-27,31,1.6,48,300,,,2,,38,26,12,0.6842,False,4
+new-shepard,New Shepard,New Shepard,New Shepard,New Shepard,retired,美国,BO,2015-04-29,15,3.7,75,0,0,490,1,,38,37,1,0.9737,True,0
+delta-ii,Delta II,德尔塔II,Delta,德尔塔,retired,美国,ULA,1990-11-26,38.9,2.4,232,,1840,,3,51000000,36,34,2,0.9444,False,22
+zenit,Zenit,天顶Zenit,Zenith,天顶,retired,俄罗斯,SL,1999-03-28,4.6,0.42,0,0,0,45,1,,36,33,3,0.9167,False,2
+h-iia,H-IIA,H-IIA,H-II,H-II,retired,日本,MHI,2001-08-29,53,4,285,10000,4100,2260,2,90000000,35,35,0,1.0,False,2
+zenit-2,Zenit-2,天顶Zenit-2,Zenith,天顶,retired,乌克兰,OKB-586,1985-04-13,57,3.9,459,13740,,7300,2,,35,29,6,0.8286,False,2
+proton-m,Proton-M,质子-M,Proton / UR-500,质子号,active,俄罗斯,KhSC,2004-03-15,,,,,,,,,33,30,3,0.9091,False,9
+pegasus-xl,Pegasus XL,飞马座XL,Pegasus,飞马座,active,美国,OSC,1994-06-27,17.6,1.27,23,443,0,580,3,40000000,32,29,3,0.9062,False,4
+kuaizhou-1a,Kuaizhou 1A,快舟一号甲,Kuaizhou,快舟,active,中国,EP,2017-01-09,19.4,1.4,30,300,,,4,,31,28,3,0.9032,False,2
+rokot-briz-km,Rokot/Briz-KM,轰鸣/Briz-KM,Rokot,轰鸣,active,俄罗斯,VKO,2000-05-16,29,2.5,107,1850,0,1870,3,,31,28,3,0.9032,False,1
+delta-2914,Delta 2914,德尔塔2914,Delta,德尔塔,retired,美国,MDC,1974-04-13,35,2.44,130,724,,2287,4,,30,28,2,0.9333,False,22
+thorad-slv-2g-agena-d,Thorad SLV-2G Agena D,雷神ad SLV-2G Agena D,Thor,雷神,retired,美国,MDC,1966-08-09,32.9,2.44,91,,,1444,3,19560000,30,29,1,0.9667,False,25
+atlas-agena-b,Atlas Agena B,宇宙神Agena B,Atlas,宇宙神,retired,美国,USAF,1961-01-31,20.27,3.05,130,,,363,,14210000,29,21,8,0.7241,False,37
+soyuz-2-1b,Soyuz 2.1b,联盟2.1b,Soyuz,联盟,active,俄罗斯,PRSC,2008-07-26,46.3,2.95,312,8200,3250,,3,80000000,26,26,0,1.0,False,15
+soyuz-2-1b-fregat,Soyuz 2.1b/Fregat,联盟2.1b/Fregat,Soyuz,联盟,active,俄罗斯,PRSC,2006-12-27,46.3,2.95,312,8200,3250,4150,4,80000000,26,24,2,0.9231,False,15
+atlas-iia,Atlas IIA,宇宙神IIA,Atlas,宇宙神,retired,美国,LMT,1992-06-10,47.54,3.04,204,6580,2810,2479,3,,23,23,0,1.0,False,37
+atlas-v-551,Atlas V 551,宇宙神V 551,Atlas,宇宙神,retired,美国,ULA,2006-01-19,59.7,3.8,573,18850,8890,12269,2,153000000,23,23,0,1.0,False,37
+long-march-2f-g,Long March 2F/G,长征二号F/G,Long March,长征,active,中国,CASC,2011-10-31,62,3.35,464,8399,,,2,,23,23,0,1.0,False,38
+scout-b,Scout B,侦察兵B,Scout,侦察兵,retired,美国,Vought,1965-08-10,25,1.01,17,143,,513,4,8660000,23,21,2,0.913,False,8
+dnepr,Dnepr,Dnepr,Dnepr,Dnepr,retired,俄罗斯,ISCK,1999-04-21,,,,,,,,,22,21,1,0.9545,False,0
+vega,Vega,织女星,Vega,织女星,retired,意大利,Avio,2012-02-13,29.9,3.02,137,1500,,2974,4,37000000,22,20,2,0.9091,False,2
+r-36o-8k69,R-36O 8K69,R-36O8K69,R-36O,R-36O,retired,乌克兰,OKB-586,1965-07-28,32.6,3,182,,,,2,,21,19,2,0.9048,False,1
+soyuz-2-1a-fregat-m,Soyuz 2.1a/Fregat-M,联盟2.1a/Fregat-M,Soyuz,联盟,active,俄罗斯,PRSC,2010-10-19,46.3,2.95,312,7020,,4149,3,80000000,20,19,1,0.95,False,15
+long-march-11,Long March 11,长征十一号,Long March,长征,active,中国,CASC,2015-09-25,20,2,58,500,0,1177,4,,18,18,0,1.0,False,38
+pslv,PSLV,PSLV,PSLV,PSLV,active,印度,ISRO,2007-04-23,44,2.8,230,3800,1200,4847,4,16000000,18,18,0,1.0,False,3
+ceres-1,Ceres-1,谷神星一号,Ceres-1,谷神星一号,active,中国,GE,2020-11-07,,,,350,,598,4,,17,15,2,0.8824,False,1
+kinetica-1,Kinetica 1,力箭一号,Kinetica 1,Kinetica 1,active,中国,CAS,2022-07-27,30,2.65,135,2000,,1961,4,,17,16,1,0.9412,False,0
+delta-iv-heavy,Delta IV Heavy,德尔塔IV 重型,Delta,德尔塔,retired,美国,ULA,2004-12-21,72,5,733,28370,14210,8674,2,350000000,16,15,1,0.9375,False,22
+atlas-agena-d,Atlas Agena D,宇宙神Agena D,Atlas,宇宙神,retired,美国,Convair,1963-07-12,36,3,155,1000,,1340,2,,15,15,0,1.0,False,37
+falcon-heavy,Falcon Heavy,猎鹰重型,Falcon,猎鹰,active,美国,SpX,2018-02-06,70,12.2,1400,63800,26700,22819,3,90000000,14,14,0,1.0,True,2
+gslv-mk-ii,GSLV Mk II,GSLV Mk II,GSLV,GSLV,active,印度,ISRO,2010-04-15,49,2.8,401,0,2500,7420,3,,14,12,2,0.8571,False,2
+north-american-x-15,North American X-15,North American X-15,North American X-15,North American X-15,retired,美国,North American Aviation,1959-06-08,15.47,6.61,15195,,,286,1,,13,12,1,0.9231,True,0
+saturn-v,Saturn V,土星五号,Saturn,土星,retired,美国,NASA,1967-11-09,110.6,10.1,2970,140000,,35100,3,,13,12,1,0.9231,False,2
+thor-agena-d,Thor Agena D,雷神Agena D,Thor,雷神,retired,美国,MDC,1962-06-28,31,2.44,56,,,667,2,22170000,13,11,2,0.8462,False,25
+thorad-slv-2h-agena-d,Thorad SLV-2H Agena D,雷神ad SLV-2H Agena D,Thor,雷神,retired,美国,MDC,1969-06-05,34,2.44,88,,,1571,3,,13,12,1,0.9231,False,25
+minotaur-i,Minotaur I,米诺陶一号,Minotaur,米诺陶,active,美国,OSC,2000-01-27,19.21,1.67,36,580,,935,5,,12,12,0,1.0,False,3
+smart-dragon-3,Smart Dragon 3,捷龙三号,Smart Dragon,捷龙,active,中国,CHNR,2022-12-09,32,2.64,140,,,,,,12,12,0,1.0,False,0
+titan-ii,Titan II,泰坦II,Titan,泰坦,retired,美国,NASA,1964-04-08,33.2,3.05,154,3850,,1913,2,,12,12,0,1.0,False,21
+ariane-1,Ariane 1,阿丽亚娜1,Ariane,阿丽亚娜,retired,法国,Aérospatiale,1979-12-24,50,3.8,207,1400,1850,2771,4,,11,9,2,0.8182,False,15
+ariane-3,Ariane 3,阿丽亚娜3,Ariane,阿丽亚娜,retired,法国,Aérospatiale,1984-08-04,49.13,3.8,234,,2700,5100,3,,11,10,1,0.9091,False,15
+shavit-2,Shavit-2,沙维特-2,Shavit,沙维特,active,以色列,IAI,1995-04-05,,,,,,,,,11,9,2,0.8182,False,0
+vanguard,Vanguard,先锋号,Vanguard,Vanguard,retired,美国,LMT,1957-10-23,23,1.14,10,9,,123,3,,11,3,8,0.2727,False,0
+juno-ii,Juno II,朱诺二号,Juno II,Juno II,retired,美国,ABMA,1958-12-06,24,2.67,55,41,,654,4,,10,5,5,0.5,False,0
+long-march-12,Long March 12,长征十二号,Long March,长征,active,中国,CASC,2024-11-30,62,3.8,428,12000,,5000,,,10,10,0,1.0,False,38
+long-march-2c-yz-1s,Long March 2C/YZ-1S,长征2C/YZ-1S,Long March,长征,active,中国,CASC,2018-10-09,42,3.35,233,3850,1250,2962,3,,10,9,1,0.9,False,38
+long-march-7,Long March 7,长征七号,Long March,长征,active,中国,CASC,2016-06-25,53.1,3.35,,13500,5500,7128,2,,10,10,0,1.0,False,38
+saturn-i,Saturn I,土星一号,Saturn,土星,retired,美国,CHR,1961-10-27,55,6.6,510,9100,,6700,3,,10,10,0,1.0,False,2
+saturn-ib,Saturn IB,土星1B,Saturn,土星,retired,美国,NASA,1966-02-26,43.2,6.61,590,21000,,7100,2,,10,9,1,0.9,False,2
+soyuz-fg,Soyuz-FG,联盟-FG,Soyuz-FG,Soyuz-FG,retired,俄罗斯,PRSC,2003-06-02,4.95,2.68,305,7100,,,3,,10,10,0,1.0,False,0
+atlas-d,Atlas D,宇宙神D,Atlas,宇宙神,retired,美国,Convair,1959-04-14,25.15,3,119,1400,,1880,1,,9,6,3,0.6667,False,37
+h-1,H-1,H-1,H-1,H-1,retired,日本,MHI,1986-08-12,42,2.44,142,3200,1100,,3,,9,9,0,1.0,False,0
+h-iib,H-IIB,H-IIB,H-II,H-II,retired,日本,MHI,2009-09-10,56.6,5.2,551,16500,8000,9000,2,112500000,9,9,0,1.0,False,2
+lvm-3-gslv-mk-iii,LVM-3 (GSLV Mk III),LVM-3,GSLV,GSLV,active,印度,ISRO,2014-12-18,43.4,4,629,10000,5000,11898,3,46000000,9,9,0,1.0,False,2
+long-march-5,Long March 5,长征五号,Long March,长征,active,中国,CASC,2016-11-03,57,5,867,25000,14000,10600,2,,9,9,0,1.0,False,38
+thor-delta,Thor Delta,雷神Delta,Thor,雷神,retired,美国,MDC,1960-05-13,31,2.44,54,226,,667,3,7270000,9,8,1,0.8889,False,25
+vostok-l-8k72,Vostok-L 8K72,东方号-L 8K72,Vostok,东方号,retired,俄罗斯,OKB-1,1958-09-23,30.84,2.6,277,4000,,3956,2,,9,3,6,0.3333,False,3
+antares-230-plus,Antares 230+,安塔瑞斯230+,Antares,安塔瑞斯,retired,美国,NGSS,2019-11-02,42.5,3.9,286,8200,,3844,3,,8,8,0,1.0,False,3
+blue-scout-jr,Blue Scout Jr,蓝侦察兵Jr,Blue Scout,蓝侦察兵,retired,美国,Vought,1960-09-21,12.4,0.79,5,,,222,4,,8,8,0,1.0,False,1
+feng-bao-1,Feng Bao 1,Feng Bao 1,Feng Bao 1,Feng Bao 1,retired,中国,CASC,1972-08-10,33,3.35,191,2500,,3000,2,,8,4,4,0.5,False,0
+hyperbola-1,Hyperbola-1,双曲线一号,Hyperbola-1,Hyperbola-1,active,中国,i-Space,2019-07-25,38,2.5,,300,,,4,,8,4,4,0.5,False,0
+little-joe,Little Joe,小乔,Little Joe,小乔,retired,美国,North American Aviation,1959-08-21,17,,,,,,1,,8,3,5,0.375,False,1
+n-2,N-2,N-2,N-2,N-2,retired,日本,MHI,1981-02-11,35,2.44,132,2000,730,2278,3,,8,8,0,1.0,False,0
+thor-burner-2a,Thor Burner 2A,雷神Burner 2A,Thor,雷神,retired,美国,MDC,1971-10-14,23,2.44,50,,,750,3,,8,8,0,1.0,False,25
+vega-c,Vega-C,织女星-C,Vega,织女星,active,意大利,Avio,2022-07-13,34.8,3,210,3300,,2974,4,48000000,8,7,1,0.875,False,2
+angara-1-2,Angara 1.2,安加拉1.2,Angara,安加拉,active,俄罗斯,KhSC,2014-07-09,41.5,2.9,171,3700,,1920,2,31000000,7,7,0,1.0,False,4
+astra-rocket-3,Astra Rocket 3,阿斯特拉火箭3,Astra Rocket,阿斯特拉,retired,美国,AS,2020-09-12,11.6,1.32,,100,,140,2,2500000,7,2,5,0.2857,False,1
+atlas-g-centaur,Atlas G Centaur,宇宙神G Centaur,Atlas,宇宙神,retired,美国,Convair,1984-06-09,38,3.05,166,3630,,1896,2,,7,6,1,0.8571,False,37
+ceres-1s,Ceres-1S,谷神星一号S,Ceres-1,谷神星一号,active,中国,GE,2023-09-05,,,,350,,598,4,,7,7,0,1.0,False,1
+delta-3910-pam,Delta 3910/PAM,德尔塔3910/PAM,Delta,德尔塔,retired,美国,MDC,1980-11-15,35,2.44,191,1087,,3188,4,,7,7,0,1.0,False,22
+firefly-alpha,Firefly Alpha,萤火虫阿尔法,Firefly Alpha,萤火虫,active,美国,FA,2021-09-03,29.6,1.82,54,1000,,736,2,15000000,7,4,3,0.5714,False,1
+h-ii,H-II,H-II,H-II,H-II,retired,日本,MHI,1994-02-03,49,4,260,10060,3930,,2,,7,6,1,0.8571,False,2
+h3-22,H3-22,H3-22,H3,H3,active,日本,MHI,2023-03-07,63,5.27,,,5400,7542,2,50000000,7,5,2,0.7143,False,3
+kuaizhou-11,Kuaizhou 11,快舟十一号,Kuaizhou,快舟,active,中国,EP,2020-07-10,,2.2,78,1000,,,3,,7,6,1,0.8571,False,2
+long-march-2f,Long March 2F,长征二号F,Long March,长征,retired,中国,CASC,1999-11-19,62,3.35,464,8400,,5985,2,,7,7,0,1.0,False,38
+m-v,M-V,M-V,Mu,缪,retired,日本,IHI,1997-02-12,30.8,2.5,137,1800,,3780,4,,7,6,1,0.8571,False,5
+n-i,N-I,N-I,N-I,N-I,retired,日本,MHI,1975-09-09,34,2.44,131,1200,360,,3,,7,6,1,0.8571,False,0
+simorgh,Simorgh,凤凰,Simorgh,Simorgh,active,伊朗,ISA,2017-07-27,,,,,,,,,7,2,5,0.2857,False,0
+titan-34d,Titan 34D,泰坦34D,Titan,泰坦,retired,美国,LMT,1983-06-20,50,3.05,723,14515,5000,11279,2,150000000,7,5,2,0.7143,False,21
+titan-ivb,Titan IVB,泰坦IVB,Titan,泰坦,retired,美国,LMT,1997-10-15,,,,,,,,,7,6,1,0.8571,False,21
+ariane-2,Ariane 2,阿丽亚娜2,Ariane,阿丽亚娜,retired,法国,Aérospatiale,1986-05-31,49.13,3.8,215,,2175,2580,3,,6,5,1,0.8333,False,15
+ariane-62,Ariane 62,阿丽亚娜62,Ariane,阿丽亚娜,active,法国,AG,2024-07-09,63,5.4,530,10900,5100,10370,2,85000000,6,6,0,1.0,False,15
+delta-2910,Delta 2910,德尔塔2910,Delta,德尔塔,retired,美国,MDC,1978-01-22,35,2.44,131,,,2560,3,,6,6,0,1.0,False,22
+epsilon,Epsilon,艾普西隆,Epsilon,艾普西隆,active,日本,JAXA,2013-09-14,24.4,2.5,91,,,2271,4,39000000,6,5,1,0.8333,False,1
+gslv,GSLV,GSLV,GSLV,GSLV,active,印度,ISRO,2001-04-18,49.13,2.8,414,5000,2500,4860,3,47000000,6,2,4,0.3333,False,2
+juno-i,Juno-I,红石Juno-I,Redstone,红石,retired,美国,CHR,1958-01-31,21.2,1.78,29,11,,416,4,,6,3,3,0.5,False,1
+launcherone,LauncherOne,发射者一号,LauncherOne,LauncherOne,retired,美国,VO,2020-05-25,16,1.6,30,500,,327,2,12000000,6,4,2,0.6667,False,0
+long-march-8,Long March 8,长征八号,Long March,长征,active,中国,CASC,2020-12-22,50.34,3.35,356,8100,2800,4800,2,,6,6,0,1.0,False,38
+project-pilot,Project Pilot,Project Pilot,Project Pilot,Project Pilot,retired,美国,USN,1958-07-04,4.4,0.76,0,1,,125,5,,6,0,6,0.0,False,0
+proton-k-17s40,Proton-K/17S40,质子号Proton-K/17S40,Proton / UR-500,质子号,retired,俄罗斯,KhSC,1997-06-06,59,4.15,708,6000,,8847,4,,6,6,0,1.0,False,9
+redstone,Redstone,红石,Redstone,红石,retired,美国,CHR,1960-11-21,25.41,1.78,30,,,,1,,6,5,1,0.8333,False,1
+starship,Starship,星舰,Starship,星舰,retired,美国,SpX,2023-04-20,121.3,9,5000,15000,,73550,2,,6,4,2,0.6667,True,2
+diamant-b,Diamant B,钻石B,Diamant,钻石,retired,法国,Société d'étude et de réalisation d'engins balistiques,1970-03-10,23.5,1.34,18,160,,396,3,,5,3,2,0.6,False,2
+falcon-1,Falcon 1,猎鹰1号,Falcon,猎鹰,retired,美国,SpX,2006-03-24,22.25,1.7,33,470,,454,2,7000000,5,2,3,0.4,False,2
+lambda-4s,Lambda 4S,Lambda 4S,Lambda 4S,Lambda 4S,retired,日本,ISAS,1966-09-26,16.5,0.74,9,26,,,4,,5,1,4,0.2,False,0
+little-joe-ii,Little Joe II,小乔II,Little Joe,小乔,retired,美国,Convair,1963-08-28,26.2,3.9,,,,,1,,5,4,1,0.8,False,1
+momo-v0,MOMO v0,MOMOv0,MOMO,MOMO,retired,日本,ISTECH,2017-07-30,9.9,0.5,1,,,12,1,,5,1,4,0.2,False,1
+minotaur-iv,Minotaur IV,米诺陶IV,Minotaur,米诺陶,active,美国,OA,2010-09-26,23.9,2.35,86,1735,0,2200,4,,5,5,0,1.0,False,3
+nuri,Nuri,世界号,KSLV,KSLV,active,韩国,KARI,2021-10-21,47.2,3.5,200,2600,,2612,3,,5,4,1,0.8,False,2
+pslv-dl,PSLV-DL,PSLV-DL,PSLV,PSLV,active,印度,ISRO,2019-01-24,44,2.8,,3800,1200,,4,,5,4,1,0.8,False,3
+pegasus-xl-haps,Pegasus XL HAPS,飞马座XL HAPS,Pegasus,飞马座,active,美国,OSC,1997-12-23,17.6,1.27,23,443,0,580,4,40000000,5,5,0,1.0,False,4
+safir,Safir,使者,Nodong,芦洞,active,伊朗,ISA,2008-08-16,22,1.25,26,0,0,255,2,,5,4,1,0.8,False,1
+scout-b-1,Scout B-1,侦察兵B-1,Scout,侦察兵,retired,美国,Vought,1971-08-16,22,1.02,17,,,440,4,,5,5,0,1.0,False,8
+start-1,Start-1,起点-1,Start,起点,retired,俄罗斯,MITT,1993-03-25,22.7,1.61,47,632,,887,4,9000000,5,5,0,1.0,False,0
+aslv,ASLV,ASLV,ASLV,ASLV,retired,印度,ISRO,1987-03-24,23.5,1,41,150,,910,5,,4,2,2,0.5,False,0
+athena-i,Athena I,雅典娜I,Athena,雅典娜,retired,美国,LMT,1995-08-15,18.9,2.36,66,820,,1900,3,,4,3,1,0.75,False,1
+chollima-1,Chollima-1,大浦洞Chollima-1,Taepodong,大浦洞,active,朝鲜,KCST,2023-05-30,,,,,,,,,4,1,3,0.25,False,2
+commercial-titan-iii,Commercial Titan III,泰坦Commercial Titan III,Titan,泰坦,retired,美国,LMT,1990-01-01,47.3,3.05,680,14742,4990,,3,,4,4,0,1.0,False,21
+diamant-a,Diamant A,钻石A,Diamant,钻石,retired,法国,Société d'étude et de réalisation d'engins balistiques,1965-11-26,18.95,1.34,18,160,,301,3,,4,4,0,1.0,False,2
+gravity-1,Gravity-1,引力一号,Gravity-1,Gravity-1,retired,中国,OrienSpace,2024-01-11,29.4,,405,6500,,5880,3,,4,4,0,1.0,False,0
+k65m-rb,K65M-RB,K65M-RB,K65M-RB,K65M-RB,retired,俄罗斯,NP,1980-12-05,32.4,2.4,109,,,1485,2,,4,4,0,1.0,False,0
+kosmos-11k65,Kosmos 11K65,宇宙号11K65,Kosmos,宇宙号,retired,俄罗斯,RVSN RF,1966-11-16,26,2.4,107,1400,,,2,,4,2,2,0.5,False,4
+long-march-5b,Long March 5B,长征五号B,Long March,长征,active,中国,CASC,2020-05-05,53.66,5,837,25000,,10565,1,,4,4,0,1.0,False,38
+mu-3c,Mu-3C,缪-3C,Mu,缪,retired,日本,ISAS,1974-02-16,20.2,1.41,41,195,,1932,4,,4,3,1,0.75,False,5
+n1,N1,N1 火箭,N1,N1,retired,俄罗斯,RFSA,1969-02-21,105,17,2750,95000,,45400,5,,4,0,4,0.0,False,0
+nike-cajun,Nike Cajun,Nike Cajun,Nike Cajun,Nike Cajun,retired,美国,NASA,1956-07-06,7.7,0.42,0,,,246,2,,4,4,0,1.0,False,0
+proton-k-briz-m,Proton-K/Briz-M,质子号Proton-K/Briz-M,Proton / UR-500,质子号,retired,俄罗斯,KhSC,1999-07-05,57,4.15,710,19760,,8847,4,,4,3,1,0.75,False,9
+sarge,SARGE,SARGE,SARGE,SARGE,active,美国,EXOS,2018-08-25,11,0.51,,,,24,1,,4,0,4,0.0,True,0
+slv-3,SLV-3,SLV-3,SLV-3,SLV-3,retired,印度,ISRO,1979-08-10,22,1,17,40,,503,4,,4,3,1,0.75,False,0
+zhuque-2e-block-2,Zhuque-2E Block 2,朱雀-2E Block 2,Zhuque,朱雀,active,中国,LS,2026-05-14,55.9,3.35,267,6000,,3312,2,,4,4,0,1.0,False,3
+athena-ii,Athena II,雅典娜II,Athena,雅典娜,retired,美国,LMT,1998-01-07,28.2,2.36,120,2065,593,1900,4,,3,2,1,0.6667,False,1
+atlas-v-n22,Atlas V N22,宇宙神V N22,Atlas,宇宙神,active,美国,ULA,2019-12-20,58,3.8,,13034,,,2,110000000,3,3,0,1.0,False,37
+atlas-able,Atlas-Able,宇宙神-Able,Atlas,宇宙神,retired,美国,Convair,1959-11-26,35,3.05,120,,250,1587,3,,3,0,3,0.0,False,37
+black-brant-ix,Black Brant IX,Black Brant IX,Black Brant IX,Black Brant IX,active,加拿大,MAC,1982-03-16,12.2,0.46,2,,,,2,,3,3,0,1.0,False,0
+delta-2310,Delta 2310,德尔塔2310,Delta,德尔塔,retired,美国,MDC,1974-11-15,35,2.44,131,,,1737,3,,3,3,0,1.0,False,22
+delta-2313,Delta 2313,德尔塔2313,Delta,德尔塔,retired,美国,MDC,1974-01-19,35,2.44,131,500,,1737,3,,3,2,1,0.6667,False,22
+delta-3910,Delta 3910,德尔塔3910,Delta,德尔塔,retired,美国,MDC,1980-02-14,35,2.44,190,,,3188,3,,3,3,0,1.0,False,22
+europa-i,Europa I,欧罗巴I,Europa,欧罗巴,retired,"FRA,ITA,DEU,GBR,BEL,NLD,AUS",ELDO,1968-11-29,33,3.05,104,200,200,1500,3,,3,0,3,0.0,False,1
+kairos,KAIROS,KAIROS,KAIROS,KAIROS,active,日本,Space One,2024-03-13,18,1.35,,250,,,4,9000000,3,0,3,0.0,False,0
+kaituozhe-1,Kaituozhe-1,开拓者-1,Kaituozhe,开拓者,retired,中国,CASIC,2001-09-15,18,2,20,100,,,4,,3,0,3,0.0,False,0
+luna,Luna,Luna,Luna,Luna,retired,俄罗斯,LA,1970-09-21,,,,,,,,,3,3,0,1.0,False,0
+mu-3h,Mu-3H,缪-3H,Mu,缪,retired,日本,ISAS,1977-02-19,23.8,1.41,44,300,,2150,5,,3,3,0,1.0,False,5
+naro-1,Naro-1,罗老号,KSLV,KSLV,retired,韩国,KARI,2009-08-25,,,,,,,,,3,1,2,0.3333,False,2
+new-glenn,New Glenn,新格伦,New Glenn,新格伦,active,美国,BO,2025-01-16,98,7,,45000,13000,17126,2,,3,2,1,0.6667,True,1
+qaem-100,Qaem 100,卡伊姆100,Qaem 100,Qaem 100,active,伊朗,IRGCAF,2023-03-04,,,,80,,,3,,3,2,1,0.6667,False,0
+qased,Qased,信使,Qased,Qased,active,伊朗,IRGCAF,2020-04-22,,1.25,,50,,290,3,,3,3,0,1.0,False,0
+sslv,SSLV,SSLV,SSLV,SSLV,active,印度,ISRO,2022-08-07,34,2,120,500,,,4,,3,2,1,0.6667,False,0
+safir-1b,Safir 1B,芦洞Safir 1B,Nodong,芦洞,active,伊朗,ISA,2012-05-23,22,1.25,26,0,0,255,2,,3,0,3,0.0,False,1
+soyuz-2-1a-fregat,Soyuz 2.1a/Fregat,联盟2.1a/Fregat,Soyuz,联盟,active,俄罗斯,PRSC,2006-10-19,,,,,,,,,3,2,1,0.6667,False,15
+strela,Strela,Strela,Strela,Strela,retired,俄罗斯,KhSC,2003-12-05,,,,,,,,,3,3,0,1.0,False,0
+titan-402a-ius,Titan 402A IUS,泰坦402A IUS,Titan,泰坦,retired,美国,LMT,1989-06-14,54,3.05,910,21680,,14200,3,,3,3,0,1.0,False,21
+titan-404a,Titan 404A,泰坦404A,Titan,泰坦,retired,美国,LMT,1992-11-28,54,3.05,906,17700,,14200,2,,3,3,0,1.0,False,21
+trailblazer-2,Trailblazer 2,开拓者2,Trailblazer,开拓者,retired,美国,NASA,1961-12-14,15.7,0.79,6,,,547,4,,3,3,0,1.0,False,0
+zhuque-2,Zhuque-2,朱雀二号,Zhuque,朱雀,retired,中国,LS,2022-12-14,49.5,3.35,229,4000,,2680,2,,3,2,1,0.6667,False,3
+zhuque-2e,Zhuque-2E,朱雀-2E,Zhuque,朱雀,active,中国,LS,2024-11-27,49.5,3.35,229,6000,,2880,2,,3,2,1,0.6667,False,3
+angara-a5-blok-dm-03,Angara A5/Blok DM-03,安加拉A5/Blok DM-03,Angara,安加拉,active,俄罗斯,KhSC,2021-12-27,55.4,8.86,773,24500,7000,9600,3,31000000,2,1,1,0.5,False,4
+antares-110,Antares 110,安塔瑞斯110,Antares,安塔瑞斯,retired,美国,OSC,2013-04-21,40.5,3.9,276,4450,,3265,2,,2,2,0,1.0,False,3
+antares-120,Antares 120,安塔瑞斯120,Antares,安塔瑞斯,retired,美国,OSC,2014-01-09,40.5,3.9,276,4600,,3265,2,80000000,2,2,0,1.0,False,3
+ariane-64,Ariane 64,阿丽亚娜64,Ariane,阿丽亚娜,active,法国,AG,2026-06-17,63,5.4,,21900,11700,,2,,2,2,0,1.0,False,15
+black-arrow,Black Arrow,黑箭,Black Arrow,Black Arrow,retired,英国,Royal Aircraft Establishment,1969-06-27,13,2,18,135,,256,3,,2,1,1,0.5,False,0
+ceres-2,Ceres-2,Ceres-2,Ceres-2,Ceres-2,active,中国,GE,2026-01-17,,3.35,98,2000,,,4,,2,1,1,0.5,False,0
+chang-e,Chang'e,Chang'e,长征,长征,retired,中国,CASC,2020-12-03,,,,,,,1,,2,2,0,1.0,False,0
+delta-0900,Delta 0900,德尔塔0900,Delta,德尔塔,retired,美国,MDC,1972-07-23,34,2.44,116,1300,,2500,3,,2,2,0,1.0,False,22
+delta-2913,Delta 2913,德尔塔2913,Delta,德尔塔,retired,美国,MDC,1975-08-09,35,2.44,131,2000,700,2560,3,,2,2,0,1.0,False,22
+h3-24,H3-24,H3-24,H3,H3,active,日本,MHI,2025-10-26,63,5.27,,,7900,12142,2,50000000,2,2,0,1.0,False,3
+kinetica-2,Kinetica 2,Kinetica 2,Kinetica 2,Kinetica 2,active,中国,CAS,2026-03-30,52,3.35,625,12000,,7515,2,,2,2,0,1.0,True,0
+kuaizhou,Kuaizhou,快舟,Kuaizhou,快舟,retired,中国,CASIC,2013-09-25,11,1.4,20,0,0,,4,,2,2,0,1.0,False,2
+momo-v1,MOMO v1,MOMOv1,MOMO,MOMO,active,日本,ISTECH,2021-07-03,10.1,0.5,1,,,14,1,,2,2,0,1.0,False,1
+pslv-ql,PSLV-QL,PSLV-QL,PSLV,PSLV,active,印度,ISRO,2019-04-01,44,2.8,287,1500,,2969,4,,2,2,0,1.0,False,3
+r-36o-8k69m,R-36O 8K69M,R-36O8K69M,R-36O,R-36O,retired,乌克兰,OKB-586,1970-09-25,35,3,180,,,,2,,2,2,0,1.0,False,1
+space-launch-system-sls,Space Launch System (SLS),太空发射系统 SLS,Space Launch System,SLS,active,美国,NASA,2022-11-16,98,8.4,2628,95000,,39000,2,2000000000,2,2,0,1.0,False,0
+spectrum,Spectrum,Spectrum,Spectrum,Spectrum,active,德国,ISAR,2025-03-30,28,2,,1000,,675,2,,2,1,1,0.5,False,0
+sputnik-8a91,Sputnik 8A91,卫星号8A91,Sputnik,卫星号,retired,俄罗斯,OKB-1,1958-02-03,,,,,,,1,,2,1,1,0.5,False,1
+sputnik-8k74ps,Sputnik 8K74PS,卫星号 8K74PS,Sputnik,卫星号,retired,俄罗斯,OKB-1,1957-10-04,,,,,,,1,,2,2,0,1.0,False,1
+unha,Unha,大浦洞Unha,Taepodong,大浦洞,active,朝鲜,KCST,2009-04-05,,,,,,,,,2,1,1,0.5,False,2
+vls-1,VLS-1,VLS-1,VLS-1,VLS-1,retired,巴西,Department of Aerospace Science and Technology,1997-11-02,19.5,1.01,50,120,,1172,3,,2,0,2,0.0,False,0
+vulcan-vc2s,Vulcan VC2S,火神 VC2S,Vulcan,火神,active,美国,ULA,2024-01-08,61.6,5.4,663,19000,8400,9303,2,,2,2,0,1.0,False,3
+vulcan-vc4s,Vulcan VC4S,火神VC4S,Vulcan,火神,active,美国,ULA,2025-08-13,,,,,,,,,2,2,0,1.0,False,3
+zhuque-3,Zhuque-3,朱雀三号,Zhuque,朱雀,active,中国,LS,2025-12-03,76.6,4.5,660,21300,,9000,2,,2,2,0,1.0,True,3
+antares-130,Antares 130,安塔瑞斯130,Antares,安塔瑞斯,retired,美国,OSC,2014-10-28,41.9,3.9,286,5100,,3265,2,,1,0,1,0.0,False,3
+ares-i-x,Ares I-X,Ares I-X,Ares I-X,Ares I-X,retired,美国,NASA,2009-10-28,99.7,3.71,816,,,12000,1,,1,1,0,1.0,False,0
+blue-scout-ii,Blue Scout II,蓝侦察兵II,Blue Scout,蓝侦察兵,retired,美国,Vought,1961-03-03,24,1.02,16,30,,471,4,,1,0,1,0.0,False,1
+conestoga-1620,Conestoga 1620,Conestoga 1620,Conestoga 1620,Conestoga 1620,retired,美国,Space Services Inc.,1995-10-23,,,,1179,,,4,,1,0,1,0.0,False,0
+energiya,Energiya,能源号,Energiya,能源号,retired,俄罗斯,OKB-1,1987-05-15,97,17.65,2524,88000,,35129,2,,1,0,1,0.0,False,1
+energiya-buran,Energiya/Buran,能源号／暴风雪,Energiya,能源号,retired,俄罗斯,OKB-1,1988-11-15,97,17.65,2629,90400,,35301,3,,1,1,0,1.0,True,1
+eris-1,Eris-1,Eris-1,Eris,Eris,active,"AUS,SGP",GST,2025-07-29,25,2,,305,,,3,,1,0,1,0.0,False,0
+europa-ii,Europa II,欧罗巴二号,Europa,欧罗巴,retired,"FRA,ITA,DEU,GBR,BEL,NLD,AUS",ELDO,1971-11-05,31.7,3.05,111,1160,360,1512,4,,1,0,1,0.0,False,1
+hanbit-nano,HANBIT-Nano,HANBIT-Nano,HANBIT,HANBIT,active,韩国,IS,2025-12-23,21.8,1.4,18,,,245,2,,1,0,1,0.0,False,1
+hanbit-tlv,HANBIT-TLV,HANBIT-TLV,HANBIT,HANBIT,retired,韩国,IS,2023-03-19,16.3,1,9,,,150,1,,1,1,0,1.0,False,1
+hapith-i,Hapith I,Hapith I,Hapith I,Hapith I,active,中国台湾,TiSPACE,2021-09-16,10.2,2.2,3,,,,2,,1,0,1,0.0,False,0
+kslv-2-tlv,KSLV 2 TLV,KSLV2 TLV,KSLV,KSLV,retired,韩国,KARI,2018-11-28,,,,,,,1,,1,1,0,1.0,False,2
+long-march-10b,Long March 10B,长征10B,Long March,长征,active,中国,CASC,2026-07-10,63,5,760,16000,,8728,2,,1,1,0,1.0,True,38
+long-march-12a,Long March 12A,长征12A,Long March,长征,active,中国,CASC,2025-12-23,69,3.8,,12000,,5250,2,,1,1,0,1.0,True,38
+long-march-12b,Long March 12B,长征12B,Long March,长征,active,中国,CASC,2026-06-01,72,4.37,,20000,,7940,2,,1,1,0,1.0,True,38
+minotaur-v,Minotaur V,米诺陶V,Minotaur,米诺陶,active,美国,OSC,2013-09-07,23.9,2.35,36,1735,0,1600,5,,1,1,0,1.0,False,3
+miura-1,Miura 1,米乌拉1,Miura,米乌拉,active,西班牙,PLD Space,2023-10-07,12.7,0.7,3,,,30,1,,1,1,0,1.0,True,0
+orion-abort-test-booster,Orion Abort Test Booster,Orion Abort Test Booster,Orion Abort Test Booster,Orion Abort Test Booster,retired,美国,NASA,2019-07-02,,5.5,,,,2200,1,,1,1,0,1.0,False,0
+pallas-1,Pallas-1,Pallas-1,Pallas-1,Pallas-1,active,中国,GE,2026-09-01,49.6,3.35,283,7000,,3435,3,,1,1,0,1.0,True,0
+rs1,RS1,RS1,RS1,RS1,retired,美国,ABL,2023-01-10,26.8,1.83,,1350,400,485,2,12000000,1,0,1,0.0,False,0
+rokot-briz-k,Rokot/Briz-K,轰鸣/Briz-K,Rokot,轰鸣,retired,俄罗斯,KhSC,1990-11-20,29,2.5,107,1850,,1870,3,41800000,1,1,0,1.0,False,1
+spark,SPARK,SPARK,SPARK,SPARK,retired,美国,SNL,2015-11-04,,,,,,,,,1,0,1,0.0,False,0
+sparta,SPARTA,SPARTA,SPARTA,SPARTA,retired,美国,CHR,1966-11-28,21.8,1.78,30,45,,416,3,,1,1,0,1.0,False,0
+sr75,SR75,SR75,SR75,SR75,active,德国,HYI,2024-05-03,,0.64,,,,75,1,,1,1,0,1.0,False,0
+soyuz-2-1a-volga,Soyuz 2.1a/Volga,联盟2.1a/Volga,Soyuz,联盟,active,俄罗斯,PRSC,2004-11-08,19.6,2.68,,,,4149,3,80000000,1,1,0,1.0,False,15
+soyuz-5,Soyuz-5,联盟五号,Soyuz-5,联盟五号,active,俄罗斯,RSC,2026-04-30,65.26,4.1,525,17000,5000,7257,3,,1,1,0,1.0,False,0
+terran-1,Terran 1,人族一号,Terran,人族,retired,美国,RS,2023-03-23,35,2.3,,1479,,920,2,12000000,1,0,1,0.0,False,1
+tianlong-2,Tianlong-2,天龙二号,Tianlong-2,Tianlong-2,active,中国,SP,2023-04-02,32.8,3.35,150,2000,,1863,3,,1,1,0,1.0,False,0
+tianlong-3,Tianlong-3,Tianlong-3,Tianlong-3,Tianlong-3,active,中国,SP,2026-04-03,72,3.8,600,17000,,8100,3,,1,0,1,0.0,True,0
+titan-34d-ius,Titan 34D IUS,泰坦34D IUS,Titan,泰坦,retired,美国,LMT,1982-10-30,52.4,3.05,725,,5000,11279,2,,1,1,0,1.0,False,21
+vikram-i,Vikram-I,维克拉姆-I,Vikram,维克拉姆,active,印度,Skyroot,2026-07-18,20,1.7,,350,,1200,4,,1,1,0,1.0,False,0
+angara-a5,Angara A5,安加拉A5,Angara,安加拉,development,俄罗斯,KhSC,,55.4,8.86,773,24500,,9600,2,,0,0,0,,False,4
+ariane-6,Ariane 6,阿丽亚娜6,Ariane,阿丽亚娜,development,法国,AG,,63,5.4,,21650,11500,,2,,0,0,0,,False,15
+astra-rocket-4,Astra Rocket 4,阿斯特拉4,Astra Rocket,阿斯特拉,development,美国,AS,,18.9,1.8,30,750,,310,2,5000000,0,0,0,,False,1
+atlas-v,Atlas V,宇宙神V,Atlas,宇宙神,development,美国,ULA,,60,,650,,,3826,2,109000000,0,0,0,,False,37
+baguette-one,Baguette One,法棍One,Baguette,法棍,development,法国,HyPrSpace,,10,0.8,,0,0,,1,,0,0,0,,False,0
+callisto,Callisto,Callisto,Callisto,Callisto,development,法国,CNES,,13,1.1,,,,46,1,,0,0,0,,True,0
+epsilon-s,Epsilon S,艾普西隆S,Epsilon,艾普西隆,development,日本,JAXA,2013-09-14,24.4,2.5,91,,,2158,4,39000000,0,0,0,,False,1
+firefly-alpha-block-2,Firefly Alpha Block 2,萤火虫Block 2,Firefly Alpha,萤火虫,development,美国,FA,,31.6,1.82,54,1030,,736,2,15000000,0,0,0,,False,1
+h3,H3,H3,H3,H3,development,日本,MHI,,63,5.27,574,,6500,,2,50000000,0,0,0,,False,3
+long-march-10,Long March 10,长征十号,Long March,长征,development,中国,CASC,,92.5,5,2189,70000,,26250,3,,0,0,0,,False,38
+maia,Maia,Maia,Maia,Maia,development,法国,MaiaSpace,,50,3.5,,1500,,2940,3,,0,0,0,,True,0
+neutron,Neutron,中子号,Neutron,Neutron,cancelled,美国,RL,,40,7,480,15000,,5960,2,,0,0,0,,True,0
+new-glenn-9x4,New Glenn 9x4,新格伦9x4,New Glenn,新格伦,cancelled,美国,BO,,120,7,,70000,,25621,2,,0,0,0,,True,1
+nova,Nova,新星,Nova,新星,development,美国,Stoke,,40.2,4.2,227,3000,2500,3110,2,,0,0,0,,True,0
+prime,Prime,Prime,Prime,Prime,cancelled,英国,Orbex,,19,1.3,18,,,,2,,0,0,0,,False,0
+rfa-one,RFA One,RFA One,RFA One,RFA One,cancelled,德国,RFA,,30,2,,1600,450,100,3,3000000,0,0,0,,False,0
+ravn-x,Ravn X,Ravn X,Ravn X,Ravn X,development,美国,AEV,,,,,,,,,,0,0,0,,False,0
+sl1,SL1,SL1,SL1,SL1,development,德国,HYI,,33,2.2,,600,,,3,,0,0,0,,False,0
+skyrora-xl,Skyrora XL,Skyrora XL,Skyrora XL,Skyrora XL,cancelled,英国,SKR,,22.7,2.2,56,,,70,3,,0,0,0,,False,0
+super-heavy-prototype,Super Heavy Prototype,星舰Super Heavy Prototype,Starship,星舰,development,美国,SpX,,70,9,300,,,,1,,0,0,0,,True,2
+terran-r,Terran R,人族R,Terran,人族,development,美国,RS,,66,5.5,,20000,,9400,2,,0,0,0,,True,1
+themis-demonstrator,Themis Demonstrator,Themis Demonstrator,Themis Demonstrator,Themis Demonstrator,development,法国,AG,,28,3.5,170,,,980,1,,0,0,0,,True,0
+vector,Vector,Vector,Vector,Vector,development,美国,VEC,,,,,,,,,,0,0,0,,False,0
+vega-e,Vega-E,织女星-E,Vega,织女星,cancelled,意大利,Avio,,36.8,3,,,,,3,,0,0,0,,False,2
+vulcan,Vulcan,火神,Vulcan,火神,development,美国,ULA,,,5.4,,,,,2,,0,0,0,,False,3
+zero,ZERO,ZERO,ZERO,ZERO,cancelled,日本,ISTECH,,32,2.3,71,800,,,2,,0,0,0,,False,0
+zephyr,Zéphyr,Zéphyr,Zéphyr,Zéphyr,development,法国,LAT,,19,1.5,,100,,315,2,,0,0,0,,False,0

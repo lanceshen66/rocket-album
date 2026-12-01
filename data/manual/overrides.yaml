@@ -1,0 +1,27 @@
+# 人工校对层：这个文件里的内容永远不会被自动同步覆盖。
+#
+# exclude:   不想收录的型号（LL2 里的原始 name）
+# zh:        中文名覆盖（默认用内置词典 + 家族名规则生成）
+# image:     指定图片 URL 覆盖 LL2 的图（换成 Commons 上更清楚的那张）
+# family:    LL2 里 family 为空的型号，用这里补家族名，便于归并
+#
+# 例：
+# exclude:
+#   - Apollo LM
+# zh:
+#   Falcon 9 Block 5: 猎鹰9号 Block 5
+# image:
+#   Falcon 9 Block 5: https://upload.wikimedia.org/...
+
+exclude:
+  - Apollo LM
+  - Unknown Launch Vehicle
+  - Gaganyaan Abort Test Booster
+
+zh: {}
+
+image: {}
+
+family:
+  H-1: H-1
+  Chang'e: 长征

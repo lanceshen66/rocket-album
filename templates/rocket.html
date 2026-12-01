@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block title %}{{ r.name_zh }}（{{ r.name }}）· 火箭图鉴{% endblock %}
+{% block content %}
+<main class="wrap">
+  <div class="crumbs"><a href="{{ root }}index.html">全部型号</a> / {{ r.family_zh }} / {{ r.name_zh }}</div>
+
+  <div class="detail">
+    <div class="visual">
+      {% if r.img %}
+      <img src="{{ root }}{{ r.img }}" alt="{{ r.name_zh }}">
+      {% else %}
+      <div class="note">暂无可用图片</div>
+      {% endif %}
+    </div>
+    <div>
+      <div style="display:flex;gap:8px;align-items:center;margin-top:6px">
+        <span class="pill {{ r.status }}" style="background:#1b2230;color:#c9d4e6">{{ r.status_zh }}</span>
+        {% if r.reusable %}<span class="pill" style="background:#1b2230;color:#c9d4e6">可复用</span>{% endif %}
+      </div>
+      <h1>{{ r.name_zh }}</h1>
+      <p class="sub">{{ r.name }} · {{ r.country_zh }} · {{ r.family_zh }}家族{% if r.manufacturer %} · {{ r.manufacturer }}{% endif %}</p>
+
+      <div class="specs">
+        {% for s in r.spec_cells %}
+        <div class="spec-cell"><span>{{ s[0] }}</span><b>{{ s[1] }}</b></div>
+        {% endfor %}
+      </div>
+
+      <div class="specs">
+        <div class="spec-cell"><span>累计发射</span><b>{{ r.launches }}</b></div>
+        <div class="spec-cell"><span>成功 / 失败</span><b>{{ r.success }} / {{ r.failure }}</b></div>
+        <div class="spec-cell"><span>成功率</span><b>{{ r.success_rate_pct }}</b></div>
+        <div class="spec-cell"><span>首飞</span><b>{{ r.maiden or '未首飞' }}</b></div>
+      </div>
+
+      {% if r.wiki %}
+      <p class="note">参考资料：<a href="{{ r.wiki }}" target="_blank" rel="noopener">{{ r.wiki }}</a></p>
+      {% endif %}
+    </div>
+  </div>
+
+  {% if r.ruler %}
+  <section class="block">
+    <h2>高度对比</h2>
+    <div class="ruler">
+      {% for row in r.ruler %}
+      <div class="row {% if row.me %}me{% endif %}">
+        <span>{{ row.name }}</span>
+        <span class="bar"><i style="width:{{ row.pct }}%"></i></span>
+        <span class="len">{{ row.label }}</span>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="note" style="margin-top:14px">对比对象为全库最高的 5 个型号{% if r.length_m %}，本型号 {{ r.length_m }} m{% endif %}。</p>
+  </section>
+  {% endif %}
+
+  {% if r.variants %}
+  <section class="block">
+    <h2>同族其他型号（{{ r.variants|length }}）</h2>
+    <table class="variants">
+      <thead><tr><th>型号</th><th>状态</th><th class="num">发射</th></tr></thead>
+      <tbody>
+        {% for v in r.variants %}
+        <tr><td>{{ v.name }}</td><td>{{ v.status_zh }}</td><td class="num">{{ v.launches }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </section>
+  {% endif %}
+
+  {% if r.description %}
+  <section class="block">
+    <h2>简介（原始英文）</h2>
+    <p class="desc">{{ r.description }}</p>
+  </section>
+  {% endif %}
+
+  <section class="block">
+    <h2>图片来源</h2>
+    <p class="note">
+      {% if r.image_meta %}
+      来自 {{ r.image_meta.source }}{% if r.image_meta.credit %}，摄影／版权：{{ r.image_meta.credit }}{% endif %}{% if r.image_meta.license %}，许可：{{ r.image_meta.license }}{% endif %}。
+      {% if r.image_meta.page %}<a href="{{ r.image_meta.page }}" target="_blank" rel="noopener">原图页面</a>{% endif %}
+      {% else %}
+      本型号暂无可用图片，欢迎提交。
+      {% endif %}
+    </p>
+  </section>
+</main>
+{% endblock %}

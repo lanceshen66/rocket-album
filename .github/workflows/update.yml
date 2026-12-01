@@ -1,0 +1,79 @@
+name: daily-update
+
+on:
+  schedule:
+    - cron: "0 20 * * *"   # UTC 20:00 = 北京时间 04:00
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - "templates/**"
+      - "data/manual/**"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Pull Launch Library 2
+        env:
+          LL2_TOKEN: ${{ secrets.LL2_TOKEN }}
+        run: python tools/fetch_ll2.py
+
+      - name: Build dataset
+        run: python tools/build_dataset.py
+
+      - name: Fetch missing images
+        run: python tools/fetch_images.py --missing
+
+      - name: Cut stickers (quality gated)
+        run: python tools/cutout.py
+
+      - name: Render site
+        run: python tools/build_site.py
+
+      - name: Commit data changes
+        run: |
+          git config user.name  "rocket-album-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data assets
+          if git diff --staged --quiet; then
+            echo "no changes"
+          else
+            git commit -m "data: daily sync $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

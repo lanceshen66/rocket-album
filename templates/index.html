@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+{% block title %}全球火箭图鉴 · {{ meta.cards }} 个型号{% endblock %}
+{% block content %}
+<main class="wrap">
+  <section class="hero">
+    <h1>全球火箭，<em>一张一张看</em>。</h1>
+    <p class="lede">从 1957 年的 R-7 到今天的星舰，{{ meta.cards }} 个能被认出来的运载火箭——现役的和退役的，飞过的和还没上过天的。参数、发射记录、图片，每天自动更新。</p>
+    <div class="metrics">
+      <div class="metric"><b>{{ meta.cards }}</b><span>收录型号</span></div>
+      <div class="metric"><b>{{ meta.active }}</b><span>现役</span></div>
+      <div class="metric"><b>{{ meta.retired }}</b><span>已退役</span></div>
+      <div class="metric"><b>{{ meta.countries }}</b><span>国家 / 地区</span></div>
+      <div class="metric"><b>{{ meta.total_launches }}</b><span>累计发射</span></div>
+    </div>
+  </section>
+
+  <div class="controls">
+    <label class="search">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#5d6a80" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/>
+      </svg>
+      <input id="q" type="search" placeholder="搜型号，中英文都行：长征五号 / Falcon / 联盟" autocomplete="off">
+    </label>
+    <button class="chip on" data-status="all">全部</button>
+    <button class="chip" data-status="active">现役</button>
+    <button class="chip" data-status="retired">已退役</button>
+    <button class="chip" data-status="development">在研</button>
+    <select class="chip" id="country"><option value="">所有国家</option>
+      {% for c in countries %}<option value="{{ c.code }}">{{ c.zh }}（{{ c.n }}）</option>{% endfor %}
+    </select>
+    <select class="chip" id="decade"><option value="">所有年代</option>
+      {% for d in decades %}<option value="{{ d }}">{{ d }} 年代</option>{% endfor %}
+    </select>
+    <select class="chip" id="sort">
+      <option value="launches">按发射次数</option>
+      <option value="year">按首飞年份</option>
+      <option value="height">按火箭高度</option>
+      <option value="name">按名称</option>
+    </select>
+  </div>
+
+  <p class="count-line">共 <b id="shown">{{ meta.cards }}</b> 个型号<span id="hint"></span></p>
+
+  <div class="grid" id="grid">
+    {% for r in rockets %}
+    <a class="card" href="{{ root }}rocket/{{ r.slug }}.html"
+       data-name="{{ r.name|lower }} {{ r.name_zh }} {{ r.family|lower }} {{ r.family_zh }} {{ r.country_zh }}"
+       data-status="{{ r.status }}" data-country="{{ r.country or '' }}"
+       data-decade="{{ r.decade or '' }}" data-launches="{{ r.launches }}"
+       data-year="{{ r.maiden or '' }}" data-height="{{ r.length_m or 0 }}"
+       data-sortname="{{ r.name|lower }}">
+      <div class="frame {% if r.has_sticker %}cutout{% endif %}">
+        {% if r.img %}
+        <img src="{{ root }}{{ r.img }}" alt="{{ r.name_zh }}" loading="lazy" width="440" height="550">
+        {% else %}
+        <svg class="silhouette" viewBox="0 0 40 120" aria-hidden="true">
+          <path d="M20 4c3 6 5 13 5 21v55h6v10h-6v22h-10V90H9V80h6V25c0-8 2-15 5-21z"/>
+          <path d="M13 46h14v4H13zM13 62h14v4H13z"/>
+        </svg>
+        {% endif %}
+      </div>
+      <h3>{{ r.name_zh }}</h3>
+      <p class="en">{{ r.name }}</p>
+      <div class="foot">
+        <span class="pill {{ r.status }}">{{ r.status_zh }}</span>
+        <span>{{ r.country_zh }}</span>
+        <span class="spec">{{ r.length_m and (r.length_m ~ ' m') or '—' }}</span>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+</main>
+
+<script id="filters" type="application/json">{{ filter_json|safe }}</script>
+<script>
+(function () {
+  const q = document.getElementById('q');
+  const country = document.getElementById('country');
+  const decade = document.getElementById('decade');
+  const sort = document.getElementById('sort');
+  const grid = document.getElementById('grid');
+  const shown = document.getElementById('shown');
+  const hint = document.getElementById('hint');
+  const cards = Array.from(grid.children);
+  let status = 'all';
+
+  document.querySelectorAll('.chip[data-status]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.chip[data-status]').forEach(function (b) { b.classList.remove('on'); });
+      btn.classList.add('on');
+      status = btn.dataset.status;
+      apply();
+    });
+  });
+
+  function apply() {
+    const term = q.value.trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(function (card) {
+      const ok =
+        (status === 'all' || card.dataset.status === status) &&
+        (!country.value || card.dataset.country === country.value) &&
+        (!decade.value || card.dataset.decade === decade.value) &&
+        (!term || card.dataset.name.indexOf(term) > -1);
+      card.style.display = ok ? '' : 'none';
+      if (ok) visible++;
+    });
+    shown.textContent = visible;
+    hint.textContent = visible === cards.length ? '' : ' / ' + cards.length;
+  }
+
+  [country, decade].forEach(function (el) { el.addEventListener('change', apply); });
+  q.addEventListener('input', apply);
+
+  sort.addEventListener('change', function () {
+    const key = sort.value;
+    const sorted = cards.slice().sort(function (a, b) {
+      if (key === 'year') return (b.dataset.year || '').localeCompare(a.dataset.year || '');
+      if (key === 'height') return (+b.dataset.height) - (+a.dataset.height);
+      if (key === 'name') return a.dataset.sortname.localeCompare(b.dataset.sortname);
+      return (+b.dataset.launches) - (+a.dataset.launches);
+    });
+    sorted.forEach(function (c) { grid.appendChild(c); });
+  });
+})();
+</script>
+{% endblock %}

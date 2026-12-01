@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}数据统计 · 火箭图鉴{% endblock %}
+{% block content %}
+<main class="wrap">
+  <section class="hero" style="padding-bottom:6px">
+    <h1>这些火箭的<em>统计学</em>。</h1>
+    <p class="lede">同一份数据换个角度看：谁造得多、哪个年代最热闹、谁飞得最勤、谁最能装。所有数字都由 <code>data/rockets.json</code> 现算，随每日同步刷新。</p>
+    <div class="metrics">
+      <div class="metric"><b>{{ meta.cards }}</b><span>型号</span></div>
+      <div class="metric"><b>{{ meta.families }}</b><span>家族</span></div>
+      <div class="metric"><b>{{ meta.total_launches }}</b><span>累计发射</span></div>
+      <div class="metric"><b>{{ meta.median_height }}</b><span>中位高度 m</span></div>
+    </div>
+  </section>
+
+  <div class="two-col" style="padding:34px 0 10px">
+    <section class="block">
+      <h2>按国家 / 地区</h2>
+      <div class="bars">
+        {% for row in by_country %}
+        <div class="row"><span>{{ row.label }}</span><span class="bar"><i style="width:{{ row.pct }}%"></i></span><span class="len">{{ row.value }}</span></div>
+        {% endfor %}
+      </div>
+    </section>
+    <section class="block">
+      <h2>按首飞年代</h2>
+      <div class="bars">
+        {% for row in by_decade %}
+        <div class="row"><span>{{ row.label }}</span><span class="bar"><i class="warm" style="width:{{ row.pct }}%"></i></span><span class="len">{{ row.value }}</span></div>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+
+  <div class="two-col" style="padding:10px 0 40px">
+    <section class="block">
+      <h2>发射次数 Top 15</h2>
+      <div class="bars">
+        {% for row in top_launches %}
+        <div class="row"><span>{{ row.label }}</span><span class="bar"><i style="width:{{ row.pct }}%"></i></span><span class="len">{{ row.value }}</span></div>
+        {% endfor %}
+      </div>
+    </section>
+    <section class="block">
+      <h2>LEO 运力 Top 12（吨）</h2>
+      <div class="bars">
+        {% for row in top_leo %}
+        <div class="row"><span>{{ row.label }}</span><span class="bar"><i class="warm" style="width:{{ row.pct }}%"></i></span><span class="len">{{ row.value }}</span></div>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+</main>
+{% endblock %}
