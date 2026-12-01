@@ -2008,5 +2008,245 @@
   "page": "https://en.wikipedia.org/wiki/Proton-K",
   "license": "见原图页面",
   "credit": "KhSC"
+ },
+ "blue-scout-jr": {
+  "file": "assets/img/photo/blue-scout-jr.webp",
+  "w": 1000,
+  "h": 790,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blue_scout_juni_image_20240411084702.png",
+  "page": "https://en.wikipedia.org/wiki/Scout_(rocket_family)",
+  "license": "见原图页面",
+  "credit": "Vought"
+ },
+ "gravity-1": {
+  "file": "assets/img/photo/gravity-1.webp",
+  "w": 1000,
+  "h": 563,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gravity-1_image_20240108105446.jpeg",
+  "page": null,
+  "license": "见原图页面",
+  "credit": "OrienSpace"
+ },
+ "black-brant-ix": {
+  "file": "assets/img/photo/black-brant-ix.webp",
+  "w": 960,
+  "h": 640,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/black_brant_ix_image_20220625190201.jpg",
+  "page": "https://en.wikipedia.org/wiki/Black_Brant_(rocket)#Black_Brant_IX",
+  "license": "见原图页面",
+  "credit": "MAC"
+ },
+ "n1": {
+  "file": "assets/img/photo/n1.webp",
+  "w": 611,
+  "h": 1000,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/n1_mockup_on_th_image_20251123084123.jpg",
+  "page": "https://en.wikipedia.org/wiki/N1_(rocket)",
+  "license": "见原图页面",
+  "credit": "RFSA"
+ },
+ "sarge": {
+  "file": "assets/img/photo/sarge.webp",
+  "w": 1000,
+  "h": 999,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/sarge_image_20191026175316.jpg",
+  "page": "https://en.wikipedia.org/wiki/Exos_Aerospace#SARGE",
+  "license": "见原图页面",
+  "credit": "EXOS"
+ },
+ "zhuque-2e-block-2": {
+  "file": "assets/img/photo/zhuque-2e-block-2.webp",
+  "w": 793,
+  "h": 1000,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhuque-2e_y6_la_image_20260609122825.jpeg",
+  "page": "https://en.wikipedia.org/wiki/Zhuque-2",
+  "license": "见原图页面",
+  "credit": "LS"
+ },
+ "atlas-v-n22": {
+  "file": "assets/img/photo/atlas-v-n22.webp",
+  "w": 1000,
+  "h": 689,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_n22_image_20210813082339.jpeg",
+  "page": "https://en.wikipedia.org/wiki/Atlas_V",
+  "license": "见原图页面",
+  "credit": "ULA"
+ },
+ "athena-i": {
+  "file": "assets/img/photo/athena-i.webp",
+  "w": 674,
+  "h": 1000,
+  "source": "Wikimedia Commons",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Athena_1_rocket_launching_from_Kodiak_Island.jpg/1920px-Athena_1_rocket_launching_from_Kodiak_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Athena_1_rocket_launching_from_Kodiak_Island.jpg",
+  "license": "Public domain",
+  "credit": "NASA/Kennedy Space Center Expendable Vehicle Directorate"
+ },
+ "long-march-2f-g": {
+  "file": "assets/img/photo/long-march-2f-g.webp",
+  "w": 1000,
+  "h": 667,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/shenzhou_22_lau_image_20251129175823.jpg",
+  "page": "https://en.wikipedia.org/wiki/Long_March_2F/G",
+  "license": "见原图页面",
+  "credit": "CASC"
+ },
+ "europa-i": {
+  "file": "assets/img/photo/europa-i.webp",
+  "w": 323,
+  "h": 634,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/europa_1_on_the_image_20240411115405.jpg",
+  "page": "https://en.wikipedia.org/wiki/Europa_(rocket)",
+  "license": "见原图页面",
+  "credit": "ELDO"
+ },
+ "h3-22": {
+  "file": "assets/img/photo/h3-22.webp",
+  "w": 1000,
+  "h": 563,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
+  "page": "https://en.wikipedia.org/wiki/H3_(rocket)",
+  "license": "见原图页面",
+  "credit": "MHI"
+ },
+ "long-march-5b": {
+  "file": "assets/img/photo/long-march-5b.webp",
+  "w": 667,
+  "h": 1000,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_5b__image_20250906200134.jpg",
+  "page": "https://en.wikipedia.org/wiki/Long_March_5",
+  "license": "见原图页面",
+  "credit": "CASC"
+ },
+ "vostok-8a92m": {
+  "file": "assets/img/photo/vostok-8a92m.webp",
+  "w": 656,
+  "h": 1000,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/the_full-scale__image_20251127090310.jpg",
+  "page": "https://en.wikipedia.org/wiki/Vostok_(rocket_family)",
+  "license": "见原图页面",
+  "credit": "RSC"
+ },
+ "kairos": {
+  "file": "assets/img/photo/kairos.webp",
+  "w": 1000,
+  "h": 563,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kairos_image_20240216144656.jpeg",
+  "page": null,
+  "license": "见原图页面",
+  "credit": "Space One"
+ },
+ "delta-3910": {
+  "file": "assets/img/photo/delta-3910.webp",
+  "w": 788,
+  "h": 1000,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta_3910_image_20231231105538.jpeg",
+  "page": "https://en.wikipedia.org/wiki/Delta_3000",
+  "license": "见原图页面",
+  "credit": "MDC"
+ },
+ "luna": {
+  "file": "assets/img/photo/luna.webp",
+  "w": 1000,
+  "h": 1000,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/luna_16_model_image_20240813075746.jpg",
+  "page": "https://en.wikipedia.org/wiki/Luna_programme",
+  "license": "见原图页面",
+  "credit": "LA"
+ },
+ "pslv-ql": {
+  "file": "assets/img/photo/pslv-ql.webp",
+  "w": 1000,
+  "h": 1000,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/pslv_image_20190508083736.jpeg",
+  "page": "https://en.wikipedia.org/wiki/Polar_Satellite_Launch_Vehicle#PSLV-QL",
+  "license": "见原图页面",
+  "credit": "ISRO"
+ },
+ "hanbit-nano": {
+  "file": "assets/img/photo/hanbit-nano.webp",
+  "w": 1000,
+  "h": 562,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/hanbit-nano_spa_image_20251224011159.jpg",
+  "page": "https://en.wikipedia.org/wiki/Innospace_HANBIT-NANO",
+  "license": "见原图页面",
+  "credit": "IS"
+ },
+ "ariane-64": {
+  "file": "assets/img/photo/ariane-64.webp",
+  "w": 1000,
+  "h": 666,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_64_lifto_image_20260618063419.jpg",
+  "page": "https://en.wikipedia.org/wiki/Ariane_6",
+  "license": "见原图页面",
+  "credit": "AG"
+ },
+ "minotaur-v": {
+  "file": "assets/img/photo/minotaur-v.webp",
+  "w": 1000,
+  "h": 667,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/orbital2520atk_image_20190207032453.jpeg",
+  "page": "https://en.wikipedia.org/wiki/Minotaur_V",
+  "license": "见原图页面",
+  "credit": "OSC"
+ },
+ "long-march-12a": {
+  "file": "assets/img/photo/long-march-12a.webp",
+  "w": 1000,
+  "h": 562,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_12a__image_20251224005749.jpg",
+  "page": "https://en.wikipedia.org/wiki/Long_March_12A",
+  "license": "见原图页面",
+  "credit": "CASC"
+ },
+ "vega-e": {
+  "file": "assets/img/photo/vega-e.webp",
+  "w": 1000,
+  "h": 715,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-e_render_image_20251225083722.jpg",
+  "page": "https://en.wikipedia.org/wiki/Vega_(rocket)",
+  "license": "见原图页面",
+  "credit": "Avio"
+ },
+ "rfa-one": {
+  "file": "assets/img/photo/rfa-one.webp",
+  "w": 750,
+  "h": 1000,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rfa_one_image_20230117001619.png",
+  "page": "https://en.wikipedia.org/wiki/Rocket_Factory_Augsburg#Launch_vehicle",
+  "license": "见原图页面",
+  "credit": "RFA"
+ },
+ "soyuz-2-1a-volga": {
+  "file": "assets/img/photo/soyuz-2-1a-volga.webp",
+  "w": 1000,
+  "h": 667,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_bion_image_20260417155828.jpg",
+  "page": "https://en.wikipedia.org/wiki/Soyuz-2",
+  "license": "见原图页面",
+  "credit": "PRSC"
  }
 }
