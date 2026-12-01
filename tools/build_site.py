@@ -54,7 +54,7 @@ def main() -> int:
         sticker = ROOT / r["sticker"]
         photo = ROOT / r["image"]
         r["has_sticker"] = False
-        if sticker.exists():
+        if sticker.exists() and not r.get("photo_only"):
             from PIL import Image
 
             with Image.open(sticker) as im:
@@ -83,8 +83,6 @@ def main() -> int:
             cells.append(("GTO 运力", f"{r['gto_kg']/1000:,.1f} t" if r["gto_kg"] >= 1000 else f"{r['gto_kg']:,} kg"))
         if r["thrust_kn"]:
             cells.append(("起飞推力", f"{r['thrust_kn']:,.0f} kN"))
-        if r["stages"]:
-            cells.append(("级数", str(r["stages"])))
         if r["cost_usd"]:
             cells.append(("单发成本", f"${r['cost_usd']/1e6:,.0f}M"))
         r["spec_cells"] = cells

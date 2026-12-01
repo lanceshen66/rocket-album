@@ -5,7 +5,7 @@
   <div class="crumbs"><a href="{{ root }}index.html">全部型号</a> / {{ r.family_zh }} / {{ r.name_zh }}</div>
 
   <div class="detail">
-    <div class="visual">
+    <div class="visual{% if not r.has_sticker %} is-photo{% endif %}">
       {% if r.img %}
       <img src="{{ root }}{{ r.img }}" alt="{{ r.name_zh }}">
       {% else %}
@@ -31,6 +31,7 @@
         <div class="spec-cell"><span>成功 / 失败</span><b>{{ r.success }} / {{ r.failure }}</b></div>
         <div class="spec-cell"><span>成功率</span><b>{{ r.success_rate_pct }}</b></div>
         <div class="spec-cell"><span>首飞</span><b>{{ r.maiden or '未首飞' }}</b></div>
+        {% if r.stages %}<div class="spec-cell"><span>级数</span><b>{{ r.stages }}</b></div>{% endif %}
       </div>
 
       {% if r.wiki %}

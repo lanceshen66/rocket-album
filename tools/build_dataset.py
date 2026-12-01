@@ -349,8 +349,17 @@ def main() -> int:
         else:
             used_slugs[base] = 1
         c["name_zh"] = name_zh_extra.get(c["name"]) or zh_name(c)
-        if c["name"] in image_override:
-            c["image_url"] = image_override[c["name"]]
+        override = image_override.get(c["name"])
+        if isinstance(override, str):
+            c["image_url"] = override
+        elif isinstance(override, dict) and override.get("url"):
+            c["image_url"] = override["url"]
+            c["image_override"] = {
+                "page": override.get("page"),
+                "license": override.get("license"),
+                "credit": override.get("credit"),
+            }
+        c["photo_only"] = c["name"] in set(ov.get("photo_only") or [])
         decided = c["success"] + c["failure"]
         c["success_rate"] = round(c["success"] / decided, 4) if decided else None
         c["id"] = c["slug"]

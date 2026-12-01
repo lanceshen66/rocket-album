@@ -124,6 +124,7 @@
     }
    ],
    "name_zh": "联盟U",
+   "photo_only": false,
    "success_rate": 0.972,
    "id": "soyuz-u",
    "image": "assets/img/photo/soyuz-u.webp",
@@ -173,6 +174,7 @@
     }
    ],
    "name_zh": "猎鹰9",
+   "photo_only": false,
    "success_rate": 0.9985,
    "id": "falcon-9",
    "image": "assets/img/photo/falcon-9.webp",
@@ -232,6 +234,7 @@
     }
    ],
    "name_zh": "宇宙号-3M",
+   "photo_only": false,
    "success_rate": 0.9506,
    "id": "kosmos-3m",
    "image": "assets/img/photo/kosmos-3m.webp",
@@ -291,6 +294,7 @@
     }
    ],
    "name_zh": "上升号",
+   "photo_only": false,
    "success_rate": 0.9565,
    "id": "voskhod",
    "image": "assets/img/photo/voskhod.webp",
@@ -350,6 +354,7 @@
     }
    ],
    "name_zh": "闪电-M",
+   "photo_only": false,
    "success_rate": 0.9522,
    "id": "molniya-m",
    "image": "assets/img/photo/molniya-m.webp",
@@ -388,6 +393,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "航天飞机",
+   "photo_only": false,
    "success_rate": 0.9852,
    "id": "space-shuttle",
    "image": "assets/img/photo/space-shuttle.webp",
@@ -447,6 +453,7 @@
     }
    ],
    "name_zh": "宇宙号11K63",
+   "photo_only": false,
    "success_rate": 0.9365,
    "id": "kosmos-11k63",
    "image": "assets/img/photo/kosmos-11k63.webp",
@@ -496,6 +503,7 @@
     }
    ],
    "name_zh": "旋风-3",
+   "photo_only": false,
    "success_rate": 0.9426,
    "id": "tsiklon-3",
    "image": "assets/img/photo/tsiklon-3.webp",
@@ -527,7 +535,7 @@
    "failure": 7,
    "pending": 0,
    "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/proton_image_20231231095535.jpg",
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Proton%20rocket%20launch.jpg?width=1400",
    "wiki": "https://en.wikipedia.org/wiki/Proton-K",
    "info": null,
    "description": "",
@@ -580,6 +588,12 @@
     }
    ],
    "name_zh": "质子号Proton",
+   "image_override": {
+    "page": "https://commons.wikimedia.org/wiki/File:Proton_rocket_launch.jpg",
+    "license": "见原图页面",
+    "credit": "Wikimedia Commons"
+   },
+   "photo_only": false,
    "success_rate": 0.9364,
    "id": "proton",
    "image": "assets/img/photo/proton.webp",
@@ -629,6 +643,7 @@
     }
    ],
    "name_zh": "旋风-2",
+   "photo_only": false,
    "success_rate": 0.981,
    "id": "tsiklon-2",
    "image": "assets/img/photo/tsiklon-2.webp",
@@ -858,6 +873,7 @@
     }
    ],
    "name_zh": "长征二号D",
+   "photo_only": false,
    "success_rate": 0.9904,
    "id": "long-march-2d",
    "image": "assets/img/photo/long-march-2d.webp",
@@ -896,6 +912,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "电子号",
+   "photo_only": false,
    "success_rate": 0.9604,
    "id": "electron",
    "image": "assets/img/photo/electron.webp",
@@ -950,6 +967,7 @@
     }
    ],
    "name_zh": "东方号8A92M",
+   "photo_only": false,
    "success_rate": 0.9892,
    "id": "vostok-8a92m",
    "image": "assets/img/photo/vostok-8a92m.webp",
@@ -1179,6 +1197,7 @@
     }
    ],
    "name_zh": "长征三号B/E",
+   "photo_only": false,
    "success_rate": 0.9744,
    "id": "long-march-3b-e",
    "image": "assets/img/photo/long-march-3b-e.webp",
@@ -1293,6 +1312,7 @@
     }
    ],
    "name_zh": "阿丽亚娜5 ECA",
+   "photo_only": false,
    "success_rate": 0.9726,
    "id": "ariane-5-eca",
    "image": "assets/img/photo/ariane-5-eca.webp",
@@ -1377,6 +1397,7 @@
     }
    ],
    "name_zh": "质子-M／微风-M",
+   "photo_only": false,
    "success_rate": 0.9118,
    "id": "proton-m-briz-m",
    "image": "assets/img/photo/proton-m-briz-m.webp",
@@ -1606,6 +1627,7 @@
     }
    ],
    "name_zh": "长征二号C",
+   "photo_only": false,
    "success_rate": 0.9851,
    "id": "long-march-2c",
    "image": "assets/img/photo/long-march-2c.webp",
@@ -1644,6 +1666,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "SpaceShipTwo",
+   "photo_only": false,
    "success_rate": 0.9254,
    "id": "spaceshiptwo",
    "image": "assets/img/photo/spaceshiptwo.webp",
@@ -1758,6 +1781,7 @@
     }
    ],
    "name_zh": "联盟2.1a",
+   "photo_only": false,
    "success_rate": 0.9828,
    "id": "soyuz-2-1a",
    "image": "assets/img/photo/soyuz-2-1a.webp",
@@ -1812,6 +1836,7 @@
     }
    ],
    "name_zh": "东方号8A92",
+   "photo_only": false,
    "success_rate": 0.9091,
    "id": "vostok-8a92",
    "image": "assets/img/photo/vostok-8a92.webp",
@@ -1871,6 +1896,7 @@
     }
    ],
    "name_zh": "R-7Molniya 8K78",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "molniya-8k78",
    "image": "assets/img/photo/molniya-8k78.webp",
@@ -1930,6 +1956,7 @@
     }
    ],
    "name_zh": "宇宙号-2I 63S1",
+   "photo_only": false,
    "success_rate": 0.6842,
    "id": "kosmos-2i-63s1",
    "image": "assets/img/photo/kosmos-2i-63s1.webp",
@@ -1968,6 +1995,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "New Shepard",
+   "photo_only": false,
    "success_rate": 0.9737,
    "id": "new-shepard",
    "image": "assets/img/photo/new-shepard.webp",
@@ -2117,6 +2145,7 @@
     }
    ],
    "name_zh": "德尔塔II",
+   "photo_only": false,
    "success_rate": 0.9444,
    "id": "delta-ii",
    "image": "assets/img/photo/delta-ii.webp",
@@ -2166,6 +2195,7 @@
     }
    ],
    "name_zh": "天顶Zenit",
+   "photo_only": false,
    "success_rate": 0.9167,
    "id": "zenit",
    "image": "assets/img/photo/zenit.webp",
@@ -2215,6 +2245,7 @@
     }
    ],
    "name_zh": "H-IIA",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "h-iia",
    "image": "assets/img/photo/h-iia.webp",
@@ -2264,6 +2295,7 @@
     }
    ],
    "name_zh": "天顶Zenit-2",
+   "photo_only": false,
    "success_rate": 0.8286,
    "id": "zenit-2",
    "image": "assets/img/photo/zenit-2.webp",
@@ -2348,6 +2380,7 @@
     }
    ],
    "name_zh": "质子-M",
+   "photo_only": false,
    "success_rate": 0.9091,
    "id": "proton-m",
    "image": "assets/img/photo/proton-m.webp",
@@ -2407,6 +2440,7 @@
     }
    ],
    "name_zh": "飞马座XL",
+   "photo_only": false,
    "success_rate": 0.9062,
    "id": "pegasus-xl",
    "image": "assets/img/photo/pegasus-xl.webp",
@@ -2456,6 +2490,7 @@
     }
    ],
    "name_zh": "快舟一号甲",
+   "photo_only": false,
    "success_rate": 0.9032,
    "id": "kuaizhou-1a",
    "image": "assets/img/photo/kuaizhou-1a.webp",
@@ -2500,6 +2535,7 @@
     }
    ],
    "name_zh": "轰鸣/Briz-KM",
+   "photo_only": false,
    "success_rate": 0.9032,
    "id": "rokot-briz-km",
    "image": "assets/img/photo/rokot-briz-km.webp",
@@ -2649,6 +2685,7 @@
     }
    ],
    "name_zh": "德尔塔2914",
+   "photo_only": false,
    "success_rate": 0.9333,
    "id": "delta-2914",
    "image": "assets/img/photo/delta-2914.webp",
@@ -2813,6 +2850,7 @@
     }
    ],
    "name_zh": "雷神ad SLV-2G Agena D",
+   "photo_only": false,
    "success_rate": 0.9667,
    "id": "thorad-slv-2g-agena-d",
    "image": "assets/img/photo/thorad-slv-2g-agena-d.webp",
@@ -3037,6 +3075,7 @@
     }
    ],
    "name_zh": "宇宙神Agena B",
+   "photo_only": false,
    "success_rate": 0.7241,
    "id": "atlas-agena-b",
    "image": "assets/img/photo/atlas-agena-b.webp",
@@ -3151,6 +3190,7 @@
     }
    ],
    "name_zh": "联盟2.1b",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "soyuz-2-1b",
    "image": "assets/img/photo/soyuz-2-1b.webp",
@@ -3265,6 +3305,7 @@
     }
    ],
    "name_zh": "联盟2.1b/Fregat",
+   "photo_only": false,
    "success_rate": 0.9231,
    "id": "soyuz-2-1b-fregat",
    "image": "assets/img/photo/soyuz-2-1b-fregat.webp",
@@ -3489,6 +3530,7 @@
     }
    ],
    "name_zh": "宇宙神IIA",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "atlas-iia",
    "image": "assets/img/photo/atlas-iia.webp",
@@ -3713,6 +3755,7 @@
     }
    ],
    "name_zh": "宇宙神V 551",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "atlas-v-551",
    "image": "assets/img/photo/atlas-v-551.webp",
@@ -3744,7 +3787,7 @@
    "failure": 0,
    "pending": 0,
    "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/shenzhou_22_lau_image_20251129175823.jpg",
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Launch%20of%20Shenzhou%2013.jpg?width=1400",
    "wiki": "https://en.wikipedia.org/wiki/Long_March_2F/G",
    "info": null,
    "description": "The Long March 2F is a Chinese orbital carrier rocket, part of the Long March 2 rocket family. Designed to launch the crewed Shenzhou spacecraft, the Long March 2F is a human-rated two-stage version of the Long March 2E rocket, which in turn was based on the Long March 2C launch vehicle. It is launched from complex SLS at the Jiuquan Satellite Launch Center.\r\n\r\nThe Long March 2F/G version includes longer boosters for increased lift capability, among other improvements.",
@@ -3942,6 +3985,12 @@
     }
    ],
    "name_zh": "长征二号F/G",
+   "image_override": {
+    "page": "https://commons.wikimedia.org/wiki/File:Launch_of_Shenzhou_13.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "中国航天科技集团（Wikimedia Commons）"
+   },
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "long-march-2f-g",
    "image": "assets/img/photo/long-march-2f-g.webp",
@@ -4021,6 +4070,7 @@
     }
    ],
    "name_zh": "侦察兵B",
+   "photo_only": false,
    "success_rate": 0.913,
    "id": "scout-b",
    "image": "assets/img/photo/scout-b.webp",
@@ -4059,6 +4109,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Dnepr",
+   "photo_only": false,
    "success_rate": 0.9545,
    "id": "dnepr",
    "image": "assets/img/photo/dnepr.webp",
@@ -4108,6 +4159,7 @@
     }
    ],
    "name_zh": "织女星",
+   "photo_only": false,
    "success_rate": 0.9091,
    "id": "vega",
    "image": "assets/img/photo/vega.webp",
@@ -4152,6 +4204,7 @@
     }
    ],
    "name_zh": "R-36O8K69",
+   "photo_only": false,
    "success_rate": 0.9048,
    "id": "r-36o-8k69",
    "image": "assets/img/photo/r-36o-8k69.webp",
@@ -4266,6 +4319,7 @@
     }
    ],
    "name_zh": "联盟2.1a/Fregat-M",
+   "photo_only": false,
    "success_rate": 0.95,
    "id": "soyuz-2-1a-fregat-m",
    "image": "assets/img/photo/soyuz-2-1a-fregat-m.webp",
@@ -4495,6 +4549,7 @@
     }
    ],
    "name_zh": "长征十一号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "long-march-11",
    "image": "assets/img/photo/long-march-11.webp",
@@ -4549,6 +4604,7 @@
     }
    ],
    "name_zh": "PSLV",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "pslv",
    "image": "assets/img/photo/pslv.webp",
@@ -4593,6 +4649,7 @@
     }
    ],
    "name_zh": "谷神星一号",
+   "photo_only": false,
    "success_rate": 0.8824,
    "id": "ceres-1",
    "image": "assets/img/photo/ceres-1.webp",
@@ -4631,6 +4688,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "力箭一号",
+   "photo_only": false,
    "success_rate": 0.9412,
    "id": "kinetica-1",
    "image": "assets/img/photo/kinetica-1.webp",
@@ -4780,6 +4838,7 @@
     }
    ],
    "name_zh": "德尔塔IV 重型",
+   "photo_only": false,
    "success_rate": 0.9375,
    "id": "delta-iv-heavy",
    "image": "assets/img/photo/delta-iv-heavy.webp",
@@ -5004,6 +5063,7 @@
     }
    ],
    "name_zh": "宇宙神Agena D",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "atlas-agena-d",
    "image": "assets/img/photo/atlas-agena-d.webp",
@@ -5053,6 +5113,7 @@
     }
    ],
    "name_zh": "猎鹰重型",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "falcon-heavy",
    "image": "assets/img/photo/falcon-heavy.webp",
@@ -5102,6 +5163,7 @@
     }
    ],
    "name_zh": "GSLV Mk II",
+   "photo_only": false,
    "success_rate": 0.8571,
    "id": "gslv-mk-ii",
    "image": "assets/img/photo/gslv-mk-ii.webp",
@@ -5140,6 +5202,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "North American X-15",
+   "photo_only": false,
    "success_rate": 0.9231,
    "id": "north-american-x-15",
    "image": "assets/img/photo/north-american-x-15.webp",
@@ -5189,6 +5252,7 @@
     }
    ],
    "name_zh": "土星五号",
+   "photo_only": true,
    "success_rate": 0.9231,
    "id": "saturn-v",
    "image": "assets/img/photo/saturn-v.webp",
@@ -5353,6 +5417,7 @@
     }
    ],
    "name_zh": "雷神Agena D",
+   "photo_only": false,
    "success_rate": 0.8462,
    "id": "thor-agena-d",
    "image": "assets/img/photo/thor-agena-d.webp",
@@ -5517,6 +5582,7 @@
     }
    ],
    "name_zh": "雷神ad SLV-2H Agena D",
+   "photo_only": false,
    "success_rate": 0.9231,
    "id": "thorad-slv-2h-agena-d",
    "image": "assets/img/photo/thorad-slv-2h-agena-d.webp",
@@ -5571,6 +5637,7 @@
     }
    ],
    "name_zh": "米诺陶一号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "minotaur-i",
    "image": "assets/img/photo/minotaur-i.webp",
@@ -5609,6 +5676,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "捷龙三号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "smart-dragon-3",
    "image": "assets/img/photo/smart-dragon-3.webp",
@@ -5753,6 +5821,7 @@
     }
    ],
    "name_zh": "泰坦II",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "titan-ii",
    "image": "assets/img/photo/titan-ii.webp",
@@ -5867,6 +5936,7 @@
     }
    ],
    "name_zh": "阿丽亚娜1",
+   "photo_only": false,
    "success_rate": 0.8182,
    "id": "ariane-1",
    "image": "assets/img/photo/ariane-1.webp",
@@ -5981,6 +6051,7 @@
     }
    ],
    "name_zh": "阿丽亚娜3",
+   "photo_only": false,
    "success_rate": 0.9091,
    "id": "ariane-3",
    "image": "assets/img/photo/ariane-3.webp",
@@ -6019,6 +6090,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "沙维特-2",
+   "photo_only": false,
    "success_rate": 0.8182,
    "id": "shavit-2",
    "image": "assets/img/photo/shavit-2.webp",
@@ -6057,6 +6129,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "先锋号",
+   "photo_only": false,
    "success_rate": 0.2727,
    "id": "vanguard",
    "image": "assets/img/photo/vanguard.webp",
@@ -6095,6 +6168,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "朱诺二号",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "juno-ii",
    "image": "assets/img/photo/juno-ii.webp",
@@ -6324,6 +6398,7 @@
     }
    ],
    "name_zh": "长征十二号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "long-march-12",
    "image": "assets/img/photo/long-march-12.webp",
@@ -6553,6 +6628,7 @@
     }
    ],
    "name_zh": "长征2C/YZ-1S",
+   "photo_only": false,
    "success_rate": 0.9,
    "id": "long-march-2c-yz-1s",
    "image": "assets/img/photo/long-march-2c-yz-1s.webp",
@@ -6782,6 +6858,7 @@
     }
    ],
    "name_zh": "长征七号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "long-march-7",
    "image": "assets/img/photo/long-march-7.webp",
@@ -6831,6 +6908,7 @@
     }
    ],
    "name_zh": "土星一号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "saturn-i",
    "image": "assets/img/photo/saturn-i.webp",
@@ -6880,6 +6958,7 @@
     }
    ],
    "name_zh": "土星1B",
+   "photo_only": false,
    "success_rate": 0.9,
    "id": "saturn-ib",
    "image": "assets/img/photo/saturn-ib.webp",
@@ -6918,6 +6997,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "联盟-FG",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "soyuz-fg",
    "image": "assets/img/photo/soyuz-fg.webp",
@@ -7142,6 +7222,7 @@
     }
    ],
    "name_zh": "宇宙神D",
+   "photo_only": false,
    "success_rate": 0.6667,
    "id": "atlas-d",
    "image": "assets/img/photo/atlas-d.webp",
@@ -7180,6 +7261,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "H-1",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "h-1",
    "image": "assets/img/photo/h-1.webp",
@@ -7229,6 +7311,7 @@
     }
    ],
    "name_zh": "H-IIB",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "h-iib",
    "image": "assets/img/photo/h-iib.webp",
@@ -7278,6 +7361,7 @@
     }
    ],
    "name_zh": "LVM-3",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "lvm-3-gslv-mk-iii",
    "image": "assets/img/photo/lvm-3-gslv-mk-iii.webp",
@@ -7507,6 +7591,7 @@
     }
    ],
    "name_zh": "长征五号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "long-march-5",
    "image": "assets/img/photo/long-march-5.webp",
@@ -7671,6 +7756,7 @@
     }
    ],
    "name_zh": "雷神Delta",
+   "photo_only": false,
    "success_rate": 0.8889,
    "id": "thor-delta",
    "image": "assets/img/photo/thor-delta.webp",
@@ -7725,6 +7811,7 @@
     }
    ],
    "name_zh": "东方号-L 8K72",
+   "photo_only": false,
    "success_rate": 0.3333,
    "id": "vostok-l-8k72",
    "image": "assets/img/photo/vostok-l-8k72.webp",
@@ -7779,6 +7866,7 @@
     }
    ],
    "name_zh": "安塔瑞斯230+",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "antares-230-plus",
    "image": "assets/img/photo/antares-230-plus.webp",
@@ -7823,6 +7911,7 @@
     }
    ],
    "name_zh": "蓝侦察兵Jr",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "blue-scout-jr",
    "image": "assets/img/photo/blue-scout-jr.webp",
@@ -7861,6 +7950,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Feng Bao 1",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "feng-bao-1",
    "image": "assets/img/photo/feng-bao-1.webp",
@@ -7899,6 +7989,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "双曲线一号",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "hyperbola-1",
    "image": "assets/img/photo/hyperbola-1.webp",
@@ -7943,6 +8034,7 @@
     }
    ],
    "name_zh": "小乔",
+   "photo_only": false,
    "success_rate": 0.375,
    "id": "little-joe",
    "image": "assets/img/photo/little-joe.webp",
@@ -7981,6 +8073,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "N-2",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "n-2",
    "image": "assets/img/photo/n-2.webp",
@@ -8145,6 +8238,7 @@
     }
    ],
    "name_zh": "雷神Burner 2A",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "thor-burner-2a",
    "image": "assets/img/photo/thor-burner-2a.webp",
@@ -8194,6 +8288,7 @@
     }
    ],
    "name_zh": "织女星-C",
+   "photo_only": false,
    "success_rate": 0.875,
    "id": "vega-c",
    "image": "assets/img/photo/vega-c.webp",
@@ -8253,6 +8348,7 @@
     }
    ],
    "name_zh": "安加拉1.2",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "angara-1-2",
    "image": "assets/img/photo/angara-1-2.webp",
@@ -8297,6 +8393,7 @@
     }
    ],
    "name_zh": "阿斯特拉火箭3",
+   "photo_only": false,
    "success_rate": 0.2857,
    "id": "astra-rocket-3",
    "image": "assets/img/photo/astra-rocket-3.webp",
@@ -8521,6 +8618,7 @@
     }
    ],
    "name_zh": "宇宙神G Centaur",
+   "photo_only": false,
    "success_rate": 0.8571,
    "id": "atlas-g-centaur",
    "image": "assets/img/photo/atlas-g-centaur.webp",
@@ -8565,6 +8663,7 @@
     }
    ],
    "name_zh": "谷神星一号S",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "ceres-1s",
    "image": "assets/img/photo/ceres-1s.webp",
@@ -8714,6 +8813,7 @@
     }
    ],
    "name_zh": "德尔塔3910/PAM",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "delta-3910-pam",
    "image": "assets/img/photo/delta-3910-pam.webp",
@@ -8758,6 +8858,7 @@
     }
    ],
    "name_zh": "萤火虫阿尔法",
+   "photo_only": false,
    "success_rate": 0.5714,
    "id": "firefly-alpha",
    "image": "assets/img/photo/firefly-alpha.webp",
@@ -8807,6 +8908,7 @@
     }
    ],
    "name_zh": "H-II",
+   "photo_only": false,
    "success_rate": 0.8571,
    "id": "h-ii",
    "image": "assets/img/photo/h-ii.webp",
@@ -8861,6 +8963,7 @@
     }
    ],
    "name_zh": "H3-22",
+   "photo_only": false,
    "success_rate": 0.7143,
    "id": "h3-22",
    "image": "assets/img/photo/h3-22.webp",
@@ -8910,6 +9013,7 @@
     }
    ],
    "name_zh": "快舟十一号",
+   "photo_only": false,
    "success_rate": 0.8571,
    "id": "kuaizhou-11",
    "image": "assets/img/photo/kuaizhou-11.webp",
@@ -9139,6 +9243,7 @@
     }
    ],
    "name_zh": "长征二号F",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "long-march-2f",
    "image": "assets/img/photo/long-march-2f.webp",
@@ -9203,6 +9308,7 @@
     }
    ],
    "name_zh": "M-V",
+   "photo_only": false,
    "success_rate": 0.8571,
    "id": "m-v",
    "image": "assets/img/photo/m-v.webp",
@@ -9241,6 +9347,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "N-I",
+   "photo_only": false,
    "success_rate": 0.8571,
    "id": "n-i",
    "image": "assets/img/photo/n-i.webp",
@@ -9279,6 +9386,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "凤凰",
+   "photo_only": false,
    "success_rate": 0.2857,
    "id": "simorgh",
    "image": "assets/img/photo/simorgh.webp",
@@ -9423,6 +9531,7 @@
     }
    ],
    "name_zh": "泰坦34D",
+   "photo_only": false,
    "success_rate": 0.7143,
    "id": "titan-34d",
    "image": "assets/img/photo/titan-34d.webp",
@@ -9567,6 +9676,7 @@
     }
    ],
    "name_zh": "泰坦IVB",
+   "photo_only": false,
    "success_rate": 0.8571,
    "id": "titan-ivb",
    "image": "assets/img/photo/titan-ivb.webp",
@@ -9681,6 +9791,7 @@
     }
    ],
    "name_zh": "阿丽亚娜2",
+   "photo_only": false,
    "success_rate": 0.8333,
    "id": "ariane-2",
    "image": "assets/img/photo/ariane-2.webp",
@@ -9795,6 +9906,7 @@
     }
    ],
    "name_zh": "阿丽亚娜62",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "ariane-62",
    "image": "assets/img/photo/ariane-62.webp",
@@ -9944,6 +10056,7 @@
     }
    ],
    "name_zh": "德尔塔2910",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "delta-2910",
    "image": "assets/img/photo/delta-2910.webp",
@@ -9988,6 +10101,7 @@
     }
    ],
    "name_zh": "艾普西隆",
+   "photo_only": false,
    "success_rate": 0.8333,
    "id": "epsilon",
    "image": "assets/img/photo/epsilon.webp",
@@ -10037,6 +10151,7 @@
     }
    ],
    "name_zh": "GSLV",
+   "photo_only": false,
    "success_rate": 0.3333,
    "id": "gslv",
    "image": "assets/img/photo/gslv.webp",
@@ -10081,6 +10196,7 @@
     }
    ],
    "name_zh": "红石Juno-I",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "juno-i",
    "image": "assets/img/photo/juno-i.webp",
@@ -10119,6 +10235,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "发射者一号",
+   "photo_only": false,
    "success_rate": 0.6667,
    "id": "launcherone",
    "image": "assets/img/photo/launcherone.webp",
@@ -10348,6 +10465,7 @@
     }
    ],
    "name_zh": "长征八号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "long-march-8",
    "image": "assets/img/photo/long-march-8.webp",
@@ -10386,6 +10504,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Project Pilot",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "project-pilot",
    "image": "assets/img/photo/project-pilot.webp",
@@ -10470,6 +10589,7 @@
     }
    ],
    "name_zh": "质子号Proton-K/17S40",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "proton-k-17s40",
    "image": "assets/img/photo/proton-k-17s40.webp",
@@ -10514,6 +10634,7 @@
     }
    ],
    "name_zh": "红石",
+   "photo_only": false,
    "success_rate": 0.8333,
    "id": "redstone",
    "image": "assets/img/photo/redstone.webp",
@@ -10563,6 +10684,7 @@
     }
    ],
    "name_zh": "星舰",
+   "photo_only": false,
    "success_rate": 0.6667,
    "id": "starship",
    "image": "assets/img/photo/starship.webp",
@@ -10612,6 +10734,7 @@
     }
    ],
    "name_zh": "钻石B",
+   "photo_only": false,
    "success_rate": 0.6,
    "id": "diamant-b",
    "image": "assets/img/photo/diamant-b.webp",
@@ -10661,6 +10784,7 @@
     }
    ],
    "name_zh": "猎鹰1号",
+   "photo_only": false,
    "success_rate": 0.4,
    "id": "falcon-1",
    "image": "assets/img/photo/falcon-1.webp",
@@ -10699,6 +10823,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Lambda 4S",
+   "photo_only": false,
    "success_rate": 0.2,
    "id": "lambda-4s",
    "image": "assets/img/photo/lambda-4s.webp",
@@ -10743,6 +10868,7 @@
     }
    ],
    "name_zh": "小乔II",
+   "photo_only": false,
    "success_rate": 0.8,
    "id": "little-joe-ii",
    "image": "assets/img/photo/little-joe-ii.webp",
@@ -10787,6 +10913,7 @@
     }
    ],
    "name_zh": "MOMOv0",
+   "photo_only": false,
    "success_rate": 0.2,
    "id": "momo-v0",
    "image": "assets/img/photo/momo-v0.webp",
@@ -10841,6 +10968,7 @@
     }
    ],
    "name_zh": "米诺陶IV",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "minotaur-iv",
    "image": "assets/img/photo/minotaur-iv.webp",
@@ -10890,6 +11018,7 @@
     }
    ],
    "name_zh": "世界号",
+   "photo_only": false,
    "success_rate": 0.8,
    "id": "nuri",
    "image": "assets/img/photo/nuri.webp",
@@ -10944,6 +11073,7 @@
     }
    ],
    "name_zh": "PSLV-DL",
+   "photo_only": false,
    "success_rate": 0.8,
    "id": "pslv-dl",
    "image": "assets/img/photo/pslv-dl.webp",
@@ -11003,6 +11133,7 @@
     }
    ],
    "name_zh": "飞马座XL HAPS",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "pegasus-xl-haps",
    "image": "assets/img/photo/pegasus-xl-haps.webp",
@@ -11047,6 +11178,7 @@
     }
    ],
    "name_zh": "使者",
+   "photo_only": false,
    "success_rate": 0.8,
    "id": "safir",
    "image": "assets/img/photo/safir.webp",
@@ -11126,6 +11258,7 @@
     }
    ],
    "name_zh": "侦察兵B-1",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "scout-b-1",
    "image": "assets/img/photo/scout-b-1.webp",
@@ -11164,6 +11297,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "起点-1",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "start-1",
    "image": "assets/img/photo/start-1.webp",
@@ -11202,6 +11336,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "ASLV",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "aslv",
    "image": "assets/img/photo/aslv.webp",
@@ -11246,6 +11381,7 @@
     }
    ],
    "name_zh": "雅典娜I",
+   "photo_only": false,
    "success_rate": 0.75,
    "id": "athena-i",
    "image": "assets/img/photo/athena-i.webp",
@@ -11295,6 +11431,7 @@
     }
    ],
    "name_zh": "大浦洞Chollima-1",
+   "photo_only": false,
    "success_rate": 0.25,
    "id": "chollima-1",
    "image": "assets/img/photo/chollima-1.webp",
@@ -11439,6 +11576,7 @@
     }
    ],
    "name_zh": "泰坦Commercial Titan III",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "commercial-titan-iii",
    "image": "assets/img/photo/commercial-titan-iii.webp",
@@ -11488,6 +11626,7 @@
     }
    ],
    "name_zh": "钻石A",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "diamant-a",
    "image": "assets/img/photo/diamant-a.webp",
@@ -11526,6 +11665,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "引力一号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "gravity-1",
    "image": "assets/img/photo/gravity-1.webp",
@@ -11564,6 +11704,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "K65M-RB",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "k65m-rb",
    "image": "assets/img/photo/k65m-rb.webp",
@@ -11623,6 +11764,7 @@
     }
    ],
    "name_zh": "宇宙号11K65",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "kosmos-11k65",
    "image": "assets/img/photo/kosmos-11k65.webp",
@@ -11654,7 +11796,7 @@
    "failure": 0,
    "pending": 1,
    "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_5b__image_20250906200134.jpg",
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wentian%20launched%20from%20Wenchang.jpg?width=1400",
    "wiki": "https://en.wikipedia.org/wiki/Long_March_5",
    "info": null,
    "description": "The configuration of the CZ-5B variant consists of the Long March 5 core stage with its four strapped-on liquid-fueled boosters, but the usual second stage will be absent; in place of the second stage would be heavier low earth orbit payloads.",
@@ -11852,6 +11994,12 @@
     }
    ],
    "name_zh": "长征五号B",
+   "image_override": {
+    "page": "https://commons.wikimedia.org/wiki/File:Wentian_launched_from_Wenchang.jpg",
+    "license": "见原图页面",
+    "credit": "Wikimedia Commons"
+   },
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "long-march-5b",
    "image": "assets/img/photo/long-march-5b.webp",
@@ -11916,6 +12064,7 @@
     }
    ],
    "name_zh": "缪-3C",
+   "photo_only": false,
    "success_rate": 0.75,
    "id": "mu-3c",
    "image": "assets/img/photo/mu-3c.webp",
@@ -11954,6 +12103,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "N1 火箭",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "n1",
    "image": "assets/img/photo/n1.webp",
@@ -11992,6 +12142,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Nike Cajun",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "nike-cajun",
    "image": "assets/img/photo/nike-cajun.webp",
@@ -12076,6 +12227,7 @@
     }
    ],
    "name_zh": "质子号Proton-K/Briz-M",
+   "photo_only": false,
    "success_rate": 0.75,
    "id": "proton-k-briz-m",
    "image": "assets/img/photo/proton-k-briz-m.webp",
@@ -12114,6 +12266,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "SARGE",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "sarge",
    "image": "assets/img/photo/sarge.webp",
@@ -12152,6 +12305,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "SLV-3",
+   "photo_only": false,
    "success_rate": 0.75,
    "id": "slv-3",
    "image": "assets/img/photo/slv-3.webp",
@@ -12206,6 +12360,7 @@
     }
    ],
    "name_zh": "朱雀-2E Block 2",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "zhuque-2e-block-2",
    "image": "assets/img/photo/zhuque-2e-block-2.webp",
@@ -12250,6 +12405,7 @@
     }
    ],
    "name_zh": "雅典娜II",
+   "photo_only": false,
    "success_rate": 0.6667,
    "id": "athena-ii",
    "image": "assets/img/photo/athena-ii.webp",
@@ -12474,6 +12630,7 @@
     }
    ],
    "name_zh": "宇宙神V N22",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "atlas-v-n22",
    "image": "assets/img/photo/atlas-v-n22.webp",
@@ -12698,6 +12855,7 @@
     }
    ],
    "name_zh": "宇宙神-Able",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "atlas-able",
    "image": "assets/img/photo/atlas-able.webp",
@@ -12736,6 +12894,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Black Brant IX",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "black-brant-ix",
    "image": "assets/img/photo/black-brant-ix.webp",
@@ -12885,6 +13044,7 @@
     }
    ],
    "name_zh": "德尔塔2310",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "delta-2310",
    "image": "assets/img/photo/delta-2310.webp",
@@ -13034,6 +13194,7 @@
     }
    ],
    "name_zh": "德尔塔2313",
+   "photo_only": false,
    "success_rate": 0.6667,
    "id": "delta-2313",
    "image": "assets/img/photo/delta-2313.webp",
@@ -13183,6 +13344,7 @@
     }
    ],
    "name_zh": "德尔塔3910",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "delta-3910",
    "image": "assets/img/photo/delta-3910.webp",
@@ -13227,6 +13389,7 @@
     }
    ],
    "name_zh": "欧罗巴I",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "europa-i",
    "image": "assets/img/photo/europa-i.webp",
@@ -13265,6 +13428,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "KAIROS",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "kairos",
    "image": "assets/img/photo/kairos.webp",
@@ -13303,6 +13467,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "开拓者-1",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "kaituozhe-1",
    "image": "assets/img/photo/kaituozhe-1.webp",
@@ -13341,6 +13506,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Luna",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "luna",
    "image": "assets/img/photo/luna.webp",
@@ -13405,6 +13571,7 @@
     }
    ],
    "name_zh": "缪-3H",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "mu-3h",
    "image": "assets/img/photo/mu-3h.webp",
@@ -13454,6 +13621,7 @@
     }
    ],
    "name_zh": "罗老号",
+   "photo_only": false,
    "success_rate": 0.3333,
    "id": "naro-1",
    "image": "assets/img/photo/naro-1.webp",
@@ -13498,6 +13666,7 @@
     }
    ],
    "name_zh": "新格伦",
+   "photo_only": false,
    "success_rate": 0.6667,
    "id": "new-glenn",
    "image": "assets/img/photo/new-glenn.webp",
@@ -13536,6 +13705,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "卡伊姆100",
+   "photo_only": false,
    "success_rate": 0.6667,
    "id": "qaem-100",
    "image": "assets/img/photo/qaem-100.webp",
@@ -13574,6 +13744,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "信使",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "qased",
    "image": "assets/img/photo/qased.webp",
@@ -13612,6 +13783,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "SSLV",
+   "photo_only": false,
    "success_rate": 0.6667,
    "id": "sslv",
    "image": "assets/img/photo/sslv.webp",
@@ -13656,6 +13828,7 @@
     }
    ],
    "name_zh": "芦洞Safir 1B",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "safir-1b",
    "image": "assets/img/photo/safir-1b.webp",
@@ -13770,6 +13943,7 @@
     }
    ],
    "name_zh": "联盟2.1a/Fregat",
+   "photo_only": false,
    "success_rate": 0.6667,
    "id": "soyuz-2-1a-fregat",
    "image": "assets/img/photo/soyuz-2-1a-fregat.webp",
@@ -13808,6 +13982,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Strela",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "strela",
    "image": "assets/img/photo/strela.webp",
@@ -13952,6 +14127,7 @@
     }
    ],
    "name_zh": "泰坦402A IUS",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "titan-402a-ius",
    "image": "assets/img/photo/titan-402a-ius.webp",
@@ -14096,6 +14272,7 @@
     }
    ],
    "name_zh": "泰坦404A",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "titan-404a",
    "image": "assets/img/photo/titan-404a.webp",
@@ -14134,6 +14311,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "开拓者2",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "trailblazer-2",
    "image": "assets/img/photo/trailblazer-2.webp",
@@ -14188,6 +14366,7 @@
     }
    ],
    "name_zh": "朱雀二号",
+   "photo_only": false,
    "success_rate": 0.6667,
    "id": "zhuque-2",
    "image": "assets/img/photo/zhuque-2.webp",
@@ -14242,6 +14421,7 @@
     }
    ],
    "name_zh": "朱雀-2E",
+   "photo_only": false,
    "success_rate": 0.6667,
    "id": "zhuque-2e",
    "image": "assets/img/photo/zhuque-2e.webp",
@@ -14301,6 +14481,7 @@
     }
    ],
    "name_zh": "安加拉A5/Blok DM-03",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "angara-a5-blok-dm-03",
    "image": "assets/img/photo/angara-a5-blok-dm-03.webp",
@@ -14355,6 +14536,7 @@
     }
    ],
    "name_zh": "安塔瑞斯110",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "antares-110",
    "image": "assets/img/photo/antares-110.webp",
@@ -14409,6 +14591,7 @@
     }
    ],
    "name_zh": "安塔瑞斯120",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "antares-120",
    "image": "assets/img/photo/antares-120.webp",
@@ -14523,6 +14706,7 @@
     }
    ],
    "name_zh": "阿丽亚娜64",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "ariane-64",
    "image": "assets/img/photo/ariane-64.webp",
@@ -14561,6 +14745,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "黑箭",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "black-arrow",
    "image": "assets/img/photo/black-arrow.webp",
@@ -14599,6 +14784,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Ceres-2",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "ceres-2",
    "image": "assets/img/photo/ceres-2.webp",
@@ -14637,6 +14823,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Chang'e",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "chang-e",
    "image": "assets/img/photo/chang-e.webp",
@@ -14786,6 +14973,7 @@
     }
    ],
    "name_zh": "德尔塔0900",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "delta-0900",
    "image": "assets/img/photo/delta-0900.webp",
@@ -14935,6 +15123,7 @@
     }
    ],
    "name_zh": "德尔塔2913",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "delta-2913",
    "image": "assets/img/photo/delta-2913.webp",
@@ -14989,6 +15178,7 @@
     }
    ],
    "name_zh": "H3-24",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "h3-24",
    "image": "assets/img/photo/h3-24.webp",
@@ -15027,6 +15217,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Kinetica 2",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "kinetica-2",
    "image": "assets/img/photo/kinetica-2.webp",
@@ -15076,6 +15267,7 @@
     }
    ],
    "name_zh": "快舟",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "kuaizhou",
    "image": "assets/img/photo/kuaizhou.webp",
@@ -15120,6 +15312,7 @@
     }
    ],
    "name_zh": "MOMOv1",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "momo-v1",
    "image": "assets/img/photo/momo-v1.webp",
@@ -15174,6 +15367,7 @@
     }
    ],
    "name_zh": "PSLV-QL",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "pslv-ql",
    "image": "assets/img/photo/pslv-ql.webp",
@@ -15218,6 +15412,7 @@
     }
    ],
    "name_zh": "R-36O8K69M",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "r-36o-8k69m",
    "image": "assets/img/photo/r-36o-8k69m.webp",
@@ -15256,6 +15451,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "太空发射系统 SLS",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "space-launch-system-sls",
    "image": "assets/img/photo/space-launch-system-sls.webp",
@@ -15294,6 +15490,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Spectrum",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "spectrum",
    "image": "assets/img/photo/spectrum.webp",
@@ -15338,6 +15535,7 @@
     }
    ],
    "name_zh": "卫星号8A91",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "sputnik-8a91",
    "image": "assets/img/photo/sputnik-8a91.webp",
@@ -15382,6 +15580,7 @@
     }
    ],
    "name_zh": "卫星号 8K74PS",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "sputnik-8k74ps",
    "image": "assets/img/photo/sputnik-8k74ps.webp",
@@ -15431,6 +15630,7 @@
     }
    ],
    "name_zh": "大浦洞Unha",
+   "photo_only": false,
    "success_rate": 0.5,
    "id": "unha",
    "image": "assets/img/photo/unha.webp",
@@ -15469,6 +15669,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "VLS-1",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "vls-1",
    "image": "assets/img/photo/vls-1.webp",
@@ -15523,6 +15724,7 @@
     }
    ],
    "name_zh": "火神 VC2S",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "vulcan-vc2s",
    "image": "assets/img/photo/vulcan-vc2s.webp",
@@ -15577,6 +15779,7 @@
     }
    ],
    "name_zh": "火神VC4S",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "vulcan-vc4s",
    "image": "assets/img/photo/vulcan-vc4s.webp",
@@ -15631,6 +15834,7 @@
     }
    ],
    "name_zh": "朱雀三号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "zhuque-3",
    "image": "assets/img/photo/zhuque-3.webp",
@@ -15685,6 +15889,7 @@
     }
    ],
    "name_zh": "安塔瑞斯130",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "antares-130",
    "image": "assets/img/photo/antares-130.webp",
@@ -15723,6 +15928,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Ares I-X",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "ares-i-x",
    "image": "assets/img/photo/ares-i-x.webp",
@@ -15767,6 +15973,7 @@
     }
    ],
    "name_zh": "蓝侦察兵II",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "blue-scout-ii",
    "image": "assets/img/photo/blue-scout-ii.webp",
@@ -15805,6 +16012,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Conestoga 1620",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "conestoga-1620",
    "image": "assets/img/photo/conestoga-1620.webp",
@@ -15849,6 +16057,7 @@
     }
    ],
    "name_zh": "能源号",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "energiya",
    "image": "assets/img/photo/energiya.webp",
@@ -15893,6 +16102,7 @@
     }
    ],
    "name_zh": "能源号／暴风雪",
+   "photo_only": true,
    "success_rate": 1.0,
    "id": "energiya-buran",
    "image": "assets/img/photo/energiya-buran.webp",
@@ -15931,6 +16141,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Eris-1",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "eris-1",
    "image": "assets/img/photo/eris-1.webp",
@@ -15975,6 +16186,7 @@
     }
    ],
    "name_zh": "欧罗巴二号",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "europa-ii",
    "image": "assets/img/photo/europa-ii.webp",
@@ -16019,6 +16231,7 @@
     }
    ],
    "name_zh": "HANBIT-Nano",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "hanbit-nano",
    "image": "assets/img/photo/hanbit-nano.webp",
@@ -16063,6 +16276,7 @@
     }
    ],
    "name_zh": "HANBIT-TLV",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "hanbit-tlv",
    "image": "assets/img/photo/hanbit-tlv.webp",
@@ -16101,6 +16315,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Hapith I",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "hapith-i",
    "image": "assets/img/photo/hapith-i.webp",
@@ -16150,6 +16365,7 @@
     }
    ],
    "name_zh": "KSLV2 TLV",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "kslv-2-tlv",
    "image": "assets/img/photo/kslv-2-tlv.webp",
@@ -16379,6 +16595,7 @@
     }
    ],
    "name_zh": "长征10B",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "long-march-10b",
    "image": "assets/img/photo/long-march-10b.webp",
@@ -16608,6 +16825,7 @@
     }
    ],
    "name_zh": "长征12A",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "long-march-12a",
    "image": "assets/img/photo/long-march-12a.webp",
@@ -16837,6 +17055,7 @@
     }
    ],
    "name_zh": "长征12B",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "long-march-12b",
    "image": "assets/img/photo/long-march-12b.webp",
@@ -16891,6 +17110,7 @@
     }
    ],
    "name_zh": "米诺陶V",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "minotaur-v",
    "image": "assets/img/photo/minotaur-v.webp",
@@ -16929,6 +17149,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "米乌拉1",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "miura-1",
    "image": "assets/img/photo/miura-1.webp",
@@ -16967,6 +17188,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Orion Abort Test Booster",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "orion-abort-test-booster",
    "image": "assets/img/photo/orion-abort-test-booster.webp",
@@ -17005,6 +17227,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Pallas-1",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "pallas-1",
    "image": "assets/img/photo/pallas-1.webp",
@@ -17043,6 +17266,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "RS1",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "rs1",
    "image": "assets/img/photo/rs1.webp",
@@ -17087,6 +17311,7 @@
     }
    ],
    "name_zh": "轰鸣/Briz-K",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "rokot-briz-k",
    "image": "assets/img/photo/rokot-briz-k.webp",
@@ -17125,6 +17350,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "SPARK",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "spark",
    "image": "assets/img/photo/spark.webp",
@@ -17163,6 +17389,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "SPARTA",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "sparta",
    "image": "assets/img/photo/sparta.webp",
@@ -17201,6 +17428,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "SR75",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "sr75",
    "image": "assets/img/photo/sr75.webp",
@@ -17315,6 +17543,7 @@
     }
    ],
    "name_zh": "联盟2.1a/Volga",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "soyuz-2-1a-volga",
    "image": "assets/img/photo/soyuz-2-1a-volga.webp",
@@ -17353,6 +17582,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "联盟五号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "soyuz-5",
    "image": "assets/img/photo/soyuz-5.webp",
@@ -17397,6 +17627,7 @@
     }
    ],
    "name_zh": "人族一号",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "terran-1",
    "image": "assets/img/photo/terran-1.webp",
@@ -17435,6 +17666,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "天龙二号",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "tianlong-2",
    "image": "assets/img/photo/tianlong-2.webp",
@@ -17473,6 +17705,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Tianlong-3",
+   "photo_only": false,
    "success_rate": 0.0,
    "id": "tianlong-3",
    "image": "assets/img/photo/tianlong-3.webp",
@@ -17617,6 +17850,7 @@
     }
    ],
    "name_zh": "泰坦34D IUS",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "titan-34d-ius",
    "image": "assets/img/photo/titan-34d-ius.webp",
@@ -17655,6 +17889,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "维克拉姆-I",
+   "photo_only": false,
    "success_rate": 1.0,
    "id": "vikram-i",
    "image": "assets/img/photo/vikram-i.webp",
@@ -17714,6 +17949,7 @@
     }
    ],
    "name_zh": "安加拉A5",
+   "photo_only": false,
    "success_rate": null,
    "id": "angara-a5",
    "image": "assets/img/photo/angara-a5.webp",
@@ -17828,6 +18064,7 @@
     }
    ],
    "name_zh": "阿丽亚娜6",
+   "photo_only": false,
    "success_rate": null,
    "id": "ariane-6",
    "image": "assets/img/photo/ariane-6.webp",
@@ -17872,6 +18109,7 @@
     }
    ],
    "name_zh": "阿斯特拉4",
+   "photo_only": false,
    "success_rate": null,
    "id": "astra-rocket-4",
    "image": "assets/img/photo/astra-rocket-4.webp",
@@ -18096,6 +18334,7 @@
     }
    ],
    "name_zh": "宇宙神V",
+   "photo_only": false,
    "success_rate": null,
    "id": "atlas-v",
    "image": "assets/img/photo/atlas-v.webp",
@@ -18134,6 +18373,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "法棍One",
+   "photo_only": false,
    "success_rate": null,
    "id": "baguette-one",
    "image": "assets/img/photo/baguette-one.webp",
@@ -18172,6 +18412,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Callisto",
+   "photo_only": false,
    "success_rate": null,
    "id": "callisto",
    "image": "assets/img/photo/callisto.webp",
@@ -18216,6 +18457,7 @@
     }
    ],
    "name_zh": "艾普西隆S",
+   "photo_only": false,
    "success_rate": null,
    "id": "epsilon-s",
    "image": "assets/img/photo/epsilon-s.webp",
@@ -18260,6 +18502,7 @@
     }
    ],
    "name_zh": "萤火虫Block 2",
+   "photo_only": false,
    "success_rate": null,
    "id": "firefly-alpha-block-2",
    "image": "assets/img/photo/firefly-alpha-block-2.webp",
@@ -18314,6 +18557,7 @@
     }
    ],
    "name_zh": "H3",
+   "photo_only": false,
    "success_rate": null,
    "id": "h3",
    "image": "assets/img/photo/h3.webp",
@@ -18543,6 +18787,7 @@
     }
    ],
    "name_zh": "长征十号",
+   "photo_only": false,
    "success_rate": null,
    "id": "long-march-10",
    "image": "assets/img/photo/long-march-10.webp",
@@ -18581,6 +18826,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Maia",
+   "photo_only": false,
    "success_rate": null,
    "id": "maia",
    "image": "assets/img/photo/maia.webp",
@@ -18619,6 +18865,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "中子号",
+   "photo_only": false,
    "success_rate": null,
    "id": "neutron",
    "image": "assets/img/photo/neutron.webp",
@@ -18663,6 +18910,7 @@
     }
    ],
    "name_zh": "新格伦9x4",
+   "photo_only": false,
    "success_rate": null,
    "id": "new-glenn-9x4",
    "image": "assets/img/photo/new-glenn-9x4.webp",
@@ -18701,6 +18949,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "新星",
+   "photo_only": false,
    "success_rate": null,
    "id": "nova",
    "image": "assets/img/photo/nova.webp",
@@ -18739,6 +18988,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Prime",
+   "photo_only": false,
    "success_rate": null,
    "id": "prime",
    "image": "assets/img/photo/prime.webp",
@@ -18777,6 +19027,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "RFA One",
+   "photo_only": false,
    "success_rate": null,
    "id": "rfa-one",
    "image": "assets/img/photo/rfa-one.webp",
@@ -18815,6 +19066,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Ravn X",
+   "photo_only": false,
    "success_rate": null,
    "id": "ravn-x",
    "image": "assets/img/photo/ravn-x.webp",
@@ -18853,6 +19105,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "SL1",
+   "photo_only": false,
    "success_rate": null,
    "id": "sl1",
    "image": "assets/img/photo/sl1.webp",
@@ -18891,6 +19144,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Skyrora XL",
+   "photo_only": false,
    "success_rate": null,
    "id": "skyrora-xl",
    "image": "assets/img/photo/skyrora-xl.webp",
@@ -18940,6 +19194,7 @@
     }
    ],
    "name_zh": "星舰Super Heavy Prototype",
+   "photo_only": false,
    "success_rate": null,
    "id": "super-heavy-prototype",
    "image": "assets/img/photo/super-heavy-prototype.webp",
@@ -18984,6 +19239,7 @@
     }
    ],
    "name_zh": "人族R",
+   "photo_only": false,
    "success_rate": null,
    "id": "terran-r",
    "image": "assets/img/photo/terran-r.webp",
@@ -19022,6 +19278,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Themis Demonstrator",
+   "photo_only": false,
    "success_rate": null,
    "id": "themis-demonstrator",
    "image": "assets/img/photo/themis-demonstrator.webp",
@@ -19060,6 +19317,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Vector",
+   "photo_only": false,
    "success_rate": null,
    "id": "vector",
    "image": "assets/img/photo/vector.webp",
@@ -19109,6 +19367,7 @@
     }
    ],
    "name_zh": "织女星-E",
+   "photo_only": false,
    "success_rate": null,
    "id": "vega-e",
    "image": "assets/img/photo/vega-e.webp",
@@ -19163,6 +19422,7 @@
     }
    ],
    "name_zh": "火神",
+   "photo_only": false,
    "success_rate": null,
    "id": "vulcan",
    "image": "assets/img/photo/vulcan.webp",
@@ -19201,6 +19461,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "ZERO",
+   "photo_only": false,
    "success_rate": null,
    "id": "zero",
    "image": "assets/img/photo/zero.webp",
@@ -19239,6 +19500,7 @@
    "family_index": 0,
    "variants": [],
    "name_zh": "Zéphyr",
+   "photo_only": false,
    "success_rate": null,
    "id": "zephyr",
    "image": "assets/img/photo/zephyr.webp",

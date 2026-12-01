@@ -128,6 +128,24 @@ def process(rec: dict, manifest: dict) -> tuple[str, dict | None]:
         return slug, manifest[slug]
 
     entry = None
+    # a hand-pinned override always wins over auto lookup
+    if rec.get("image_override") and rec.get("image_url"):
+        raw = download(rec["image_url"])
+        if raw:
+            saved = save_webp(raw, slug)
+            if saved:
+                fixed = rec["image_override"]
+                entry = {
+                    "file": saved[0], "w": saved[1], "h": saved[2],
+                    "source": "Wikimedia Commons",
+                    "url": rec["image_url"],
+                    "page": fixed.get("page") or rec.get("wiki"),
+                    "license": fixed.get("license") or "见原图页面",
+                    "credit": fixed.get("credit") or "",
+                }
+    if entry:
+        return slug, entry
+
     hit = commons_lookup(rec["name"])
     if hit and hit["url"]:
         raw = download(hit["url"])
@@ -146,13 +164,14 @@ def process(rec: dict, manifest: dict) -> tuple[str, dict | None]:
         if raw:
             saved = save_webp(raw, slug)
             if saved:
+                fixed = rec.get("image_override") or {}
                 entry = {
                     "file": saved[0], "w": saved[1], "h": saved[2],
-                    "source": "Launch Library 2",
+                    "source": "Wikimedia Commons" if fixed else "Launch Library 2",
                     "url": rec["image_url"],
-                    "page": rec.get("wiki"),
-                    "license": "见原图页面",
-                    "credit": rec.get("manufacturer") or "",
+                    "page": fixed.get("page") or rec.get("wiki"),
+                    "license": fixed.get("license") or "见原图页面",
+                    "credit": fixed.get("credit") or rec.get("manufacturer") or "",
                 }
     return slug, entry
 

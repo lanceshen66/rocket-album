@@ -20,7 +20,28 @@ exclude:
 
 zh: {}
 
-image: {}
+# 手工指定图片：值可以是 URL 字符串，也可以是带元数据的对象（推荐，详情页会照此标注授权）
+image:
+  Long March 2F/G:
+    url: https://commons.wikimedia.org/wiki/Special:FilePath/Launch%20of%20Shenzhou%2013.jpg?width=1400
+    page: https://commons.wikimedia.org/wiki/File:Launch_of_Shenzhou_13.jpg
+    license: CC BY-SA 4.0
+    credit: 中国航天科技集团（Wikimedia Commons）
+  Long March 5B:
+    url: https://commons.wikimedia.org/wiki/Special:FilePath/Wentian%20launched%20from%20Wenchang.jpg?width=1400
+    page: https://commons.wikimedia.org/wiki/File:Wentian_launched_from_Wenchang.jpg
+    license: 见原图页面
+    credit: Wikimedia Commons
+
+  Proton:
+    url: https://commons.wikimedia.org/wiki/Special:FilePath/Proton%20rocket%20launch.jpg?width=1400
+    page: https://commons.wikimedia.org/wiki/File:Proton_rocket_launch.jpg
+    license: 见原图页面
+    credit: Wikimedia Commons
+# 这些型号只放照片，不用抠图（抠出来会连发射塔一起带上，反而更差）
+photo_only:
+  - Saturn V
+  - Energiya/Buran
 
 family:
   H-1: H-1
