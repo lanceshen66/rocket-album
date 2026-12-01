@@ -3990,7 +3990,7 @@
     "license": "CC BY-SA 4.0",
     "credit": "中国航天科技集团（Wikimedia Commons）"
    },
-   "photo_only": false,
+   "photo_only": true,
    "success_rate": 1.0,
    "id": "long-march-2f-g",
    "image": "assets/img/photo/long-march-2f-g.webp",
