@@ -51,7 +51,7 @@ LL2 里有 532 个“火箭配置”，直接铺出来会变成参数表：Delta
 
 1. 优先用 LL2 记录里的图（1920px 级的原图）；
 2. 缺图时按型号名去 Wikimedia Commons 检索，并把**作者、许可、原图页面**写进 `data/images.json`，详情页底部逐张标出；
-3. 抠图用 `rembg` 的 u2net 模型，带质量闸门：遮罩覆盖率 2%–62%、最大连通域占比 ≥75%，不达标就**不抠**，站点自动退回照片卡——宁可照片难看，也不要一张抠坏的贴纸。
+3. 抠图用 `rembg` 的 u2net 模型，带质量闸门：遮罩覆盖率 2%–62%、最大连通域占比 ≥75%，不达标就**不抠**，站点自动退回照片卡——宁可照片难看，也不要一张抠坏的贴纸；抠出来不是竖构图（高 ≥ 宽 × 1.8）同样退回照片；个别型号在 `overrides.yaml` 的 `photo_only` 里点名，永不走贴纸版式。
 
 ## 每日更新
 
@@ -87,6 +87,13 @@ zh:                 # 中文名覆盖
   Falcon 9: 猎鹰9号
 image:              # 换成 Commons 上更清楚的那张
   Falcon 9: https://upload.wikimedia.org/...
+  Long March 2F/G:  # 也可以写成对象，多带授权信息，详情页会照此标注
+    url: https://commons.wikimedia.org/wiki/Special:FilePath/xxx.jpg?width=1400
+    page: https://commons.wikimedia.org/wiki/File:xxx.jpg
+    license: CC BY-SA 4.0
+    credit: 摄影者 / 机构
+photo_only:         # 只放照片、不用抠图（抠出来会连发射塔一起带走）
+  - Saturn V
 family:             # LL2 里 family 为空的，补上便于归并
   Electron: Electron
 ```

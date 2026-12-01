@@ -48,6 +48,8 @@ def main() -> int:
             break
     for r in rockets:
         r["status_zh"] = STATUS_ZH.get(r["status"], r["status"])
+        for v in r.get("variants") or []:
+            v["status_zh"] = STATUS_ZH.get(v.get("status"), v.get("status") or "—")
         r["decade"] = (r["maiden"] or "")[:3] + "0" if r["maiden"] else ""
         r["decade_label"] = (r["decade"] + "s") if r["decade"] else "未首飞"
 
