@@ -80,6 +80,7 @@ antares-230-plus,Antares 230+,安塔瑞斯230+,Antares,安塔瑞斯,retired,美�
 blue-scout-jr,Blue Scout Jr,蓝侦察兵Jr,Blue Scout,蓝侦察兵,retired,美国,Vought,1960-09-21,12.4,0.79,5,,,222,4,,8,8,0,1.0,False,1
 feng-bao-1,Feng Bao 1,Feng Bao 1,Feng Bao 1,Feng Bao 1,retired,中国,CASC,1972-08-10,33,3.35,191,2500,,3000,2,,8,4,4,0.5,False,0
 hyperbola-1,Hyperbola-1,双曲线一号,Hyperbola-1,Hyperbola-1,active,中国,i-Space,2019-07-25,38,2.5,,300,,,4,,8,4,4,0.5,False,0
+kuaizhou-11,Kuaizhou 11,快舟十一号,Kuaizhou,快舟,active,中国,EP,2020-07-10,,2.2,78,1000,,,3,,8,7,1,0.875,False,2
 little-joe,Little Joe,小乔,Little Joe,小乔,retired,美国,North American Aviation,1959-08-21,17,,,,,,1,,8,3,5,0.375,False,1
 n-2,N-2,N-2,N-2,N-2,retired,日本,MHI,1981-02-11,35,2.44,132,2000,730,2278,3,,8,8,0,1.0,False,0
 thor-burner-2a,Thor Burner 2A,雷神Burner 2A,Thor,雷神,retired,美国,MDC,1971-10-14,23,2.44,50,,,750,3,,8,8,0,1.0,False,25
@@ -92,7 +93,6 @@ delta-3910-pam,Delta 3910/PAM,德尔塔3910/PAM,Delta,德尔塔,retired,美国,M
 firefly-alpha,Firefly Alpha,萤火虫阿尔法,Firefly Alpha,萤火虫,active,美国,FA,2021-09-03,29.6,1.82,54,1000,,736,2,15000000,7,4,3,0.5714,False,1
 h-ii,H-II,H-II,H-II,H-II,retired,日本,MHI,1994-02-03,49,4,260,10060,3930,,2,,7,6,1,0.8571,False,2
 h3-22,H3-22,H3-22,H3,H3,active,日本,MHI,2023-03-07,63,5.27,,,5400,7542,2,50000000,7,5,2,0.7143,False,3
-kuaizhou-11,Kuaizhou 11,快舟十一号,Kuaizhou,快舟,active,中国,EP,2020-07-10,,2.2,78,1000,,,3,,7,6,1,0.8571,False,2
 long-march-2f,Long March 2F,长征二号F,Long March,长征,retired,中国,CASC,1999-11-19,62,3.35,464,8400,,5985,2,,7,7,0,1.0,False,38
 m-v,M-V,M-V,Mu,缪,retired,日本,IHI,1997-02-12,30.8,2.5,137,1800,,3780,4,,7,6,1,0.8571,False,5
 n-i,N-I,N-I,N-I,N-I,retired,日本,MHI,1975-09-09,34,2.44,131,1200,360,,3,,7,6,1,0.8571,False,0

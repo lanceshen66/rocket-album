@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 399,
   "cards": 247,
@@ -2480,7 +2480,7 @@
    "variants": [
     {
      "name": "Kuaizhou 11",
-     "launches": 7,
+     "launches": 8,
      "status": "active"
     },
     {
@@ -7996,6 +7996,56 @@
    "sticker": "assets/img/sticker/hyperbola-1.webp"
   },
   {
+   "name": "Kuaizhou 11",
+   "slug": "kuaizhou-11",
+   "family": "Kuaizhou",
+   "family_zh": "快舟",
+   "status": "active",
+   "active": true,
+   "reusable": false,
+   "country": "CHN",
+   "country_zh": "中国",
+   "country_iso": "CN",
+   "manufacturer": "EP",
+   "maiden": "2020-07-10",
+   "length_m": null,
+   "diameter_m": 2.2,
+   "mass_t": 78,
+   "leo_kg": 1000,
+   "gto_kg": null,
+   "thrust_kn": null,
+   "cost_usd": null,
+   "stages": 3,
+   "launches": 8,
+   "success": 7,
+   "failure": 1,
+   "pending": 0,
+   "landings": 0,
+   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
+   "wiki": null,
+   "info": null,
+   "description": "The Kuaizhou-11 (KZ-11), is a planned Chinese commercial launch vehicle.\r\n\r\nReportedly, the payload is about 1000 kg for low earth orbit and 700 kg for a sun-synchronous orbit.\r\n\r\nThe three stage rocket is possibly based on the DF-31 missile. It consists of three solid-fueled stages. The principal diameter is 2.2 m and the launch weight is 78 tons. the first stage features four grid rudders. The vehicle is launched from a launch truck.",
+   "family_index": 2,
+   "variants": [
+    {
+     "name": "Kuaizhou 1A",
+     "launches": 31,
+     "status": "active"
+    },
+    {
+     "name": "Kuaizhou",
+     "launches": 2,
+     "status": "retired"
+    }
+   ],
+   "name_zh": "快舟十一号",
+   "photo_only": false,
+   "success_rate": 0.875,
+   "id": "kuaizhou-11",
+   "image": "assets/img/photo/kuaizhou-11.webp",
+   "sticker": "assets/img/sticker/kuaizhou-11.webp"
+  },
+  {
    "name": "Little Joe",
    "slug": "little-joe",
    "family": "Little Joe",
@@ -8968,56 +9018,6 @@
    "id": "h3-22",
    "image": "assets/img/photo/h3-22.webp",
    "sticker": "assets/img/sticker/h3-22.webp"
-  },
-  {
-   "name": "Kuaizhou 11",
-   "slug": "kuaizhou-11",
-   "family": "Kuaizhou",
-   "family_zh": "快舟",
-   "status": "active",
-   "active": true,
-   "reusable": false,
-   "country": "CHN",
-   "country_zh": "中国",
-   "country_iso": "CN",
-   "manufacturer": "EP",
-   "maiden": "2020-07-10",
-   "length_m": null,
-   "diameter_m": 2.2,
-   "mass_t": 78,
-   "leo_kg": 1000,
-   "gto_kg": null,
-   "thrust_kn": null,
-   "cost_usd": null,
-   "stages": 3,
-   "launches": 7,
-   "success": 6,
-   "failure": 1,
-   "pending": 1,
-   "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
-   "wiki": null,
-   "info": null,
-   "description": "The Kuaizhou-11 (KZ-11), is a planned Chinese commercial launch vehicle.\r\n\r\nReportedly, the payload is about 1000 kg for low earth orbit and 700 kg for a sun-synchronous orbit.\r\n\r\nThe three stage rocket is possibly based on the DF-31 missile. It consists of three solid-fueled stages. The principal diameter is 2.2 m and the launch weight is 78 tons. the first stage features four grid rudders. The vehicle is launched from a launch truck.",
-   "family_index": 2,
-   "variants": [
-    {
-     "name": "Kuaizhou 1A",
-     "launches": 31,
-     "status": "active"
-    },
-    {
-     "name": "Kuaizhou",
-     "launches": 2,
-     "status": "retired"
-    }
-   ],
-   "name_zh": "快舟十一号",
-   "photo_only": false,
-   "success_rate": 0.8571,
-   "id": "kuaizhou-11",
-   "image": "assets/img/photo/kuaizhou-11.webp",
-   "sticker": "assets/img/sticker/kuaizhou-11.webp"
   },
   {
    "name": "Long March 2F",
@@ -15262,7 +15262,7 @@
     },
     {
      "name": "Kuaizhou 11",
-     "launches": 7,
+     "launches": 8,
      "status": "active"
     }
    ],
