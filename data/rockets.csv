@@ -33,7 +33,7 @@ rokot-briz-km,Rokot/Briz-KM,轰鸣/Briz-KM,Rokot,轰鸣,active,俄罗斯,VKO,200
 delta-2914,Delta 2914,德尔塔2914,Delta,德尔塔,retired,美国,MDC,1974-04-13,35,2.44,130,724,,2287,4,,30,28,2,0.9333,False,22
 thorad-slv-2g-agena-d,Thorad SLV-2G Agena D,雷神ad SLV-2G Agena D,Thor,雷神,retired,美国,MDC,1966-08-09,32.9,2.44,91,,,1444,3,19560000,30,29,1,0.9667,False,25
 atlas-agena-b,Atlas Agena B,宇宙神Agena B,Atlas,宇宙神,retired,美国,USAF,1961-01-31,20.27,3.05,130,,,363,,14210000,29,21,8,0.7241,False,37
-soyuz-2-1b,Soyuz 2.1b,联盟2.1b,Soyuz,联盟,active,俄罗斯,PRSC,2008-07-26,46.3,2.95,312,8200,3250,,3,80000000,26,26,0,1.0,False,15
+soyuz-2-1b,Soyuz 2.1b,联盟2.1b,Soyuz,联盟,active,俄罗斯,PRSC,2008-07-26,46.3,2.95,312,8200,3250,,3,80000000,27,27,0,1.0,False,15
 soyuz-2-1b-fregat,Soyuz 2.1b/Fregat,联盟2.1b/Fregat,Soyuz,联盟,active,俄罗斯,PRSC,2006-12-27,46.3,2.95,312,8200,3250,4150,4,80000000,26,24,2,0.9231,False,15
 atlas-iia,Atlas IIA,宇宙神IIA,Atlas,宇宙神,retired,美国,LMT,1992-06-10,47.54,3.04,204,6580,2810,2479,3,,23,23,0,1.0,False,37
 atlas-v-551,Atlas V 551,宇宙神V 551,Atlas,宇宙神,retired,美国,ULA,2006-01-19,59.7,3.8,573,18850,8890,12269,2,153000000,23,23,0,1.0,False,37

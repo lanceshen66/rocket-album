@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 399,
   "cards": 247,
@@ -69,7 +69,7 @@
     },
     {
      "name": "Soyuz 2.1b",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
@@ -154,7 +154,7 @@
    "launches": 651,
    "success": 650,
    "failure": 1,
-   "pending": 118,
+   "pending": 120,
    "landings": 636,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Falcon_9",
@@ -1726,7 +1726,7 @@
     },
     {
      "name": "Soyuz 2.1b",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
@@ -3102,8 +3102,8 @@
    "thrust_kn": null,
    "cost_usd": 80000000,
    "stages": 3,
-   "launches": 26,
-   "success": 26,
+   "launches": 27,
+   "success": 27,
    "failure": 0,
    "pending": 0,
    "landings": 0,
@@ -3255,7 +3255,7 @@
     },
     {
      "name": "Soyuz 2.1b",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
@@ -4269,7 +4269,7 @@
     },
     {
      "name": "Soyuz 2.1b",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
@@ -13893,7 +13893,7 @@
     },
     {
      "name": "Soyuz 2.1b",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
@@ -17493,7 +17493,7 @@
     },
     {
      "name": "Soyuz 2.1b",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
