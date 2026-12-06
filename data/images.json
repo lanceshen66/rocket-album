@@ -2168,5 +2168,15 @@
   "page": "https://commons.wikimedia.org/wiki/File:Wentian_launched_from_Wenchang.jpg",
   "license": "见原图页面",
   "credit": "Wikimedia Commons"
+ },
+ "lambda-4s": {
+  "file": "assets/img/photo/lambda-4s.webp",
+  "w": 749,
+  "h": 1000,
+  "source": "Wikimedia Commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Lambda_Rocket_Launcher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Lambda_Rocket_Launcher.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "Momotarou2012"
  }
 }

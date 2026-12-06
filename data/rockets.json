@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 399,
   "cards": 247,
@@ -151,11 +151,11 @@
    "thrust_kn": 7607,
    "cost_usd": 52000000,
    "stages": 2,
-   "launches": 652,
-   "success": 651,
+   "launches": 653,
+   "success": 652,
    "failure": 1,
-   "pending": 119,
-   "landings": 637,
+   "pending": 118,
+   "landings": 638,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Falcon_9",
    "info": "https://www.spacex.com/vehicles/falcon-9/",
@@ -5103,7 +5103,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 652,
+     "launches": 653,
      "status": "active"
     },
     {
@@ -10774,7 +10774,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 652,
+     "launches": 653,
      "status": "active"
     },
     {
