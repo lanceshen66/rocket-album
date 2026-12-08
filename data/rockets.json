@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 399,
   "cards": 247,
@@ -151,11 +151,11 @@
    "thrust_kn": 7607,
    "cost_usd": 52000000,
    "stages": 2,
-   "launches": 653,
-   "success": 652,
+   "launches": 654,
+   "success": 653,
    "failure": 1,
    "pending": 118,
-   "landings": 638,
+   "landings": 639,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Falcon_9",
    "info": "https://www.spacex.com/vehicles/falcon-9/",
@@ -903,7 +903,7 @@
    "launches": 101,
    "success": 97,
    "failure": 4,
-   "pending": 54,
+   "pending": 53,
    "landings": 7,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
@@ -5103,7 +5103,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 653,
+     "launches": 654,
      "status": "active"
     },
     {
@@ -6198,7 +6198,7 @@
    "launches": 10,
    "success": 10,
    "failure": 0,
-   "pending": 0,
+   "pending": 1,
    "landings": 0,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
    "wiki": "https://en.wikipedia.org/wiki/Long_March_12",
@@ -10774,7 +10774,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 653,
+     "launches": 654,
      "status": "active"
     },
     {
@@ -15153,7 +15153,7 @@
    "launches": 2,
    "success": 2,
    "failure": 0,
-   "pending": 4,
+   "pending": 5,
    "landings": 0,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-24_liftoff__image_20251028184029.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/H3_(rocket)",
