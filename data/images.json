@@ -2178,5 +2178,15 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lambda_Rocket_Launcher.jpg",
   "license": "CC BY-SA 3.0",
   "credit": "Momotarou2012"
+ },
+ "safir-1b": {
+  "file": "assets/img/photo/safir-1b.webp",
+  "w": 1000,
+  "h": 536,
+  "source": "Wikimedia Commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/2019-08-29_Safir_launch_failure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:2019-08-29_Safir_launch_failure.jpg",
+  "license": "Public domain",
+  "credit": "Unknown authorUnknown author"
  }
 }

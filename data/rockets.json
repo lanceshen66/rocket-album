@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 399,
   "cards": 247,
@@ -154,7 +154,7 @@
    "launches": 654,
    "success": 653,
    "failure": 1,
-   "pending": 118,
+   "pending": 119,
    "landings": 639,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Falcon_9",
@@ -903,7 +903,7 @@
    "launches": 101,
    "success": 97,
    "failure": 4,
-   "pending": 53,
+   "pending": 54,
    "landings": 7,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
