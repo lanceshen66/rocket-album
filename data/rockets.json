@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 399,
   "cards": 247,
@@ -692,13 +692,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -903,7 +903,7 @@
    "launches": 101,
    "success": 97,
    "failure": 4,
-   "pending": 54,
+   "pending": 55,
    "landings": 7,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
@@ -1016,13 +1016,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -1446,13 +1446,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -3809,13 +3809,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -4373,13 +4373,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -6222,13 +6222,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -6452,13 +6452,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -6682,13 +6682,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -7415,13 +7415,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -9067,13 +9067,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -10289,13 +10289,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -11818,13 +11818,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -16419,13 +16419,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -16649,13 +16649,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -16879,13 +16879,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
@@ -18611,13 +18611,13 @@
      "status": "active"
     },
     {
-     "name": "Long March 4C",
+     "name": "Long March 4B",
      "launches": 60,
      "status": "active"
     },
     {
-     "name": "Long March 4B",
-     "launches": 59,
+     "name": "Long March 4C",
+     "launches": 60,
      "status": "active"
     },
     {
