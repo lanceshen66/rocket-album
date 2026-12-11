@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 399,
   "cards": 247,
@@ -693,7 +693,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -1017,7 +1017,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -1447,7 +1447,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -3810,7 +3810,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -4374,7 +4374,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -4679,7 +4679,7 @@
    "launches": 17,
    "success": 16,
    "failure": 1,
-   "pending": 0,
+   "pending": 1,
    "landings": 0,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png",
    "wiki": null,
@@ -6223,7 +6223,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -6453,7 +6453,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -6683,7 +6683,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -7416,7 +7416,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -7816,6 +7816,66 @@
    "id": "vostok-l-8k72",
    "image": "assets/img/photo/vostok-l-8k72.webp",
    "sticker": "assets/img/sticker/vostok-l-8k72.webp"
+  },
+  {
+   "name": "Angara 1.2",
+   "slug": "angara-1-2",
+   "family": "Angara",
+   "family_zh": "安加拉",
+   "status": "active",
+   "active": true,
+   "reusable": false,
+   "country": "RUS",
+   "country_zh": "俄罗斯",
+   "country_iso": "RU",
+   "manufacturer": "KhSC",
+   "maiden": "2014-07-09",
+   "length_m": 41.5,
+   "diameter_m": 2.9,
+   "mass_t": 171,
+   "leo_kg": 3700,
+   "gto_kg": null,
+   "thrust_kn": 1920,
+   "cost_usd": 31000000,
+   "stages": 2,
+   "launches": 8,
+   "success": 7,
+   "failure": 0,
+   "pending": 1,
+   "landings": 0,
+   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_20261211062959.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Angara_(rocket_family)#Angara_1.2",
+   "info": "https://www.ilslaunch.com/node/4680",
+   "description": "The Angara 1.2 is the base launcher for the Angara launch family that uses a modular approach to create multiple launch vehicle configurations for various mission requirements. The Angara 1.2 consists of a standard Universal Rocket Module for the core stage and either a modified Block I Upper Stage or a Briz-KM upper stage.",
+   "family_index": 0,
+   "variants": [
+    {
+     "name": "Angara A5/Briz-M",
+     "launches": 3,
+     "status": "active"
+    },
+    {
+     "name": "Angara A5/Blok DM-03",
+     "launches": 2,
+     "status": "active"
+    },
+    {
+     "name": "Angara-1.2pp",
+     "launches": 1,
+     "status": "retired"
+    },
+    {
+     "name": "Angara A5",
+     "launches": 0,
+     "status": "development"
+    }
+   ],
+   "name_zh": "安加拉1.2",
+   "photo_only": false,
+   "success_rate": 1.0,
+   "id": "angara-1-2",
+   "image": "assets/img/photo/angara-1-2.webp",
+   "sticker": "assets/img/sticker/angara-1-2.webp"
   },
   {
    "name": "Antares 230+",
@@ -8343,66 +8403,6 @@
    "id": "vega-c",
    "image": "assets/img/photo/vega-c.webp",
    "sticker": "assets/img/sticker/vega-c.webp"
-  },
-  {
-   "name": "Angara 1.2",
-   "slug": "angara-1-2",
-   "family": "Angara",
-   "family_zh": "安加拉",
-   "status": "active",
-   "active": true,
-   "reusable": false,
-   "country": "RUS",
-   "country_zh": "俄罗斯",
-   "country_iso": "RU",
-   "manufacturer": "KhSC",
-   "maiden": "2014-07-09",
-   "length_m": 41.5,
-   "diameter_m": 2.9,
-   "mass_t": 171,
-   "leo_kg": 3700,
-   "gto_kg": null,
-   "thrust_kn": 1920,
-   "cost_usd": 31000000,
-   "stages": 2,
-   "launches": 7,
-   "success": 7,
-   "failure": 0,
-   "pending": 0,
-   "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara25201.2_image_20190224012254.jpeg",
-   "wiki": "https://en.wikipedia.org/wiki/Angara_(rocket_family)#Angara_1.2",
-   "info": "http://www.ilslaunch.com/node/4680",
-   "description": "The Angara 1.2 is the base launcher for the Angara launch family that uses a modular approach to create multiple launch vehicle configurations for various mission requirements. The Angara 1.2 consists of a standard Universal Rocket Module for the core stage and either a modified Block I Upper Stage or a Briz-KM upper stage.",
-   "family_index": 0,
-   "variants": [
-    {
-     "name": "Angara A5/Briz-M",
-     "launches": 3,
-     "status": "active"
-    },
-    {
-     "name": "Angara A5/Blok DM-03",
-     "launches": 2,
-     "status": "active"
-    },
-    {
-     "name": "Angara-1.2pp",
-     "launches": 1,
-     "status": "retired"
-    },
-    {
-     "name": "Angara A5",
-     "launches": 0,
-     "status": "development"
-    }
-   ],
-   "name_zh": "安加拉1.2",
-   "photo_only": false,
-   "success_rate": 1.0,
-   "id": "angara-1-2",
-   "image": "assets/img/photo/angara-1-2.webp",
-   "sticker": "assets/img/sticker/angara-1-2.webp"
   },
   {
    "name": "Astra Rocket 3",
@@ -9068,7 +9068,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -10290,7 +10290,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -11819,7 +11819,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -14461,7 +14461,7 @@
    "variants": [
     {
      "name": "Angara 1.2",
-     "launches": 7,
+     "launches": 8,
      "status": "active"
     },
     {
@@ -16420,7 +16420,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -16650,7 +16650,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -16880,7 +16880,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
@@ -17921,7 +17921,7 @@
    "failure": 0,
    "pending": 0,
    "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara2520a5_image_20190630234836.jpg",
+   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_a5_vosto_image_20261211063254.jpg",
    "wiki": "https://en.wikipedia.org/wiki/Angara_(rocket_family)",
    "info": null,
    "description": "Currently the largest rocket in the Angara family, Angara A5 utilizes five Universal Rocket Modules as the first stage, and is designed to phase out Proton.",
@@ -17929,7 +17929,7 @@
    "variants": [
     {
      "name": "Angara 1.2",
-     "launches": 7,
+     "launches": 8,
      "status": "active"
     },
     {
@@ -18612,7 +18612,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 60,
+     "launches": 61,
      "status": "active"
     },
     {
