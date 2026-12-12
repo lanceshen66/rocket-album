@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 399,
   "cards": 247,
@@ -151,11 +151,11 @@
    "thrust_kn": 7607,
    "cost_usd": 52000000,
    "stages": 2,
-   "launches": 654,
-   "success": 653,
+   "launches": 655,
+   "success": 654,
    "failure": 1,
    "pending": 119,
-   "landings": 639,
+   "landings": 640,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Falcon_9",
    "info": "https://www.spacex.com/vehicles/falcon-9/",
@@ -5103,7 +5103,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 654,
+     "launches": 655,
      "status": "active"
     },
     {
@@ -7839,9 +7839,9 @@
    "cost_usd": 31000000,
    "stages": 2,
    "launches": 8,
-   "success": 7,
+   "success": 8,
    "failure": 0,
-   "pending": 1,
+   "pending": 0,
    "landings": 0,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_20261211062959.jpg",
    "wiki": "https://en.wikipedia.org/wiki/Angara_(rocket_family)#Angara_1.2",
@@ -10774,7 +10774,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 654,
+     "launches": 655,
      "status": "active"
     },
     {

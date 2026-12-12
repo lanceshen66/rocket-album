@@ -1,6 +1,6 @@
 ﻿slug,name,name_zh,family,family_zh,status,country_zh,manufacturer,maiden,length_m,diameter_m,mass_t,leo_kg,gto_kg,thrust_kn,stages,cost_usd,launches,success,failure,success_rate,reusable,variants
 soyuz-u,Soyuz U,联盟U,Soyuz,联盟,retired,俄罗斯,RFSA,1973-05-18,51.1,2.95,313,6900,,,3,,714,694,20,0.972,False,15
-falcon-9,Falcon 9,猎鹰9,Falcon,猎鹰,active,美国,SpX,2018-05-11,70,3.65,549,22800,8300,7607,2,52000000,654,653,1,0.9985,True,2
+falcon-9,Falcon 9,猎鹰9,Falcon,猎鹰,active,美国,SpX,2018-05-11,70,3.65,549,22800,8300,7607,2,52000000,655,654,1,0.9985,True,2
 kosmos-3m,Kosmos-3M,宇宙号-3M,Kosmos,宇宙号,retired,俄罗斯,VKS,1967-05-15,,,,,,,,,445,423,22,0.9506,False,4
 voskhod,Voskhod,上升号,R-7,R-7,retired,俄罗斯,CCCP,1963-11-16,,,,,,,,,299,286,13,0.9565,False,4
 molniya-m,Molniya-M,闪电-M,R-7,R-7,retired,俄罗斯,VKS,1965-10-04,,,,,,,,,272,259,13,0.9522,False,4
@@ -76,7 +76,7 @@ lvm-3-gslv-mk-iii,LVM-3 (GSLV Mk III),LVM-3,GSLV,GSLV,active,印度,ISRO,2014-12
 long-march-5,Long March 5,长征五号,Long March,长征,active,中国,CASC,2016-11-03,57,5,867,25000,14000,10600,2,,9,9,0,1.0,False,38
 thor-delta,Thor Delta,雷神Delta,Thor,雷神,retired,美国,MDC,1960-05-13,31,2.44,54,226,,667,3,7270000,9,8,1,0.8889,False,25
 vostok-l-8k72,Vostok-L 8K72,东方号-L 8K72,Vostok,东方号,retired,俄罗斯,OKB-1,1958-09-23,30.84,2.6,277,4000,,3956,2,,9,3,6,0.3333,False,3
-angara-1-2,Angara 1.2,安加拉1.2,Angara,安加拉,active,俄罗斯,KhSC,2014-07-09,41.5,2.9,171,3700,,1920,2,31000000,8,7,0,1.0,False,4
+angara-1-2,Angara 1.2,安加拉1.2,Angara,安加拉,active,俄罗斯,KhSC,2014-07-09,41.5,2.9,171,3700,,1920,2,31000000,8,8,0,1.0,False,4
 antares-230-plus,Antares 230+,安塔瑞斯230+,Antares,安塔瑞斯,retired,美国,NGSS,2019-11-02,42.5,3.9,286,8200,,3844,3,,8,8,0,1.0,False,3
 blue-scout-jr,Blue Scout Jr,蓝侦察兵Jr,Blue Scout,蓝侦察兵,retired,美国,Vought,1960-09-21,12.4,0.79,5,,,222,4,,8,8,0,1.0,False,1
 feng-bao-1,Feng Bao 1,Feng Bao 1,Feng Bao 1,Feng Bao 1,retired,中国,CASC,1972-08-10,33,3.35,191,2500,,3000,2,,8,4,4,0.5,False,0
