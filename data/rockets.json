@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 399,
   "cards": 247,
@@ -151,11 +151,11 @@
    "thrust_kn": 7607,
    "cost_usd": 52000000,
    "stages": 2,
-   "launches": 655,
-   "success": 654,
+   "launches": 656,
+   "success": 655,
    "failure": 1,
-   "pending": 119,
-   "landings": 640,
+   "pending": 118,
+   "landings": 641,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Falcon_9",
    "info": "https://www.spacex.com/vehicles/falcon-9/",
@@ -758,7 +758,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -1082,7 +1082,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -1512,7 +1512,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -3870,7 +3870,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -4434,7 +4434,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -5103,7 +5103,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 655,
+     "launches": 656,
      "status": "active"
     },
     {
@@ -6058,123 +6058,6 @@
    "sticker": "assets/img/sticker/ariane-3.webp"
   },
   {
-   "name": "Shavit-2",
-   "slug": "shavit-2",
-   "family": "Shavit",
-   "family_zh": "沙维特",
-   "status": "active",
-   "active": true,
-   "reusable": false,
-   "country": "ISR",
-   "country_zh": "以色列",
-   "country_iso": "IL",
-   "manufacturer": "IAI",
-   "maiden": "1995-04-05",
-   "length_m": null,
-   "diameter_m": null,
-   "mass_t": null,
-   "leo_kg": null,
-   "gto_kg": null,
-   "thrust_kn": null,
-   "cost_usd": null,
-   "stages": null,
-   "launches": 11,
-   "success": 9,
-   "failure": 2,
-   "pending": 0,
-   "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/shavit-2_liftof_image_20240918164729.jpeg",
-   "wiki": "https://en.wikipedia.org/wiki/Shavit",
-   "info": null,
-   "description": "N/A",
-   "family_index": 0,
-   "variants": [],
-   "name_zh": "沙维特-2",
-   "photo_only": false,
-   "success_rate": 0.8182,
-   "id": "shavit-2",
-   "image": "assets/img/photo/shavit-2.webp",
-   "sticker": "assets/img/sticker/shavit-2.webp"
-  },
-  {
-   "name": "Vanguard",
-   "slug": "vanguard",
-   "family": "Vanguard",
-   "family_zh": "Vanguard",
-   "status": "retired",
-   "active": false,
-   "reusable": false,
-   "country": "USA",
-   "country_zh": "美国",
-   "country_iso": "US",
-   "manufacturer": "LMT",
-   "maiden": "1957-10-23",
-   "length_m": 23,
-   "diameter_m": 1.14,
-   "mass_t": 10,
-   "leo_kg": 9,
-   "gto_kg": null,
-   "thrust_kn": 123,
-   "cost_usd": null,
-   "stages": 3,
-   "launches": 11,
-   "success": 3,
-   "failure": 8,
-   "pending": 0,
-   "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vanguard_1_on_p_image_20240411114304.jpeg",
-   "wiki": "https://en.wikipedia.org/wiki/Vanguard_(rocket)",
-   "info": null,
-   "description": "The Vanguard rocket was intended to be the first launch vehicle the United States would use to place a satellite into orbit. Instead, the Sputnik crisis caused by the surprise launch of Sputnik 1 led the U.S., after the failure of Vanguard TV3, to quickly orbit the Explorer 1 satellite using a Juno I rocket, making Vanguard I the second successful U.S. orbital launch.",
-   "family_index": 0,
-   "variants": [],
-   "name_zh": "先锋号",
-   "photo_only": false,
-   "success_rate": 0.2727,
-   "id": "vanguard",
-   "image": "assets/img/photo/vanguard.webp",
-   "sticker": "assets/img/sticker/vanguard.webp"
-  },
-  {
-   "name": "Juno II",
-   "slug": "juno-ii",
-   "family": "Juno II",
-   "family_zh": "Juno II",
-   "status": "retired",
-   "active": false,
-   "reusable": false,
-   "country": "USA",
-   "country_zh": "美国",
-   "country_iso": "US",
-   "manufacturer": "ABMA",
-   "maiden": "1958-12-06",
-   "length_m": 24,
-   "diameter_m": 2.67,
-   "mass_t": 55,
-   "leo_kg": 41,
-   "gto_kg": null,
-   "thrust_kn": 654,
-   "cost_usd": null,
-   "stages": 4,
-   "launches": 10,
-   "success": 5,
-   "failure": 5,
-   "pending": 0,
-   "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/juno2520ii_image_20191201204701.jpeg",
-   "wiki": "https://en.wikipedia.org/wiki/Juno_II",
-   "info": null,
-   "description": "Juno II was an American space launch vehicle used during the late 1950s and early 1960s. It was derived from the Jupiter missile, which was used as the first stage.",
-   "family_index": 0,
-   "variants": [],
-   "name_zh": "朱诺二号",
-   "photo_only": false,
-   "success_rate": 0.5,
-   "id": "juno-ii",
-   "image": "assets/img/photo/juno-ii.webp",
-   "sticker": "assets/img/sticker/juno-ii.webp"
-  },
-  {
    "name": "Long March 12",
    "slug": "long-march-12",
    "family": "Long March",
@@ -6195,10 +6078,10 @@
    "thrust_kn": 5000,
    "cost_usd": null,
    "stages": null,
-   "launches": 10,
+   "launches": 11,
    "success": 10,
    "failure": 0,
-   "pending": 1,
+   "pending": 0,
    "landings": 0,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
    "wiki": "https://en.wikipedia.org/wiki/Long_March_12",
@@ -6405,6 +6288,123 @@
    "sticker": "assets/img/sticker/long-march-12.webp"
   },
   {
+   "name": "Shavit-2",
+   "slug": "shavit-2",
+   "family": "Shavit",
+   "family_zh": "沙维特",
+   "status": "active",
+   "active": true,
+   "reusable": false,
+   "country": "ISR",
+   "country_zh": "以色列",
+   "country_iso": "IL",
+   "manufacturer": "IAI",
+   "maiden": "1995-04-05",
+   "length_m": null,
+   "diameter_m": null,
+   "mass_t": null,
+   "leo_kg": null,
+   "gto_kg": null,
+   "thrust_kn": null,
+   "cost_usd": null,
+   "stages": null,
+   "launches": 11,
+   "success": 9,
+   "failure": 2,
+   "pending": 0,
+   "landings": 0,
+   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/shavit-2_liftof_image_20240918164729.jpeg",
+   "wiki": "https://en.wikipedia.org/wiki/Shavit",
+   "info": null,
+   "description": "N/A",
+   "family_index": 0,
+   "variants": [],
+   "name_zh": "沙维特-2",
+   "photo_only": false,
+   "success_rate": 0.8182,
+   "id": "shavit-2",
+   "image": "assets/img/photo/shavit-2.webp",
+   "sticker": "assets/img/sticker/shavit-2.webp"
+  },
+  {
+   "name": "Vanguard",
+   "slug": "vanguard",
+   "family": "Vanguard",
+   "family_zh": "Vanguard",
+   "status": "retired",
+   "active": false,
+   "reusable": false,
+   "country": "USA",
+   "country_zh": "美国",
+   "country_iso": "US",
+   "manufacturer": "LMT",
+   "maiden": "1957-10-23",
+   "length_m": 23,
+   "diameter_m": 1.14,
+   "mass_t": 10,
+   "leo_kg": 9,
+   "gto_kg": null,
+   "thrust_kn": 123,
+   "cost_usd": null,
+   "stages": 3,
+   "launches": 11,
+   "success": 3,
+   "failure": 8,
+   "pending": 0,
+   "landings": 0,
+   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vanguard_1_on_p_image_20240411114304.jpeg",
+   "wiki": "https://en.wikipedia.org/wiki/Vanguard_(rocket)",
+   "info": null,
+   "description": "The Vanguard rocket was intended to be the first launch vehicle the United States would use to place a satellite into orbit. Instead, the Sputnik crisis caused by the surprise launch of Sputnik 1 led the U.S., after the failure of Vanguard TV3, to quickly orbit the Explorer 1 satellite using a Juno I rocket, making Vanguard I the second successful U.S. orbital launch.",
+   "family_index": 0,
+   "variants": [],
+   "name_zh": "先锋号",
+   "photo_only": false,
+   "success_rate": 0.2727,
+   "id": "vanguard",
+   "image": "assets/img/photo/vanguard.webp",
+   "sticker": "assets/img/sticker/vanguard.webp"
+  },
+  {
+   "name": "Juno II",
+   "slug": "juno-ii",
+   "family": "Juno II",
+   "family_zh": "Juno II",
+   "status": "retired",
+   "active": false,
+   "reusable": false,
+   "country": "USA",
+   "country_zh": "美国",
+   "country_iso": "US",
+   "manufacturer": "ABMA",
+   "maiden": "1958-12-06",
+   "length_m": 24,
+   "diameter_m": 2.67,
+   "mass_t": 55,
+   "leo_kg": 41,
+   "gto_kg": null,
+   "thrust_kn": 654,
+   "cost_usd": null,
+   "stages": 4,
+   "launches": 10,
+   "success": 5,
+   "failure": 5,
+   "pending": 0,
+   "landings": 0,
+   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/juno2520ii_image_20191201204701.jpeg",
+   "wiki": "https://en.wikipedia.org/wiki/Juno_II",
+   "info": null,
+   "description": "Juno II was an American space launch vehicle used during the late 1950s and early 1960s. It was derived from the Jupiter missile, which was used as the first stage.",
+   "family_index": 0,
+   "variants": [],
+   "name_zh": "朱诺二号",
+   "photo_only": false,
+   "success_rate": 0.5,
+   "id": "juno-ii",
+   "image": "assets/img/photo/juno-ii.webp",
+   "sticker": "assets/img/sticker/juno-ii.webp"
+  },
+  {
    "name": "Long March 2C/YZ-1S",
    "slug": "long-march-2c-yz-1s",
    "family": "Long March",
@@ -6518,7 +6518,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -6748,7 +6748,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -7481,7 +7481,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -8378,7 +8378,7 @@
    "launches": 8,
    "success": 7,
    "failure": 1,
-   "pending": 22,
+   "pending": 21,
    "landings": 0,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
    "wiki": "https://en.wikipedia.org/wiki/Vega_(rocket)",
@@ -9133,7 +9133,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -10355,7 +10355,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -10774,7 +10774,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 655,
+     "launches": 656,
      "status": "active"
     },
     {
@@ -11884,7 +11884,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -16485,7 +16485,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -16715,7 +16715,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -16945,7 +16945,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {
@@ -18677,7 +18677,7 @@
     },
     {
      "name": "Long March 12",
-     "launches": 10,
+     "launches": 11,
      "status": "active"
     },
     {

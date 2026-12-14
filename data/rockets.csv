@@ -1,6 +1,6 @@
 ﻿slug,name,name_zh,family,family_zh,status,country_zh,manufacturer,maiden,length_m,diameter_m,mass_t,leo_kg,gto_kg,thrust_kn,stages,cost_usd,launches,success,failure,success_rate,reusable,variants
 soyuz-u,Soyuz U,联盟U,Soyuz,联盟,retired,俄罗斯,RFSA,1973-05-18,51.1,2.95,313,6900,,,3,,714,694,20,0.972,False,15
-falcon-9,Falcon 9,猎鹰9,Falcon,猎鹰,active,美国,SpX,2018-05-11,70,3.65,549,22800,8300,7607,2,52000000,655,654,1,0.9985,True,2
+falcon-9,Falcon 9,猎鹰9,Falcon,猎鹰,active,美国,SpX,2018-05-11,70,3.65,549,22800,8300,7607,2,52000000,656,655,1,0.9985,True,2
 kosmos-3m,Kosmos-3M,宇宙号-3M,Kosmos,宇宙号,retired,俄罗斯,VKS,1967-05-15,,,,,,,,,445,423,22,0.9506,False,4
 voskhod,Voskhod,上升号,R-7,R-7,retired,俄罗斯,CCCP,1963-11-16,,,,,,,,,299,286,13,0.9565,False,4
 molniya-m,Molniya-M,闪电-M,R-7,R-7,retired,俄罗斯,VKS,1965-10-04,,,,,,,,,272,259,13,0.9522,False,4
@@ -60,10 +60,10 @@ smart-dragon-3,Smart Dragon 3,捷龙三号,Smart Dragon,捷龙,active,中国,CHN
 titan-ii,Titan II,泰坦II,Titan,泰坦,retired,美国,NASA,1964-04-08,33.2,3.05,154,3850,,1913,2,,12,12,0,1.0,False,21
 ariane-1,Ariane 1,阿丽亚娜1,Ariane,阿丽亚娜,retired,法国,Aérospatiale,1979-12-24,50,3.8,207,1400,1850,2771,4,,11,9,2,0.8182,False,15
 ariane-3,Ariane 3,阿丽亚娜3,Ariane,阿丽亚娜,retired,法国,Aérospatiale,1984-08-04,49.13,3.8,234,,2700,5100,3,,11,10,1,0.9091,False,15
+long-march-12,Long March 12,长征十二号,Long March,长征,active,中国,CASC,2024-11-30,62,3.8,428,12000,,5000,,,11,10,0,1.0,False,38
 shavit-2,Shavit-2,沙维特-2,Shavit,沙维特,active,以色列,IAI,1995-04-05,,,,,,,,,11,9,2,0.8182,False,0
 vanguard,Vanguard,先锋号,Vanguard,Vanguard,retired,美国,LMT,1957-10-23,23,1.14,10,9,,123,3,,11,3,8,0.2727,False,0
 juno-ii,Juno II,朱诺二号,Juno II,Juno II,retired,美国,ABMA,1958-12-06,24,2.67,55,41,,654,4,,10,5,5,0.5,False,0
-long-march-12,Long March 12,长征十二号,Long March,长征,active,中国,CASC,2024-11-30,62,3.8,428,12000,,5000,,,10,10,0,1.0,False,38
 long-march-2c-yz-1s,Long March 2C/YZ-1S,长征2C/YZ-1S,Long March,长征,active,中国,CASC,2018-10-09,42,3.35,233,3850,1250,2962,3,,10,9,1,0.9,False,38
 long-march-7,Long March 7,长征七号,Long March,长征,active,中国,CASC,2016-06-25,53.1,3.35,,13500,5500,7128,2,,10,10,0,1.0,False,38
 saturn-i,Saturn I,土星一号,Saturn,土星,retired,美国,CHR,1961-10-27,55,6.6,510,9100,,6700,3,,10,10,0,1.0,False,2
