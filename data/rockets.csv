@@ -43,10 +43,10 @@ dnepr,Dnepr,Dnepr,Dnepr,Dnepr,retired,俄罗斯,ISCK,1999-04-21,,,,,,,,,22,21,1,
 vega,Vega,织女星,Vega,织女星,retired,意大利,Avio,2012-02-13,29.9,3.02,137,1500,,2974,4,37000000,22,20,2,0.9091,False,2
 r-36o-8k69,R-36O 8K69,R-36O8K69,R-36O,R-36O,retired,乌克兰,OKB-586,1965-07-28,32.6,3,182,,,,2,,21,19,2,0.9048,False,1
 soyuz-2-1a-fregat-m,Soyuz 2.1a/Fregat-M,联盟2.1a/Fregat-M,Soyuz,联盟,active,俄罗斯,PRSC,2010-10-19,46.3,2.95,312,7020,,4149,3,80000000,20,19,1,0.95,False,15
+kinetica-1,Kinetica 1,力箭一号,Kinetica 1,Kinetica 1,active,中国,CAS,2022-07-27,30,2.65,135,2000,,1961,4,,18,17,1,0.9444,False,0
 long-march-11,Long March 11,长征十一号,Long March,长征,active,中国,CASC,2015-09-25,20,2,58,500,0,1177,4,,18,18,0,1.0,False,38
 pslv,PSLV,PSLV,PSLV,PSLV,active,印度,ISRO,2007-04-23,44,2.8,230,3800,1200,4847,4,16000000,18,18,0,1.0,False,3
 ceres-1,Ceres-1,谷神星一号,Ceres-1,谷神星一号,active,中国,GE,2020-11-07,,,,350,,598,4,,17,15,2,0.8824,False,1
-kinetica-1,Kinetica 1,力箭一号,Kinetica 1,Kinetica 1,active,中国,CAS,2022-07-27,30,2.65,135,2000,,1961,4,,17,16,1,0.9412,False,0
 delta-iv-heavy,Delta IV Heavy,德尔塔IV 重型,Delta,德尔塔,retired,美国,ULA,2004-12-21,72,5,733,28370,14210,8674,2,350000000,16,15,1,0.9375,False,22
 atlas-agena-d,Atlas Agena D,宇宙神Agena D,Atlas,宇宙神,retired,美国,Convair,1963-07-12,36,3,155,1000,,1340,2,,15,15,0,1.0,False,37
 falcon-heavy,Falcon Heavy,猎鹰重型,Falcon,猎鹰,active,美国,SpX,2018-02-06,70,12.2,1400,63800,26700,22819,3,90000000,14,14,0,1.0,True,2
