@@ -151,11 +151,11 @@
    "thrust_kn": 7607,
    "cost_usd": 52000000,
    "stages": 2,
-   "launches": 656,
-   "success": 655,
+   "launches": 657,
+   "success": 656,
    "failure": 1,
-   "pending": 119,
-   "landings": 641,
+   "pending": 118,
+   "landings": 642,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Falcon_9",
    "info": "https://www.spacex.com/vehicles/falcon-9/",
@@ -1427,7 +1427,7 @@
    "launches": 67,
    "success": 66,
    "failure": 1,
-   "pending": 0,
+   "pending": 1,
    "landings": 0,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Long_March_2C",
@@ -5103,7 +5103,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 656,
+     "launches": 657,
      "status": "active"
     },
     {
@@ -8079,7 +8079,7 @@
    "launches": 8,
    "success": 7,
    "failure": 1,
-   "pending": 0,
+   "pending": 1,
    "landings": 0,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
    "wiki": null,
@@ -10774,7 +10774,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 656,
+     "launches": 657,
      "status": "active"
     },
     {
@@ -12435,7 +12435,7 @@
    "launches": 3,
    "success": 3,
    "failure": 0,
-   "pending": 6,
+   "pending": 5,
    "landings": 0,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_n22_image_20210813082339.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Atlas_V",
