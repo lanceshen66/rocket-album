@@ -10,7 +10,7 @@ tsiklon-3,Tsiklon-3,旋风-3,Tsiklon,旋风,retired,乌克兰,OKB-586,1977-06-24
 proton,Proton,质子号Proton,Proton / UR-500,质子号,retired,俄罗斯,KhSC,1982-10-12,,,,,,,,,110,103,7,0.9364,False,9
 tsiklon-2,Tsiklon-2,旋风-2,Tsiklon,旋风,retired,乌克兰,OKB-586,1969-08-06,39.7,3,182,2820,,2366,3,12000000,105,103,2,0.981,False,2
 long-march-2d,Long March 2D,长征二号D,Long March,长征,active,中国,CASC,1992-08-09,38.3,3.35,232,3500,0,2962,2,30000000,104,103,1,0.9904,False,38
-electron,Electron,电子号,Electron,Electron,active,美国,RL,2017-05-25,18,1.2,13,300,,162,3,6000000,102,98,4,0.9608,False,0
+electron,Electron,电子号,Electron,Electron,active,美国,RL,2017-05-25,18,1.2,13,300,,162,3,6000000,103,98,4,0.9608,False,0
 vostok-8a92m,Vostok 8A92M,东方号8A92M,Vostok,东方号,retired,俄罗斯,RSC,1964-08-28,30.84,2.99,282,3800,,3996,2,,93,92,1,0.9892,False,3
 long-march-3b-e,Long March 3B/E,长征三号B/E,Long March,长征,active,中国,CASC,2007-05-13,56.3,3.35,456,12000,5500,5924,3,70000000,78,76,2,0.9744,False,38
 ariane-5-eca,Ariane 5 ECA,阿丽亚娜5 ECA,Ariane,阿丽亚娜,retired,法国,AG,2002-12-11,57.7,5.4,780,,10500,11400,2,,73,71,2,0.9726,False,15
