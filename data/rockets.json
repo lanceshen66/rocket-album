@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 399,
   "cards": 247,
@@ -703,7 +703,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -901,9 +901,9 @@
    "cost_usd": 6000000,
    "stages": 3,
    "launches": 103,
-   "success": 98,
+   "success": 99,
    "failure": 4,
-   "pending": 52,
+   "pending": 53,
    "landings": 7,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
@@ -913,7 +913,7 @@
    "variants": [],
    "name_zh": "电子号",
    "photo_only": false,
-   "success_rate": 0.9608,
+   "success_rate": 0.9612,
    "id": "electron",
    "image": "assets/img/photo/electron.webp",
    "sticker": "assets/img/sticker/electron.webp"
@@ -1027,7 +1027,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -1457,7 +1457,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -3820,7 +3820,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -4423,7 +4423,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -6116,7 +6116,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -6463,7 +6463,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -6693,7 +6693,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -7426,7 +7426,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -9078,7 +9078,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -10300,7 +10300,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -11829,7 +11829,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -16430,7 +16430,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -16660,7 +16660,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -16890,7 +16890,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
@@ -18622,7 +18622,7 @@
     },
     {
      "name": "Long March 6A",
-     "launches": 29,
+     "launches": 30,
      "status": "active"
     },
     {
