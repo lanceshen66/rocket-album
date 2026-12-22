@@ -27,8 +27,8 @@ zenit,Zenit,天顶Zenit,Zenith,天顶,retired,俄罗斯,SL,1999-03-28,4.6,0.42,0
 h-iia,H-IIA,H-IIA,H-II,H-II,retired,日本,MHI,2001-08-29,53,4,285,10000,4100,2260,2,90000000,35,35,0,1.0,False,2
 zenit-2,Zenit-2,天顶Zenit-2,Zenith,天顶,retired,乌克兰,OKB-586,1985-04-13,57,3.9,459,13740,,7300,2,,35,29,6,0.8286,False,2
 proton-m,Proton-M,质子-M,Proton / UR-500,质子号,active,俄罗斯,KhSC,2004-03-15,,,,,,,,,33,30,3,0.9091,False,9
+kuaizhou-1a,Kuaizhou 1A,快舟一号甲,Kuaizhou,快舟,active,中国,EP,2017-01-09,19.4,1.4,30,300,,,4,,32,29,3,0.9062,False,2
 pegasus-xl,Pegasus XL,飞马座XL,Pegasus,飞马座,active,美国,OSC,1994-06-27,17.6,1.27,23,443,0,580,3,40000000,32,29,3,0.9062,False,4
-kuaizhou-1a,Kuaizhou 1A,快舟一号甲,Kuaizhou,快舟,active,中国,EP,2017-01-09,19.4,1.4,30,300,,,4,,31,28,3,0.9032,False,2
 rokot-briz-km,Rokot/Briz-KM,轰鸣/Briz-KM,Rokot,轰鸣,active,俄罗斯,VKO,2000-05-16,29,2.5,107,1850,0,1870,3,,31,28,3,0.9032,False,1
 delta-2914,Delta 2914,德尔塔2914,Delta,德尔塔,retired,美国,MDC,1974-04-13,35,2.44,130,724,,2287,4,,30,28,2,0.9333,False,22
 thorad-slv-2g-agena-d,Thorad SLV-2G Agena D,雷神ad SLV-2G Agena D,Thor,雷神,retired,美国,MDC,1966-08-09,32.9,2.44,91,,,1444,3,19560000,30,29,1,0.9667,False,25

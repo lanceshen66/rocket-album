@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-20",
+  "generated": "2026-12-22",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 399,
   "cards": 247,
@@ -748,7 +748,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -1072,7 +1072,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -1502,7 +1502,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -2387,6 +2387,56 @@
    "sticker": "assets/img/sticker/proton-m.webp"
   },
   {
+   "name": "Kuaizhou 1A",
+   "slug": "kuaizhou-1a",
+   "family": "Kuaizhou",
+   "family_zh": "快舟",
+   "status": "active",
+   "active": true,
+   "reusable": false,
+   "country": "CHN",
+   "country_zh": "中国",
+   "country_iso": "CN",
+   "manufacturer": "EP",
+   "maiden": "2017-01-09",
+   "length_m": 19.4,
+   "diameter_m": 1.4,
+   "mass_t": 30,
+   "leo_kg": 300,
+   "gto_kg": null,
+   "thrust_kn": null,
+   "cost_usd": null,
+   "stages": 4,
+   "launches": 32,
+   "success": 29,
+   "failure": 3,
+   "pending": 0,
+   "landings": 0,
+   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_1a_lau_image_20251206092920.jpeg",
+   "wiki": "https://en.wikipedia.org/wiki/Kuaizhou",
+   "info": null,
+   "description": "Kuaizhou is a family of Chinese \"quick-reaction\" orbital launch vehicles. Flying since 2013, Kuaizhou 1 and 1A consist of three solid-fueled rocket stages, with a liquid-fueled fourth stage as part of the satellite system.",
+   "family_index": 1,
+   "variants": [
+    {
+     "name": "Kuaizhou 11",
+     "launches": 8,
+     "status": "active"
+    },
+    {
+     "name": "Kuaizhou",
+     "launches": 2,
+     "status": "retired"
+    }
+   ],
+   "name_zh": "快舟一号甲",
+   "photo_only": false,
+   "success_rate": 0.9062,
+   "id": "kuaizhou-1a",
+   "image": "assets/img/photo/kuaizhou-1a.webp",
+   "sticker": "assets/img/sticker/kuaizhou-1a.webp"
+  },
+  {
    "name": "Pegasus XL",
    "slug": "pegasus-xl",
    "family": "Pegasus",
@@ -2445,56 +2495,6 @@
    "id": "pegasus-xl",
    "image": "assets/img/photo/pegasus-xl.webp",
    "sticker": "assets/img/sticker/pegasus-xl.webp"
-  },
-  {
-   "name": "Kuaizhou 1A",
-   "slug": "kuaizhou-1a",
-   "family": "Kuaizhou",
-   "family_zh": "快舟",
-   "status": "active",
-   "active": true,
-   "reusable": false,
-   "country": "CHN",
-   "country_zh": "中国",
-   "country_iso": "CN",
-   "manufacturer": "EP",
-   "maiden": "2017-01-09",
-   "length_m": 19.4,
-   "diameter_m": 1.4,
-   "mass_t": 30,
-   "leo_kg": 300,
-   "gto_kg": null,
-   "thrust_kn": null,
-   "cost_usd": null,
-   "stages": 4,
-   "launches": 31,
-   "success": 28,
-   "failure": 3,
-   "pending": 0,
-   "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_1a_lau_image_20251206092920.jpeg",
-   "wiki": "https://en.wikipedia.org/wiki/Kuaizhou",
-   "info": null,
-   "description": "Kuaizhou is a family of Chinese \"quick-reaction\" orbital launch vehicles. Flying since 2013, Kuaizhou 1 and 1A consist of three solid-fueled rocket stages, with a liquid-fueled fourth stage as part of the satellite system.",
-   "family_index": 1,
-   "variants": [
-    {
-     "name": "Kuaizhou 11",
-     "launches": 8,
-     "status": "active"
-    },
-    {
-     "name": "Kuaizhou",
-     "launches": 2,
-     "status": "retired"
-    }
-   ],
-   "name_zh": "快舟一号甲",
-   "photo_only": false,
-   "success_rate": 0.9032,
-   "id": "kuaizhou-1a",
-   "image": "assets/img/photo/kuaizhou-1a.webp",
-   "sticker": "assets/img/sticker/kuaizhou-1a.webp"
   },
   {
    "name": "Rokot/Briz-KM",
@@ -3860,7 +3860,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -4463,7 +4463,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -6161,7 +6161,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -6508,7 +6508,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -6738,7 +6738,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -7471,7 +7471,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -8089,7 +8089,7 @@
    "variants": [
     {
      "name": "Kuaizhou 1A",
-     "launches": 31,
+     "launches": 32,
      "status": "active"
     },
     {
@@ -8378,7 +8378,7 @@
    "launches": 8,
    "success": 7,
    "failure": 1,
-   "pending": 22,
+   "pending": 21,
    "landings": 0,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
    "wiki": "https://en.wikipedia.org/wiki/Vega_(rocket)",
@@ -9123,7 +9123,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -10345,7 +10345,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -11874,7 +11874,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -15257,7 +15257,7 @@
    "variants": [
     {
      "name": "Kuaizhou 1A",
-     "launches": 31,
+     "launches": 32,
      "status": "active"
     },
     {
@@ -16475,7 +16475,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -16705,7 +16705,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -16935,7 +16935,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
@@ -18667,7 +18667,7 @@
     },
     {
      "name": "Long March 8A",
-     "launches": 13,
+     "launches": 14,
      "status": "active"
     },
     {
