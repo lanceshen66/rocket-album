@@ -1,6 +1,6 @@
 ﻿slug,name,name_zh,family,family_zh,status,country_zh,manufacturer,maiden,length_m,diameter_m,mass_t,leo_kg,gto_kg,thrust_kn,stages,cost_usd,launches,success,failure,success_rate,reusable,variants
 soyuz-u,Soyuz U,联盟U,Soyuz,联盟,retired,俄罗斯,RFSA,1973-05-18,51.1,2.95,313,6900,,,3,,714,694,20,0.972,False,15
-falcon-9,Falcon 9,猎鹰9,Falcon,猎鹰,active,美国,SpX,2018-05-11,70,3.65,549,22800,8300,7607,2,52000000,658,657,1,0.9985,True,2
+falcon-9,Falcon 9,猎鹰9,Falcon,猎鹰,active,美国,SpX,2018-05-11,70,3.65,549,22800,8300,7607,2,52000000,659,657,1,0.9985,True,2
 kosmos-3m,Kosmos-3M,宇宙号-3M,Kosmos,宇宙号,retired,俄罗斯,VKS,1967-05-15,,,,,,,,,445,423,22,0.9506,False,4
 voskhod,Voskhod,上升号,R-7,R-7,retired,俄罗斯,CCCP,1963-11-16,,,,,,,,,299,286,13,0.9565,False,4
 molniya-m,Molniya-M,闪电-M,R-7,R-7,retired,俄罗斯,VKS,1965-10-04,,,,,,,,,272,259,13,0.9522,False,4
@@ -9,8 +9,8 @@ kosmos-11k63,Kosmos 11K63,宇宙号11K63,Kosmos,宇宙号,retired,俄罗斯,RVSN
 tsiklon-3,Tsiklon-3,旋风-3,Tsiklon,旋风,retired,乌克兰,OKB-586,1977-06-24,39.27,3,189,4100,,2713,3,15000000,122,115,7,0.9426,False,2
 proton,Proton,质子号Proton,Proton / UR-500,质子号,retired,俄罗斯,KhSC,1982-10-12,,,,,,,,,110,103,7,0.9364,False,9
 tsiklon-2,Tsiklon-2,旋风-2,Tsiklon,旋风,retired,乌克兰,OKB-586,1969-08-06,39.7,3,182,2820,,2366,3,12000000,105,103,2,0.981,False,2
+electron,Electron,电子号,Electron,Electron,active,美国,RL,2017-05-25,18,1.2,13,300,,162,3,6000000,104,100,4,0.9615,False,0
 long-march-2d,Long March 2D,长征二号D,Long March,长征,active,中国,CASC,1992-08-09,38.3,3.35,232,3500,0,2962,2,30000000,104,103,1,0.9904,False,38
-electron,Electron,电子号,Electron,Electron,active,美国,RL,2017-05-25,18,1.2,13,300,,162,3,6000000,103,99,4,0.9612,False,0
 vostok-8a92m,Vostok 8A92M,东方号8A92M,Vostok,东方号,retired,俄罗斯,RSC,1964-08-28,30.84,2.99,282,3800,,3996,2,,93,92,1,0.9892,False,3
 long-march-3b-e,Long March 3B/E,长征三号B/E,Long March,长征,active,中国,CASC,2007-05-13,56.3,3.35,456,12000,5500,5924,3,70000000,78,76,2,0.9744,False,38
 ariane-5-eca,Ariane 5 ECA,阿丽亚娜5 ECA,Ariane,阿丽亚娜,retired,法国,AG,2002-12-11,57.7,5.4,780,,10500,11400,2,,73,71,2,0.9726,False,15
