@@ -2188,5 +2188,35 @@
   "page": "https://commons.wikimedia.org/wiki/File:2019-08-29_Safir_launch_failure.jpg",
   "license": "Public domain",
   "credit": "Unknown authorUnknown author"
+ },
+ "minotaur-c-1110": {
+  "file": "assets/img/photo/minotaur-c-1110.webp",
+  "w": 669,
+  "h": 1000,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur-c_with_image_20261226201036.jpg",
+  "page": "https://en.wikipedia.org/wiki/Minotaur-C",
+  "license": "见原图页面",
+  "credit": "OSC"
+ },
+ "minotaur-c-2110": {
+  "file": "assets/img/photo/minotaur-c-2110.webp",
+  "w": 669,
+  "h": 1000,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur-c_with_image_20261226201036.jpg",
+  "page": "https://en.wikipedia.org/wiki/Minotaur-C",
+  "license": "见原图页面",
+  "credit": "OSC"
+ },
+ "minotaur-c-2210": {
+  "file": "assets/img/photo/minotaur-c-2210.webp",
+  "w": 669,
+  "h": 1000,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur-c_with_image_20261226201036.jpg",
+  "page": "https://en.wikipedia.org/wiki/Minotaur-C",
+  "license": "见原图页面",
+  "credit": "OSC"
  }
 }

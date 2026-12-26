@@ -1,6 +1,6 @@
 ﻿slug,name,name_zh,family,family_zh,status,country_zh,manufacturer,maiden,length_m,diameter_m,mass_t,leo_kg,gto_kg,thrust_kn,stages,cost_usd,launches,success,failure,success_rate,reusable,variants
 soyuz-u,Soyuz U,联盟U,Soyuz,联盟,retired,俄罗斯,RFSA,1973-05-18,51.1,2.95,313,6900,,,3,,714,694,20,0.972,False,15
-falcon-9,Falcon 9,猎鹰9,Falcon,猎鹰,active,美国,SpX,2018-05-11,70,3.65,549,22800,8300,7607,2,52000000,658,657,1,0.9985,True,2
+falcon-9,Falcon 9,猎鹰9,Falcon,猎鹰,active,美国,SpX,2018-05-11,70,3.65,549,22800,8300,7607,2,52000000,659,657,1,0.9985,True,2
 kosmos-3m,Kosmos-3M,宇宙号-3M,Kosmos,宇宙号,retired,俄罗斯,VKS,1967-05-15,,,,,,,,,445,423,22,0.9506,False,4
 voskhod,Voskhod,上升号,R-7,R-7,retired,俄罗斯,CCCP,1963-11-16,,,,,,,,,299,286,13,0.9565,False,4
 molniya-m,Molniya-M,闪电-M,R-7,R-7,retired,俄罗斯,VKS,1965-10-04,,,,,,,,,272,259,13,0.9522,False,4
@@ -34,7 +34,7 @@ delta-2914,Delta 2914,德尔塔2914,Delta,德尔塔,retired,美国,MDC,1974-04-1
 thorad-slv-2g-agena-d,Thorad SLV-2G Agena D,雷神ad SLV-2G Agena D,Thor,雷神,retired,美国,MDC,1966-08-09,32.9,2.44,91,,,1444,3,19560000,30,29,1,0.9667,False,25
 atlas-agena-b,Atlas Agena B,宇宙神Agena B,Atlas,宇宙神,retired,美国,USAF,1961-01-31,20.27,3.05,130,,,363,,14210000,29,21,8,0.7241,False,37
 soyuz-2-1b,Soyuz 2.1b,联盟2.1b,Soyuz,联盟,active,俄罗斯,PRSC,2008-07-26,46.3,2.95,312,8200,3250,,3,80000000,27,27,0,1.0,False,15
-soyuz-2-1b-fregat,Soyuz 2.1b/Fregat,联盟2.1b/Fregat,Soyuz,联盟,active,俄罗斯,PRSC,2006-12-27,46.3,2.95,312,8200,3250,4150,4,80000000,26,24,2,0.9231,False,15
+soyuz-2-1b-fregat,Soyuz 2.1b/Fregat,联盟2.1b/Fregat,Soyuz,联盟,active,俄罗斯,PRSC,2006-12-27,46.3,2.95,312,8200,3250,4150,4,80000000,27,25,2,0.9259,False,15
 atlas-iia,Atlas IIA,宇宙神IIA,Atlas,宇宙神,retired,美国,LMT,1992-06-10,47.54,3.04,204,6580,2810,2479,3,,23,23,0,1.0,False,37
 atlas-v-551,Atlas V 551,宇宙神V 551,Atlas,宇宙神,retired,美国,ULA,2006-01-19,59.7,3.8,573,18850,8890,12269,2,153000000,23,23,0,1.0,False,37
 long-march-2f-g,Long March 2F/G,长征二号F/G,Long March,长征,active,中国,CASC,2011-10-31,62,3.35,464,8399,,,2,,23,23,0,1.0,False,38
@@ -55,7 +55,6 @@ north-american-x-15,North American X-15,North American X-15,North American X-15,
 saturn-v,Saturn V,土星五号,Saturn,土星,retired,美国,NASA,1967-11-09,110.6,10.1,2970,140000,,35100,3,,13,12,1,0.9231,False,2
 thor-agena-d,Thor Agena D,雷神Agena D,Thor,雷神,retired,美国,MDC,1962-06-28,31,2.44,56,,,667,2,22170000,13,11,2,0.8462,False,25
 thorad-slv-2h-agena-d,Thorad SLV-2H Agena D,雷神ad SLV-2H Agena D,Thor,雷神,retired,美国,MDC,1969-06-05,34,2.44,88,,,1571,3,,13,12,1,0.9231,False,25
-minotaur-i,Minotaur I,米诺陶一号,Minotaur,米诺陶,active,美国,OSC,2000-01-27,19.21,1.67,36,580,,935,5,,12,12,0,1.0,False,3
 smart-dragon-3,Smart Dragon 3,捷龙三号,Smart Dragon,捷龙,active,中国,CHNR,2022-12-09,32,2.64,140,,,,,,12,12,0,1.0,False,0
 titan-ii,Titan II,泰坦II,Titan,泰坦,retired,美国,NASA,1964-04-08,33.2,3.05,154,3850,,1913,2,,12,12,0,1.0,False,21
 ariane-1,Ariane 1,阿丽亚娜1,Ariane,阿丽亚娜,retired,法国,Aérospatiale,1979-12-24,50,3.8,207,1400,1850,2771,4,,11,9,2,0.8182,False,15
@@ -116,7 +115,6 @@ falcon-1,Falcon 1,猎鹰1号,Falcon,猎鹰,retired,美国,SpX,2006-03-24,22.25,1
 lambda-4s,Lambda 4S,Lambda 4S,Lambda 4S,Lambda 4S,retired,日本,ISAS,1966-09-26,16.5,0.74,9,26,,,4,,5,1,4,0.2,False,0
 little-joe-ii,Little Joe II,小乔II,Little Joe,小乔,retired,美国,Convair,1963-08-28,26.2,3.9,,,,,1,,5,4,1,0.8,False,1
 momo-v0,MOMO v0,MOMOv0,MOMO,MOMO,retired,日本,ISTECH,2017-07-30,9.9,0.5,1,,,12,1,,5,1,4,0.2,False,1
-minotaur-iv,Minotaur IV,米诺陶IV,Minotaur,米诺陶,active,美国,OA,2010-09-26,23.9,2.35,86,1735,0,2200,4,,5,5,0,1.0,False,3
 nuri,Nuri,世界号,KSLV,KSLV,active,韩国,KARI,2021-10-21,47.2,3.5,200,2600,,2612,3,,5,4,1,0.8,False,2
 pslv-dl,PSLV-DL,PSLV-DL,PSLV,PSLV,active,印度,ISRO,2019-01-24,44,2.8,,3800,1200,,4,,5,4,1,0.8,False,3
 pegasus-xl-haps,Pegasus XL HAPS,飞马座XL HAPS,Pegasus,飞马座,active,美国,OSC,1997-12-23,17.6,1.27,23,443,0,580,4,40000000,5,5,0,1.0,False,4
@@ -150,6 +148,7 @@ europa-i,Europa I,欧罗巴I,Europa,欧罗巴,retired,"FRA,ITA,DEU,GBR,BEL,NLD,A
 kairos,KAIROS,KAIROS,KAIROS,KAIROS,active,日本,Space One,2024-03-13,18,1.35,,250,,,4,9000000,3,0,3,0.0,False,0
 kaituozhe-1,Kaituozhe-1,开拓者-1,Kaituozhe,开拓者,retired,中国,CASIC,2001-09-15,18,2,20,100,,,4,,3,0,3,0.0,False,0
 luna,Luna,Luna,Luna,Luna,retired,俄罗斯,LA,1970-09-21,,,,,,,,,3,3,0,1.0,False,0
+minotaur-c-1110,Minotaur-C 1110,米诺陶-C 1110,Minotaur,米诺陶,active,美国,OSC,2000-03-12,27.9,2.35,73,1320,,1320,4,,3,3,0,1.0,False,8
 mu-3h,Mu-3H,缪-3H,Mu,缪,retired,日本,ISAS,1977-02-19,23.8,1.41,44,300,,2150,5,,3,3,0,1.0,False,5
 naro-1,Naro-1,罗老号,KSLV,KSLV,retired,韩国,KARI,2009-08-25,,,,,,,,,3,1,2,0.3333,False,2
 new-glenn,New Glenn,新格伦,New Glenn,新格伦,active,美国,BO,2025-01-16,98,7,,45000,13000,17126,2,,3,2,1,0.6667,True,1
@@ -177,6 +176,7 @@ h3-24,H3-24,H3-24,H3,H3,active,日本,MHI,2025-10-26,63,5.27,,,7900,12142,2,5000
 kinetica-2,Kinetica 2,Kinetica 2,Kinetica 2,Kinetica 2,active,中国,CAS,2026-03-30,52,3.35,625,12000,,7515,2,,2,2,0,1.0,True,0
 kuaizhou,Kuaizhou,快舟,Kuaizhou,快舟,retired,中国,CASIC,2013-09-25,11,1.4,20,0,0,,4,,2,2,0,1.0,False,2
 momo-v1,MOMO v1,MOMOv1,MOMO,MOMO,active,日本,ISTECH,2021-07-03,10.1,0.5,1,,,14,1,,2,2,0,1.0,False,1
+minotaur-c-2110,Minotaur-C 2110,米诺陶-C 2110,Minotaur,米诺陶,active,美国,OSC,2001-09-21,27.9,2.35,73,1380,,1380,4,,2,1,1,0.5,False,8
 pslv-ql,PSLV-QL,PSLV-QL,PSLV,PSLV,active,印度,ISRO,2019-04-01,44,2.8,287,1500,,2969,4,,2,2,0,1.0,False,3
 r-36o-8k69m,R-36O 8K69M,R-36O8K69M,R-36O,R-36O,retired,乌克兰,OKB-586,1970-09-25,35,3,180,,,,2,,2,2,0,1.0,False,1
 space-launch-system-sls,Space Launch System (SLS),太空发射系统 SLS,Space Launch System,SLS,active,美国,NASA,2022-11-16,98,8.4,2628,95000,,39000,2,2000000000,2,2,0,1.0,False,0
@@ -203,7 +203,7 @@ kslv-2-tlv,KSLV 2 TLV,KSLV2 TLV,KSLV,KSLV,retired,韩国,KARI,2018-11-28,,,,,,,1
 long-march-10b,Long March 10B,长征10B,Long March,长征,active,中国,CASC,2026-07-10,63,5,760,16000,,8728,2,,1,1,0,1.0,True,38
 long-march-12a,Long March 12A,长征12A,Long March,长征,active,中国,CASC,2025-12-23,69,3.8,,12000,,5250,2,,1,1,0,1.0,True,38
 long-march-12b,Long March 12B,长征12B,Long March,长征,active,中国,CASC,2026-06-01,72,4.37,,20000,,7940,2,,1,1,0,1.0,True,38
-minotaur-v,Minotaur V,米诺陶V,Minotaur,米诺陶,active,美国,OSC,2013-09-07,23.9,2.35,36,1735,0,1600,5,,1,1,0,1.0,False,3
+minotaur-c-2210,Minotaur-C 2210,米诺陶-C 2210,Minotaur,米诺陶,active,美国,OSC,1998-02-10,29.7,2.35,73,1380,,1380,4,,1,1,0,1.0,False,8
 miura-1,Miura 1,米乌拉1,Miura,米乌拉,active,西班牙,PLD Space,2023-10-07,12.7,0.7,3,,,30,1,,1,1,0,1.0,True,0
 orion-abort-test-booster,Orion Abort Test Booster,Orion Abort Test Booster,Orion Abort Test Booster,Orion Abort Test Booster,retired,美国,NASA,2019-07-02,,5.5,,,,2200,1,,1,1,0,1.0,False,0
 pallas-1,Pallas-1,Pallas-1,Pallas-1,Pallas-1,active,中国,GE,2026-09-01,49.6,3.35,283,7000,,3435,3,,1,1,0,1.0,True,0

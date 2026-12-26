@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
-  "configs": 399,
+  "configs": 404,
   "cards": 247,
   "active": 89,
   "retired": 131,
@@ -74,7 +74,7 @@
     },
     {
      "name": "Soyuz 2.1b/Fregat",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
@@ -151,11 +151,11 @@
    "thrust_kn": 7607,
    "cost_usd": 52000000,
    "stages": 2,
-   "launches": 658,
+   "launches": 659,
    "success": 657,
    "failure": 1,
-   "pending": 118,
-   "landings": 643,
+   "pending": 117,
+   "landings": 644,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Falcon_9",
    "info": "https://www.spacex.com/vehicles/falcon-9/",
@@ -732,7 +732,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -1017,7 +1017,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -1362,7 +1362,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -1731,7 +1731,7 @@
     },
     {
      "name": "Soyuz 2.1b/Fregat",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
@@ -3140,7 +3140,7 @@
     },
     {
      "name": "Soyuz 2.1b/Fregat",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
@@ -3217,10 +3217,10 @@
    "thrust_kn": 4150,
    "cost_usd": 80000000,
    "stages": 4,
-   "launches": 26,
-   "success": 24,
+   "launches": 27,
+   "success": 25,
    "failure": 2,
-   "pending": 1,
+   "pending": 0,
    "landings": 0,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
    "wiki": "https://en.wikipedia.org/wiki/Soyuz-2",
@@ -3306,7 +3306,7 @@
    ],
    "name_zh": "联盟2.1b/Fregat",
    "photo_only": false,
-   "success_rate": 0.9231,
+   "success_rate": 0.9259,
    "id": "soyuz-2-1b-fregat",
    "image": "assets/img/photo/soyuz-2-1b-fregat.webp",
    "sticker": "assets/img/sticker/soyuz-2-1b-fregat.webp"
@@ -3810,7 +3810,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -4274,7 +4274,7 @@
     },
     {
      "name": "Soyuz 2.1b/Fregat",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
@@ -4413,7 +4413,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -5103,7 +5103,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 658,
+     "launches": 659,
      "status": "active"
     },
     {
@@ -5589,61 +5589,6 @@
    "sticker": "assets/img/sticker/thorad-slv-2h-agena-d.webp"
   },
   {
-   "name": "Minotaur I",
-   "slug": "minotaur-i",
-   "family": "Minotaur",
-   "family_zh": "米诺陶",
-   "status": "active",
-   "active": true,
-   "reusable": false,
-   "country": "USA",
-   "country_zh": "美国",
-   "country_iso": "US",
-   "manufacturer": "OSC",
-   "maiden": "2000-01-27",
-   "length_m": 19.21,
-   "diameter_m": 1.67,
-   "mass_t": 36,
-   "leo_kg": 580,
-   "gto_kg": null,
-   "thrust_kn": 935,
-   "cost_usd": null,
-   "stages": 5,
-   "launches": 12,
-   "success": 12,
-   "failure": 0,
-   "pending": 0,
-   "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur2520i_image_20190224012247.jpeg",
-   "wiki": "http://en.wikipedia.org/wiki/Minotaur_I",
-   "info": null,
-   "description": "The Minotaur I launch system is derived from converted Minuteman II ICBMs and is used to launch small satellites for the US Government. The first and second stages, taken directly from decommissioned Minuteman missiles, are mated to the Orion third and fourth stages taken from the Pegasus XL air-launched rocket family. An optional hydrazine-powered fifth stage called HAPS can be used.The Minotaur I launch system is derived from converted Minuteman II ICBMs and is used to launch small satellites for the US Government. An optional hydrazine-powered fifth stage called HAPS can be used.",
-   "family_index": 0,
-   "variants": [
-    {
-     "name": "Minotaur IV",
-     "launches": 5,
-     "status": "active"
-    },
-    {
-     "name": "Minotaur",
-     "launches": 4,
-     "status": "retired"
-    },
-    {
-     "name": "Minotaur V",
-     "launches": 1,
-     "status": "active"
-    }
-   ],
-   "name_zh": "米诺陶一号",
-   "photo_only": false,
-   "success_rate": 1.0,
-   "id": "minotaur-i",
-   "image": "assets/img/photo/minotaur-i.webp",
-   "sticker": "assets/img/sticker/minotaur-i.webp"
-  },
-  {
    "name": "Smart Dragon 3",
    "slug": "smart-dragon-3",
    "family": "Smart Dragon",
@@ -6106,7 +6051,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -6453,7 +6398,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -6683,7 +6628,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -7416,7 +7361,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -9068,7 +9013,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -10290,7 +10235,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -10774,7 +10719,7 @@
    "variants": [
     {
      "name": "Falcon 9",
-     "launches": 658,
+     "launches": 659,
      "status": "active"
     },
     {
@@ -10918,61 +10863,6 @@
    "id": "momo-v0",
    "image": "assets/img/photo/momo-v0.webp",
    "sticker": "assets/img/sticker/momo-v0.webp"
-  },
-  {
-   "name": "Minotaur IV",
-   "slug": "minotaur-iv",
-   "family": "Minotaur",
-   "family_zh": "米诺陶",
-   "status": "active",
-   "active": true,
-   "reusable": false,
-   "country": "USA",
-   "country_zh": "美国",
-   "country_iso": "US",
-   "manufacturer": "OA",
-   "maiden": "2010-09-26",
-   "length_m": 23.9,
-   "diameter_m": 2.35,
-   "mass_t": 86,
-   "leo_kg": 1735,
-   "gto_kg": 0,
-   "thrust_kn": 2200,
-   "cost_usd": null,
-   "stages": 4,
-   "launches": 5,
-   "success": 5,
-   "failure": 0,
-   "pending": 1,
-   "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur_iv_lau_image_20240307170209.jpeg",
-   "wiki": "https://en.wikipedia.org/wiki/Minotaur_IV",
-   "info": null,
-   "description": "The Minotaur IV launch system is derived from the Peacekeeper ICBM. The first three stages are taken directly from decommissioned Peacekeeper missiles. A fourth stage, the Orion-38, is taken from the Pegasus family of air-launched rockets.",
-   "family_index": 1,
-   "variants": [
-    {
-     "name": "Minotaur I",
-     "launches": 12,
-     "status": "active"
-    },
-    {
-     "name": "Minotaur",
-     "launches": 4,
-     "status": "retired"
-    },
-    {
-     "name": "Minotaur V",
-     "launches": 1,
-     "status": "active"
-    }
-   ],
-   "name_zh": "米诺陶IV",
-   "photo_only": false,
-   "success_rate": 1.0,
-   "id": "minotaur-iv",
-   "image": "assets/img/photo/minotaur-iv.webp",
-   "sticker": "assets/img/sticker/minotaur-iv.webp"
   },
   {
    "name": "Nuri",
@@ -11819,7 +11709,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -13513,6 +13403,86 @@
    "sticker": "assets/img/sticker/luna.webp"
   },
   {
+   "name": "Minotaur-C 1110",
+   "slug": "minotaur-c-1110",
+   "family": "Minotaur",
+   "family_zh": "米诺陶",
+   "status": "active",
+   "active": true,
+   "reusable": false,
+   "country": "USA",
+   "country_zh": "美国",
+   "country_iso": "US",
+   "manufacturer": "OSC",
+   "maiden": "2000-03-12",
+   "length_m": 27.9,
+   "diameter_m": 2.35,
+   "mass_t": 73,
+   "leo_kg": 1320,
+   "gto_kg": null,
+   "thrust_kn": 1320,
+   "cost_usd": null,
+   "stages": 4,
+   "launches": 3,
+   "success": 3,
+   "failure": 0,
+   "pending": 0,
+   "landings": 0,
+   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur-c_with_image_20261226201036.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Minotaur-C",
+   "info": null,
+   "description": "American all-solid orbital launch vehicle based on a Pegasus and Peacekeeper rocket.It has been designed as a quick reaction launch vehicle, which can be launched from minimaly prepared places in a matter of a few days.",
+   "family_index": 1,
+   "variants": [
+    {
+     "name": "Minotaur I",
+     "launches": 12,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur IV",
+     "launches": 5,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur-C 2110",
+     "launches": 2,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur-C 3110",
+     "launches": 2,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur-C 3210",
+     "launches": 2,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur-C 2210",
+     "launches": 1,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur V",
+     "launches": 1,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur",
+     "launches": 0,
+     "status": "cancelled"
+    }
+   ],
+   "name_zh": "米诺陶-C 1110",
+   "photo_only": false,
+   "success_rate": 1.0,
+   "id": "minotaur-c-1110",
+   "image": "assets/img/photo/minotaur-c-1110.webp",
+   "sticker": "assets/img/sticker/minotaur-c-1110.webp"
+  },
+  {
    "name": "Mu-3H",
    "slug": "mu-3h",
    "family": "Mu",
@@ -13898,7 +13868,7 @@
     },
     {
      "name": "Soyuz 2.1b/Fregat",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
@@ -15319,6 +15289,86 @@
    "sticker": "assets/img/sticker/momo-v1.webp"
   },
   {
+   "name": "Minotaur-C 2110",
+   "slug": "minotaur-c-2110",
+   "family": "Minotaur",
+   "family_zh": "米诺陶",
+   "status": "active",
+   "active": true,
+   "reusable": false,
+   "country": "USA",
+   "country_zh": "美国",
+   "country_iso": "US",
+   "manufacturer": "OSC",
+   "maiden": "2001-09-21",
+   "length_m": 27.9,
+   "diameter_m": 2.35,
+   "mass_t": 73,
+   "leo_kg": 1380,
+   "gto_kg": null,
+   "thrust_kn": 1380,
+   "cost_usd": null,
+   "stages": 4,
+   "launches": 2,
+   "success": 1,
+   "failure": 1,
+   "pending": 0,
+   "landings": 0,
+   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur-c_with_image_20261226201036.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Minotaur-C",
+   "info": null,
+   "description": "American all-solid orbital launch vehicle based on a Pegasus and Peacekeeper rocket.It has been designed as a quick reaction launch vehicle, which can be launched from minimaly prepared places in a matter of a few days.",
+   "family_index": 2,
+   "variants": [
+    {
+     "name": "Minotaur I",
+     "launches": 12,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur IV",
+     "launches": 5,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur-C 1110",
+     "launches": 3,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur-C 3110",
+     "launches": 2,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur-C 3210",
+     "launches": 2,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur-C 2210",
+     "launches": 1,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur V",
+     "launches": 1,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur",
+     "launches": 0,
+     "status": "cancelled"
+    }
+   ],
+   "name_zh": "米诺陶-C 2110",
+   "photo_only": false,
+   "success_rate": 0.5,
+   "id": "minotaur-c-2110",
+   "image": "assets/img/photo/minotaur-c-2110.webp",
+   "sticker": "assets/img/sticker/minotaur-c-2110.webp"
+  },
+  {
    "name": "PSLV-QL",
    "slug": "pslv-ql",
    "family": "PSLV",
@@ -16420,7 +16470,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -16650,7 +16700,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -16880,7 +16930,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
@@ -17062,8 +17112,8 @@
    "sticker": "assets/img/sticker/long-march-12b.webp"
   },
   {
-   "name": "Minotaur V",
-   "slug": "minotaur-v",
+   "name": "Minotaur-C 2210",
+   "slug": "minotaur-c-2210",
    "family": "Minotaur",
    "family_zh": "米诺陶",
    "status": "active",
@@ -17073,25 +17123,25 @@
    "country_zh": "美国",
    "country_iso": "US",
    "manufacturer": "OSC",
-   "maiden": "2013-09-07",
-   "length_m": 23.9,
+   "maiden": "1998-02-10",
+   "length_m": 29.7,
    "diameter_m": 2.35,
-   "mass_t": 36,
-   "leo_kg": 1735,
-   "gto_kg": 0,
-   "thrust_kn": 1600,
+   "mass_t": 73,
+   "leo_kg": 1380,
+   "gto_kg": null,
+   "thrust_kn": 1380,
    "cost_usd": null,
-   "stages": 5,
+   "stages": 4,
    "launches": 1,
    "success": 1,
    "failure": 0,
    "pending": 0,
    "landings": 0,
-   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/orbital2520atk_image_20190207032453.jpeg",
-   "wiki": "https://en.wikipedia.org/wiki/Minotaur_V",
+   "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur-c_with_image_20261226201036.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Minotaur-C",
    "info": null,
-   "description": "",
-   "family_index": 2,
+   "description": "American all-solid orbital launch vehicle based on a Pegasus and Peacekeeper rocket.It has been designed as a quick reaction launch vehicle, which can be launched from minimaly prepared places in a matter of a few days.",
+   "family_index": 0,
    "variants": [
     {
      "name": "Minotaur I",
@@ -17104,17 +17154,42 @@
      "status": "active"
     },
     {
+     "name": "Minotaur-C 1110",
+     "launches": 3,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur-C 2110",
+     "launches": 2,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur-C 3110",
+     "launches": 2,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur-C 3210",
+     "launches": 2,
+     "status": "active"
+    },
+    {
+     "name": "Minotaur V",
+     "launches": 1,
+     "status": "active"
+    },
+    {
      "name": "Minotaur",
-     "launches": 4,
-     "status": "retired"
+     "launches": 0,
+     "status": "cancelled"
     }
    ],
-   "name_zh": "米诺陶V",
+   "name_zh": "米诺陶-C 2210",
    "photo_only": false,
    "success_rate": 1.0,
-   "id": "minotaur-v",
-   "image": "assets/img/photo/minotaur-v.webp",
-   "sticker": "assets/img/sticker/minotaur-v.webp"
+   "id": "minotaur-c-2210",
+   "image": "assets/img/photo/minotaur-c-2210.webp",
+   "sticker": "assets/img/sticker/minotaur-c-2210.webp"
   },
   {
    "name": "Miura 1",
@@ -17498,7 +17573,7 @@
     },
     {
      "name": "Soyuz 2.1b/Fregat",
-     "launches": 26,
+     "launches": 27,
      "status": "active"
     },
     {
@@ -18612,7 +18687,7 @@
     },
     {
      "name": "Long March 4B",
-     "launches": 61,
+     "launches": 62,
      "status": "active"
     },
     {
