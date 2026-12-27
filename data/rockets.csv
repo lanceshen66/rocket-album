@@ -1,6 +1,6 @@
 ﻿slug,name,name_zh,family,family_zh,status,country_zh,manufacturer,maiden,length_m,diameter_m,mass_t,leo_kg,gto_kg,thrust_kn,stages,cost_usd,launches,success,failure,success_rate,reusable,variants
 soyuz-u,Soyuz U,联盟U,Soyuz,联盟,retired,俄罗斯,RFSA,1973-05-18,51.1,2.95,313,6900,,,3,,714,694,20,0.972,False,15
-falcon-9,Falcon 9,猎鹰9,Falcon,猎鹰,active,美国,SpX,2018-05-11,70,3.65,549,22800,8300,7607,2,52000000,659,657,1,0.9985,True,2
+falcon-9,Falcon 9,猎鹰9,Falcon,猎鹰,active,美国,SpX,2018-05-11,70,3.65,549,22800,8300,7607,2,52000000,659,658,1,0.9985,True,2
 kosmos-3m,Kosmos-3M,宇宙号-3M,Kosmos,宇宙号,retired,俄罗斯,VKS,1967-05-15,,,,,,,,,445,423,22,0.9506,False,4
 voskhod,Voskhod,上升号,R-7,R-7,retired,俄罗斯,CCCP,1963-11-16,,,,,,,,,299,286,13,0.9565,False,4
 molniya-m,Molniya-M,闪电-M,R-7,R-7,retired,俄罗斯,VKS,1965-10-04,,,,,,,,,272,259,13,0.9522,False,4
@@ -8,8 +8,8 @@ space-shuttle,Space Shuttle,航天飞机,Space Shuttle,航天飞机,retired,美�
 kosmos-11k63,Kosmos 11K63,宇宙号11K63,Kosmos,宇宙号,retired,俄罗斯,RVSN RF,1966-05-24,31,1.6,48,300,,,2,,126,118,8,0.9365,False,4
 tsiklon-3,Tsiklon-3,旋风-3,Tsiklon,旋风,retired,乌克兰,OKB-586,1977-06-24,39.27,3,189,4100,,2713,3,15000000,122,115,7,0.9426,False,2
 proton,Proton,质子号Proton,Proton / UR-500,质子号,retired,俄罗斯,KhSC,1982-10-12,,,,,,,,,110,103,7,0.9364,False,9
+electron,Electron,电子号,Electron,Electron,active,美国,RL,2017-05-25,18,1.2,13,300,,162,3,6000000,105,101,4,0.9619,False,0
 tsiklon-2,Tsiklon-2,旋风-2,Tsiklon,旋风,retired,乌克兰,OKB-586,1969-08-06,39.7,3,182,2820,,2366,3,12000000,105,103,2,0.981,False,2
-electron,Electron,电子号,Electron,Electron,active,美国,RL,2017-05-25,18,1.2,13,300,,162,3,6000000,104,100,4,0.9615,False,0
 long-march-2d,Long March 2D,长征二号D,Long March,长征,active,中国,CASC,1992-08-09,38.3,3.35,232,3500,0,2962,2,30000000,104,103,1,0.9904,False,38
 vostok-8a92m,Vostok 8A92M,东方号8A92M,Vostok,东方号,retired,俄罗斯,RSC,1964-08-28,30.84,2.99,282,3800,,3996,2,,93,92,1,0.9892,False,3
 long-march-3b-e,Long March 3B/E,长征三号B/E,Long March,长征,active,中国,CASC,2007-05-13,56.3,3.35,456,12000,5500,5924,3,70000000,78,76,2,0.9744,False,38
@@ -53,9 +53,9 @@ falcon-heavy,Falcon Heavy,猎鹰重型,Falcon,猎鹰,active,美国,SpX,2018-02-0
 gslv-mk-ii,GSLV Mk II,GSLV Mk II,GSLV,GSLV,active,印度,ISRO,2010-04-15,49,2.8,401,0,2500,7420,3,,14,12,2,0.8571,False,2
 north-american-x-15,North American X-15,North American X-15,North American X-15,North American X-15,retired,美国,North American Aviation,1959-06-08,15.47,6.61,15195,,,286,1,,13,12,1,0.9231,True,0
 saturn-v,Saturn V,土星五号,Saturn,土星,retired,美国,NASA,1967-11-09,110.6,10.1,2970,140000,,35100,3,,13,12,1,0.9231,False,2
+smart-dragon-3,Smart Dragon 3,捷龙三号,Smart Dragon,捷龙,active,中国,CHNR,2022-12-09,32,2.64,140,,,,,,13,13,0,1.0,False,0
 thor-agena-d,Thor Agena D,雷神Agena D,Thor,雷神,retired,美国,MDC,1962-06-28,31,2.44,56,,,667,2,22170000,13,11,2,0.8462,False,25
 thorad-slv-2h-agena-d,Thorad SLV-2H Agena D,雷神ad SLV-2H Agena D,Thor,雷神,retired,美国,MDC,1969-06-05,34,2.44,88,,,1571,3,,13,12,1,0.9231,False,25
-smart-dragon-3,Smart Dragon 3,捷龙三号,Smart Dragon,捷龙,active,中国,CHNR,2022-12-09,32,2.64,140,,,,,,12,12,0,1.0,False,0
 titan-ii,Titan II,泰坦II,Titan,泰坦,retired,美国,NASA,1964-04-08,33.2,3.05,154,3850,,1913,2,,12,12,0,1.0,False,21
 ariane-1,Ariane 1,阿丽亚娜1,Ariane,阿丽亚娜,retired,法国,Aérospatiale,1979-12-24,50,3.8,207,1400,1850,2771,4,,11,9,2,0.8182,False,15
 ariane-3,Ariane 3,阿丽亚娜3,Ariane,阿丽亚娜,retired,法国,Aérospatiale,1984-08-04,49.13,3.8,234,,2700,5100,3,,11,10,1,0.9091,False,15
