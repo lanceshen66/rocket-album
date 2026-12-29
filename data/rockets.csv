@@ -74,6 +74,7 @@ h-iib,H-IIB,H-IIB,H-II,H-II,retired,日本,MHI,2009-09-10,56.6,5.2,551,16500,800
 lvm-3-gslv-mk-iii,LVM-3 (GSLV Mk III),LVM-3,GSLV,GSLV,active,印度,ISRO,2014-12-18,43.4,4,629,10000,5000,11898,3,46000000,9,9,0,1.0,False,2
 long-march-5,Long March 5,长征五号,Long March,长征,active,中国,CASC,2016-11-03,57,5,867,25000,14000,10600,2,,9,9,0,1.0,False,38
 thor-delta,Thor Delta,雷神Delta,Thor,雷神,retired,美国,MDC,1960-05-13,31,2.44,54,226,,667,3,7270000,9,8,1,0.8889,False,25
+vega-c,Vega-C,织女星-C,Vega,织女星,active,意大利,Avio,2022-07-13,34.8,3,210,3300,,2974,4,48000000,9,8,1,0.8889,False,2
 vostok-l-8k72,Vostok-L 8K72,东方号-L 8K72,Vostok,东方号,retired,俄罗斯,OKB-1,1958-09-23,30.84,2.6,277,4000,,3956,2,,9,3,6,0.3333,False,3
 angara-1-2,Angara 1.2,安加拉1.2,Angara,安加拉,active,俄罗斯,KhSC,2014-07-09,41.5,2.9,171,3700,,1920,2,31000000,8,8,0,1.0,False,4
 antares-230-plus,Antares 230+,安塔瑞斯230+,Antares,安塔瑞斯,retired,美国,NGSS,2019-11-02,42.5,3.9,286,8200,,3844,3,,8,8,0,1.0,False,3
@@ -84,7 +85,6 @@ kuaizhou-11,Kuaizhou 11,快舟十一号,Kuaizhou,快舟,active,中国,EP,2020-07
 little-joe,Little Joe,小乔,Little Joe,小乔,retired,美国,North American Aviation,1959-08-21,17,,,,,,1,,8,3,5,0.375,False,1
 n-2,N-2,N-2,N-2,N-2,retired,日本,MHI,1981-02-11,35,2.44,132,2000,730,2278,3,,8,8,0,1.0,False,0
 thor-burner-2a,Thor Burner 2A,雷神Burner 2A,Thor,雷神,retired,美国,MDC,1971-10-14,23,2.44,50,,,750,3,,8,8,0,1.0,False,25
-vega-c,Vega-C,织女星-C,Vega,织女星,active,意大利,Avio,2022-07-13,34.8,3,210,3300,,2974,4,48000000,8,7,1,0.875,False,2
 astra-rocket-3,Astra Rocket 3,阿斯特拉火箭3,Astra Rocket,阿斯特拉,retired,美国,AS,2020-09-12,11.6,1.32,,100,,140,2,2500000,7,2,5,0.2857,False,1
 atlas-g-centaur,Atlas G Centaur,宇宙神G Centaur,Atlas,宇宙神,retired,美国,Convair,1984-06-09,38,3.05,166,3630,,1896,2,,7,6,1,0.8571,False,37
 ceres-1s,Ceres-1S,谷神星一号S,Ceres-1,谷神星一号,active,中国,GE,2023-09-05,,,,350,,598,4,,7,7,0,1.0,False,1
@@ -225,6 +225,7 @@ astra-rocket-4,Astra Rocket 4,阿斯特拉4,Astra Rocket,阿斯特拉,developmen
 atlas-v,Atlas V,宇宙神V,Atlas,宇宙神,development,美国,ULA,,60,,650,,,3826,2,109000000,0,0,0,,False,37
 baguette-one,Baguette One,法棍One,Baguette,法棍,development,法国,HyPrSpace,,10,0.8,,0,0,,1,,0,0,0,,False,0
 callisto,Callisto,Callisto,Callisto,Callisto,development,法国,CNES,,13,1.1,,,,46,1,,0,0,0,,True,0
+eclipse,Eclipse,Eclipse,Eclipse,Eclipse,development,美国,FA,,59,4.32,,16300,3200,7161,2,,0,0,0,,True,0
 epsilon-s,Epsilon S,艾普西隆S,Epsilon,艾普西隆,development,日本,JAXA,2013-09-14,24.4,2.5,91,,,2158,4,39000000,0,0,0,,False,1
 firefly-alpha-block-2,Firefly Alpha Block 2,萤火虫Block 2,Firefly Alpha,萤火虫,development,美国,FA,,31.6,1.82,54,1030,,736,2,15000000,0,0,0,,False,1
 h3,H3,H3,H3,H3,development,日本,MHI,,63,5.27,574,,6500,,2,50000000,0,0,0,,False,3
@@ -239,7 +240,7 @@ ravn-x,Ravn X,Ravn X,Ravn X,Ravn X,development,美国,AEV,,,,,,,,,,0,0,0,,False,
 sl1,SL1,SL1,SL1,SL1,development,德国,HYI,,33,2.2,,600,,,3,,0,0,0,,False,0
 skyrora-xl,Skyrora XL,Skyrora XL,Skyrora XL,Skyrora XL,cancelled,英国,SKR,,22.7,2.2,56,,,70,3,,0,0,0,,False,0
 super-heavy-prototype,Super Heavy Prototype,星舰Super Heavy Prototype,Starship,星舰,development,美国,SpX,,70,9,300,,,,1,,0,0,0,,True,2
-terran-r,Terran R,人族R,Terran,人族,development,美国,RS,,66,5.5,,20000,,9400,2,,0,0,0,,True,1
+terran-r,Terran R,人族R,Terran,人族,development,美国,RS,,86.6,5.4,,33500,5500,15560,2,,0,0,0,,True,1
 themis-demonstrator,Themis Demonstrator,Themis Demonstrator,Themis Demonstrator,Themis Demonstrator,development,法国,AG,,28,3.5,170,,,980,1,,0,0,0,,True,0
 vector,Vector,Vector,Vector,Vector,development,美国,VEC,,,,,,,,,,0,0,0,,False,0
 vega-e,Vega-E,织女星-E,Vega,织女星,cancelled,意大利,Avio,,36.8,3,,,,,3,,0,0,0,,False,2

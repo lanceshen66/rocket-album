@@ -2218,5 +2218,15 @@
   "page": "https://en.wikipedia.org/wiki/Minotaur-C",
   "license": "见原图页面",
   "credit": "OSC"
+ },
+ "eclipse": {
+  "file": "assets/img/photo/eclipse.webp",
+  "w": 1000,
+  "h": 563,
+  "source": "Launch Library 2",
+  "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eclipse_rocket__image_20261228232717.png",
+  "page": "https://en.wikipedia.org/wiki/Eclipse_(rocket)",
+  "license": "见原图页面",
+  "credit": "FA"
  }
 }
