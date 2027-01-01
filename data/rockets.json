@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "source": "Launch Library 2 v2.2.0 (The Space Devs)",
   "configs": 405,
   "cards": 248,
@@ -154,7 +154,7 @@
    "launches": 659,
    "success": 658,
    "failure": 1,
-   "pending": 120,
+   "pending": 121,
    "landings": 644,
    "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "wiki": "https://en.wikipedia.org/wiki/Falcon_9",
